@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-17T00:54:39.194Z",
+  "generatedAt": "2026-12-17T07:04:19.357Z",
   "data": {
     "TAXATION_0": {
       "rows": [],
-      "ts": 1797468430782,
+      "ts": 1797490582597,
       "ok": true
     },
     "TAXATION_1": {
       "rows": [],
-      "ts": 1797468450373,
+      "ts": 1797490606132,
       "ok": true
     },
     "TAXATION_2": {
@@ -124,7 +124,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468459894,
+      "ts": 1797490614535,
       "ok": true,
       "newCount": 0
     },
@@ -231,19 +231,199 @@
           "isNew": false
         }
       ],
-      "ts": 1797468468012,
+      "ts": 1797490623437,
       "ok": true,
       "newCount": 0
     },
     "TAXATION_4": {
       "rows": [],
-      "ts": 1797468477996,
+      "ts": 1797490634084,
       "ok": true
     },
     "TAXATION_5": {
       "rows": [
         {
           "sr": 1,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Goods and Services Tax | GSTR-9/9C for FY 2025-26: Tables 6A1, 8C, Section 17(5) Reversals &#038; ₹2 Crore Threshold",
+          "desc": "Practical guide to GSTR-9 and GSTR-9C for FY 2025-26 covering applicability, late fees, ITC reconciliation, Table 6A1, HSN validation and filing.The post GSTR-9/9C for FY 2025-26: Tables 6A1, 8C, Sect",
+          "link": "https://taxguru.in/goods-and-service-tax/gstr-9-9c-fy-2025-26-tables-6a1-8c-section-17-5-reversals-rs-2-crore-threshold.html",
+          "isNew": true
+        },
+        {
+          "sr": 2,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Goods and Services Tax | Mere Non-Generation of E-Way Bill Cannot Justify Penalty: GSTAT Ernakulam",
+          "desc": "The post Mere Non-Generation of E-Way Bill Cannot Justify Penalty: GSTAT Ernakulam appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/mere-non-generation-bill-cannot-justify-penalty-gstat-ernakulam.html",
+          "isNew": true
+        },
+        {
+          "sr": 3,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Service Tax | CENVAT Refund Cannot Be Denied Without Rule 14 Proceedings: CESTAT Bangalore",
+          "desc": "The post CENVAT Refund Cannot Be Denied Without Rule 14 Proceedings: CESTAT Bangalore appeared first on TaxGuru.",
+          "link": "https://taxguru.in/service-tax/cenvat-refund-cannot-denied-without-rule-14-proceedings-cestat-bangalore.html",
+          "isNew": true
+        },
+        {
+          "sr": 4,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Goods and Services Tax | Orissa HC Rejects Bail in Alleged Rs.379 Crore GST ITC Fraud Case",
+          "desc": "The post Orissa HC Rejects Bail in Alleged Rs.379 Crore GST ITC Fraud Case appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/orissa-hc-rejects-bail-alleged-rs-379-crore-gst-itc-fraud-case.html",
+          "isNew": true
+        },
+        {
+          "sr": 5,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Goods and Services Tax | GST Demand Beyond Show Cause Notice Invalid: GSTAT Dehradun",
+          "desc": "The post GST Demand Beyond Show Cause Notice Invalid: GSTAT Dehradun appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gst-demand-show-notice-invalid-gstat-dehradun.html",
+          "isNew": true
+        },
+        {
+          "sr": 6,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Goods and Services Tax | GST ITC Denial for Supplier Default: SC to Decide Section 16(2)(c) Dispute",
+          "desc": "The post GST ITC Denial for Supplier Default: SC to Decide Section 16(2)(c) Dispute appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gst-itc-denial-supplier-default-sc-decide-section-16-2-dispute.html",
+          "isNew": true
+        },
+        {
+          "sr": 7,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Goods and Services Tax | Defective GST Appeals Cannot Remain Pending Indefinitely: GSTAT Ghaziabad",
+          "desc": "The post Defective GST Appeals Cannot Remain Pending Indefinitely: GSTAT Ghaziabad appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/defective-gst-appeals-cannot-remain-pending-indefinitely-gstat-ghaziabad.html",
+          "isNew": true
+        },
+        {
+          "sr": 8,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Goods and Services Tax | GST Demand Upheld on Uncancelled E-Way Bills Without Cancellation Evidence: GSTAT Cuttack",
+          "desc": "The post GST Demand Upheld on Uncancelled E-Way Bills Without Cancellation Evidence: GSTAT Cuttack appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gst-demand-upheld-uncancelled-bills-without-cancellation-evidence-gstat-cuttack.html",
+          "isNew": true
+        },
+        {
+          "sr": 9,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Goods and Services Tax | GSTR-9 Table 8C Disclosure Alone Insufficient for ITC Reversal: GSTAT Lucknow",
+          "desc": "The post GSTR-9 Table 8C Disclosure Alone Insufficient for ITC Reversal: GSTAT Lucknow appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gstr-9-table-8c-disclosure-insufficient-itc-reversal-gstat-lucknow.html",
+          "isNew": true
+        },
+        {
+          "sr": 10,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Goods and Services Tax | GST Appeal Must Be Decided on Merits Despite Non-Appearance: GSTAT Pune",
+          "desc": "The post GST Appeal Must Be Decided on Merits Despite Non-Appearance: GSTAT Pune appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gst-appeal-decided-merits-non-appearance-gstat-pune.html",
+          "isNew": true
+        },
+        {
+          "sr": 11,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Goods and Services Tax | GST Penalty Unsustainable for Co-Supplier’s GSTIN Error or Common Accountant Alone: GSTAT Lucknow",
+          "desc": "The post GST Penalty Unsustainable for Co-Supplier’s GSTIN Error or Common Accountant Alone: GSTAT Lucknow appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gst-penalty-unsustainable-suppliers-gstin-error-common-accountant-gstat-lucknow.html",
+          "isNew": true
+        },
+        {
+          "sr": 12,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Goods and Services Tax | GST Fraud Amount Alone Cannot Justify Detention: P&#038;H HC Grants Bail in ₹22.74 Cr ITC Case",
+          "desc": "The post GST Fraud Amount Alone Cannot Justify Detention: P&#038;H HC Grants Bail in ₹22.74 Cr ITC Case appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gst-fraud-amount-cannot-justify-detention-hc-grants-bail-rs-22-74-cr-itc-case.html",
+          "isNew": true
+        },
+        {
+          "sr": 13,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Goods and Services Tax | Excess Output GST Cannot Be Claimed as Input Tax Credit: GSTAT Agra",
+          "desc": "The post Excess Output GST Cannot Be Claimed as Input Tax Credit: GSTAT Agra appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/excess-output-gst-cannot-claimed-input-tax-credit-gstat-agra.html",
+          "isNew": true
+        },
+        {
+          "sr": 14,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Goods and Services Tax | Outstanding GST Interest Cannot Automatically Justify Penalty on Entire Tax: GSTAT Agra",
+          "desc": "The post Outstanding GST Interest Cannot Automatically Justify Penalty on Entire Tax: GSTAT Agra appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/outstanding-gst-interest-cannot-automatically-justify-penalty-entire-tax-gstat-agra.html",
+          "isNew": true
+        },
+        {
+          "sr": 15,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Custom Duty | ER-2 Returns Disclosure Bars Extended Customs Duty Demand: CESTAT Delhi",
+          "desc": "The post ER-2 Returns Disclosure Bars Extended Customs Duty Demand: CESTAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/custom-duty/er-2-returns-disclosure-bars-extended-customs-duty-demand-cestat-delhi.html",
+          "isNew": true
+        },
+        {
+          "sr": 16,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Goods and Services Tax | Retrospective Section 16(5) Overrides ITC Time Limit Under Section 16(4): GSTAT Raipur",
+          "desc": "The post Retrospective Section 16(5) Overrides ITC Time Limit Under Section 16(4): GSTAT Raipur appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/retrospective-section-16-5-overrides-itc-time-limit-section-16-4-gstat-raipur.html",
+          "isNew": true
+        },
+        {
+          "sr": 17,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Goods and Services Tax | State GST Officer Can Process Refund Without Central Sanction: GSTAT Raipur",
+          "desc": "The post State GST Officer Can Process Refund Without Central Sanction: GSTAT Raipur appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/state-gst-officer-process-refund-without-central-sanction-gstat-raipur.html",
+          "isNew": true
+        },
+        {
+          "sr": 18,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Goods and Services Tax | GSTR-9 Reporting Error Alone Cannot Determine ITC Availment: GSTAT Raipur",
+          "desc": "The post GSTR-9 Reporting Error Alone Cannot Determine ITC Availment: GSTAT Raipur appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gstr-9-reporting-error-cannot-determine-itc-availment-gstat-raipur.html",
+          "isNew": true
+        },
+        {
+          "sr": 19,
           "date": "16 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
@@ -251,186 +431,736 @@
           "desc": "The post GST TCS Refund Cannot Be Denied Merely Due to Disputed ITC or Tax Mismatches: GSTAT Raipur appeared first on TaxGuru.",
           "link": "https://taxguru.in/goods-and-service-tax/gst-tcs-refund-cannot-denied-due-disputed-itc-tax-mismatches-gstat-raipur.html",
           "isNew": false
-        },
-        {
-          "sr": 2,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Goods and Services Tax | GST ITC Cannot Be Established Merely Through Invoices and Bank Payments: GSTAT Agra",
-          "desc": "The post GST ITC Cannot Be Established Merely Through Invoices and Bank Payments: GSTAT Agra appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/gst-itc-cannot-established-invoices-bank-payments-gstat-agra.html",
-          "isNew": false
-        },
-        {
-          "sr": 3,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Goods and Services Tax | GST Refund Cannot Exceed Amount Claimed in Form GST RFD-10A in Present Case: GSTAT Jalandhar",
-          "desc": "The post GST Refund Cannot Exceed Amount Claimed in Form GST RFD-10A in Present Case: GSTAT Jalandhar appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/gst-refund-cannot-exceed-amount-claimed-form-gst-rfd-10a-present-case-gstat-jalandhar.html",
-          "isNew": false
-        },
-        {
-          "sr": 4,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Goods and Services Tax | Prior Recovery From Supplier Not Mandatory Before ITC Denial: GSTAT Pune",
-          "desc": "The post Prior Recovery From Supplier Not Mandatory Before ITC Denial: GSTAT Pune appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/prior-recovery-supplier-not-mandatory-itc-denial-gstat-pune.html",
-          "isNew": false
-        },
-        {
-          "sr": 5,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Service Tax | Liquidated Damages for Contractual Breach Not Liable to Service Tax: CESTAT Delhi",
-          "desc": "The post Liquidated Damages for Contractual Breach Not Liable to Service Tax: CESTAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/service-tax/penalty-collected-delayed-toll-installments-liquidated-damages-not-taxable-66e-cestat-quashes-rs-1-52-crore-service-tax-demand.html",
-          "isNew": false
-        },
-        {
-          "sr": 6,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Corporate Law | Mere Loan Repayment Default Cannot Constitute Cheating: Bombay High Court",
-          "desc": "The post Mere Loan Repayment Default Cannot Constitute Cheating: Bombay High Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/mere-loan-repayment-default-cannot-constitute-cheating-bombay-high-court.html",
-          "isNew": false
-        },
-        {
-          "sr": 7,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Custom Duty | Customs Appeal Delay Beyond Statutory 30 Days Cannot Be Condoned: Delhi HC",
-          "desc": "The post Customs Appeal Delay Beyond Statutory 30 Days Cannot Be Condoned: Delhi HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/custom-duty/customs-appeal-delay-statutory-30-days-cannot-condoned-delhi-hc.html",
-          "isNew": false
-        },
-        {
-          "sr": 8,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Goods and Services Tax | GST ITC Denied on Invoices Without Recipient GSTIN and Buyer Debit Notes: GSTAT Agra",
-          "desc": "The post GST ITC Denied on Invoices Without Recipient GSTIN and Buyer Debit Notes: GSTAT Agra appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/gst-itc-denied-invoices-without-recipient-gstin-buyer-debit-notes-gstat-agra.html",
-          "isNew": false
-        },
-        {
-          "sr": 9,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Goods and Services Tax | CIF Ocean Freight Interest Refund Cannot Be Denied for Principal IGST Credit: GSTAT Raipur",
-          "desc": "The post CIF Ocean Freight Interest Refund Cannot Be Denied for Principal IGST Credit: GSTAT Raipur appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/cif-ocean-freight-interest-refund-cannot-denied-principal-igst-credit-gstat-raipur.html",
-          "isNew": false
-        },
-        {
-          "sr": 10,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Goods and Services Tax | No GST Interest on Wrongly Availed but Unutilised ITC: GSTAT Raipur",
-          "desc": "The post No GST Interest on Wrongly Availed but Unutilised ITC: GSTAT Raipur appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/no-gst-interest-wrongly-availed-unutilised-itc-gstat-raipur.html",
-          "isNew": false
-        },
-        {
-          "sr": 11,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Goods and Services Tax | Higher Historical Refund Calculation Cannot Justify Entire GST Refund Recovery: GSTAT Raipur",
-          "desc": "The post Higher Historical Refund Calculation Cannot Justify Entire GST Refund Recovery: GSTAT Raipur appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/higher-historical-refund-calculation-cannot-justify-entire-gst-refund-recovery-gstat-raipur.html",
-          "isNew": false
-        },
-        {
-          "sr": 12,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Goods and Services Tax | CA Certificate Not Mandatory for Inverted Duty ITC Refund: GSTAT Raipur",
-          "desc": "The post CA Certificate Not Mandatory for Inverted Duty ITC Refund: GSTAT Raipur appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/ca-certificate-not-mandatory-inverted-duty-itc-refund-gstat-raipur.html",
-          "isNew": false
-        },
-        {
-          "sr": 13,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Goods and Services Tax | Empty Business Premises Alone Do Not Prove Tax Evasion: Agra GSTAT",
-          "desc": "The post Empty Business Premises Alone Do Not Prove Tax Evasion: Agra GSTAT appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/empty-business-premises-not-prove-tax-evasion-agra-gstat.html",
-          "isNew": false
-        },
-        {
-          "sr": 14,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Custom Duty | SC Permits Release of Seized Gold Pending Customs Department Appeal",
-          "desc": "The post SC Permits Release of Seized Gold Pending Customs Department Appeal appeared first on TaxGuru.",
-          "link": "https://taxguru.in/custom-duty/sc-permits-release-seized-gold-pending-customs-department-appeal.html",
-          "isNew": false
-        },
-        {
-          "sr": 15,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Income Tax | Section 10(23C)(iv) Exemption Remanded Pending Supreme Court Ruling: ITAT Chennai",
-          "desc": "The post Section 10(23C)(iv) Exemption Remanded Pending Supreme Court Ruling: ITAT Chennai appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-10-23c-iv-exemption-remanded-pending-supreme-court-ruling-itat-chennai.html",
-          "isNew": false
-        },
-        {
-          "sr": 16,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Income Tax | Section 263 Revision Invalid if Explanation 2 Was Not Disclosed in Show Cause Notice: ITAT Delhi",
-          "desc": "The post Section 263 Revision Invalid if Explanation 2 Was Not Disclosed in Show Cause Notice: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-263-revision-invalid-explanation-2-not-disclosed-show-notice-itat-delhi.html",
-          "isNew": false
-        },
-        {
-          "sr": 17,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Corporate Law | Sale Deed Cancellation Suit Must Be Filed Within Three Years: Supreme Court",
-          "desc": "The post Sale Deed Cancellation Suit Must Be Filed Within Three Years: Supreme Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/sale-deed-cancellation-suit-filed-years-supreme-court.html",
-          "isNew": false
-        },
-        {
-          "sr": 18,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Corporate Law | Lawyer Can Observe Customs Interrogation Beyond Hearing Distance: Supreme Court",
-          "desc": "The post Lawyer Can Observe Customs Interrogation Beyond Hearing Distance: Supreme Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/lawyer-observe-customs-interrogation-hearing-distance-supreme-court.html",
-          "isNew": false
         }
       ],
-      "ts": 1797468481832,
+      "ts": 1797490639451,
       "ok": true,
-      "newCount": 0
+      "newCount": 18
     },
     "TAXATION_6": {
       "rows": [
         {
           "sr": 1,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | GSTR-9/9C for FY 2025-26: Tables 6A1, 8C, Section 17(5) Reversals &#038; ₹2 Crore Threshold",
+          "desc": "Practical guide to GSTR-9 and GSTR-9C for FY 2025-26 covering applicability, late fees, ITC reconciliation, Table 6A1, HSN validation and filing.The post GSTR-9/9C for FY 2025-26: Tables 6A1, 8C, Sect",
+          "link": "https://taxguru.in/goods-and-service-tax/gstr-9-9c-fy-2025-26-tables-6a1-8c-section-17-5-reversals-rs-2-crore-threshold.html",
+          "isNew": true
+        },
+        {
+          "sr": 2,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Finance | IFSCA Clarifies Regulatory Framework for Marketing IFSC Funds to Investors in Luxembourg",
+          "desc": "IFSCA outlines procedures for marketing IFSC-based alternative investment funds and retail funds to professional and retail investors in Luxembourg.The post IFSCA Clarifies Regulatory Framework for Ma",
+          "link": "https://taxguru.in/finance/ifsca-clarifies-regulatory-framework-marketing-ifsc-funds-investors-luxembourg.html",
+          "isNew": true
+        },
+        {
+          "sr": 3,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "SEBI | SEBI EGR and Bullion Vaulting Framework: Implementation Guide for 7 January 2027",
+          "desc": "Practical implementation guide to SEBI’s 16 December 2026 EGR and bullion-vaulting circular covering depositories, clearing corporations, vault managers, ETFs and derivatives.The post SEBI EGR and Bul",
+          "link": "https://taxguru.in/sebi/sebi-egr-bullion-vaulting-framework-implementation-guide-7-january-2027.html",
+          "isNew": true
+        },
+        {
+          "sr": 4,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | MSME Payment Controls After the 2026 Amendment: Section 37(2)(g) and MSEFC Guide",
+          "desc": "Practical buyer guide to MSME classification, 15/45-day payment clocks, Income-tax Act 2025 section 37(2)(g), TReDS and the MSEFC change effective 15 December 2026.The post MSME Payment Controls After",
+          "link": "https://taxguru.in/income-tax/msme-payment-controls-2026-amendment-section-37-2-msefc-guide.html",
+          "isNew": true
+        },
+        {
+          "sr": 5,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Finance | SBI NRE Term Deposit: Rates from 15 December 2026, Tax, FEMA and DICGC Guide",
+          "desc": "Verified guide to SBI retail NRE term-deposit rates effective 15 December 2026, eligibility, tenor, premature withdrawal, repatriation, Indian tax and DICGC limits.The post SBI NRE Term Deposit: Rates",
+          "link": "https://taxguru.in/finance/sbi-nre-term-deposit-rates-15-december-2026-tax-fema-dicgc-guide.html",
+          "isNew": true
+        },
+        {
+          "sr": 6,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Crypto | Synthetix (SNX) in 2026: Current Exchange, Legacy Staking, Governance, Protocol Risks and Indian Tax",
+          "desc": "Verified Synthetix guide covering SNX identity, current and deprecated products, governance, custody and smart-contract risks, and Indian VDA tax records.The post Synthetix (SNX) in 2026: Current Exch",
+          "link": "https://taxguru.in/finance/crypto/synthetix-snx-2026-current-exchange-legacy-staking-governance-protocol-risks-indian-tax.html",
+          "isNew": true
+        },
+        {
+          "sr": 7,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Mutual Funds | HDFC Balanced Advantage Fund: Dynamic Equity–Debt Allocation, Exit Load, November 2026 Costs, Risks and Tax",
+          "desc": "Verified HDFC Balanced Advantage Fund guide covering mandate, benchmark, dynamic equity-debt allocation, exit load, November 2026 TER, risks and tax checks.The post HDFC Balanced Advantage Fund: Dynam",
+          "link": "https://taxguru.in/finance/mutual-funds/hdfc-balanced-advantage-fund-dynamic-equity-debt-allocation-exit-load-november-2026-costs-risks-tax.html",
+          "isNew": true
+        },
+        {
+          "sr": 8,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Finance | TradeSmart Fintech Currency Derivatives Guide: Legal Identity, NSE Scope, KYC, Costs, Settlement, Grievances and Tax",
+          "desc": "Verified guide to TradeSmart Fintech Securities Limited, its former VNS name, NSE currency-derivatives scope, KYC, charges, settlement, grievances and tax.The post TradeSmart Fintech Currency Derivati",
+          "link": "https://taxguru.in/finance/tradesmart-fintech-currency-derivatives-guide-legal-identity-nse-scope-kyc-costs-settlement-grievances-tax.html",
+          "isNew": true
+        },
+        {
+          "sr": 9,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | ITAT Upholds Deletion of ₹2.43 Crore Loan Addition on Repayment Evidence",
+          "desc": "The post ITAT Upholds Deletion of ₹2.43 Crore Loan Addition on Repayment Evidence appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/itat-upholds-deletion-rs-2-43-crore-loan-addition-repayment-evidence.html",
+          "isNew": true
+        },
+        {
+          "sr": 10,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | Top 10 GST Precautions Every Taxpayer Must Take to Avoid Notices, Penalties and Litigation",
+          "desc": "Discover 10 essential GST precautions covering ITC, invoices, return reconciliation, e-invoicing, e-way bills, tax payments and compliance risks.The post Top 10 GST Precautions Every Taxpayer Must Tak",
+          "link": "https://taxguru.in/goods-and-service-tax/top-10-gst-precautions-taxpayer-avoid-notices-penalties-litigation.html",
+          "isNew": true
+        },
+        {
+          "sr": 11,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Reassessment Based on Unsigned Section 151 Approval Is Invalid: ITAT Rajkot",
+          "desc": "The post Reassessment Based on Unsigned Section 151 Approval Is Invalid: ITAT Rajkot appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/reassessment-based-unsigned-section-151-approval-invalid-itat-rajkot.html",
+          "isNew": true
+        },
+        {
+          "sr": 12,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Corporate Law | Mere BIFR Registration Cannot Confer SICA Protection Without Industrial Undertaking: SC",
+          "desc": "The post Mere BIFR Registration Cannot Confer SICA Protection Without Industrial Undertaking: SC appeared first on TaxGuru.",
+          "link": "https://taxguru.in/corporate-law/mere-bifr-registration-cannot-confer-sica-protection-without-industrial-undertaking-sc.html",
+          "isNew": true
+        },
+        {
+          "sr": 13,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Business | Zydus Lifesciences receives EIR from USFDA for Moraiya plant",
+          "desc": "Read the Zydus Lifesciences Limited announcement filed with the NSE, with the key figures and what it means for shareholders.The post Zydus Lifesciences receives EIR from USFDA for Moraiya plant appea",
+          "link": "https://taxguru.in/finance/business/zydus-lifesciences-receives-eir-from-usfda-for-moraiya-plant.html",
+          "isNew": true
+        },
+        {
+          "sr": 14,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Corporate Law | Affected Non-Party Can Challenge Allegedly Fraudulent Compromise Decree: SC",
+          "desc": "The post Affected Non-Party Can Challenge Allegedly Fraudulent Compromise Decree: SC appeared first on TaxGuru.",
+          "link": "https://taxguru.in/corporate-law/affected-non-party-challenge-allegedly-fraudulent-compromise-decree-sc.html",
+          "isNew": true
+        },
+        {
+          "sr": 15,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Business | Bharat Petroleum and Maruti Suzuki collaborate to enhance automotive across India",
+          "desc": "Read the Bharat Petroleum Corporation Limited announcement filed with the NSE, with the key figures and what it means for shareholders.The post Bharat Petroleum and Maruti Suzuki collaborate to enhanc",
+          "link": "https://taxguru.in/finance/business/bharat-petroleum-and-maruti-suzuki-collaborate-to-enhance-automotive-across-india.html",
+          "isNew": true
+        },
+        {
+          "sr": 16,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Failure to Click VC Button Cannot Defeat Right to Personal Hearing: SC",
+          "desc": "The post Failure to Click VC Button Cannot Defeat Right to Personal Hearing: SC appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/failure-click-vc-button-cannot-defeat-personal-hearing-sc.html",
+          "isNew": true
+        },
+        {
+          "sr": 17,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Resident-Payee TDS Limitation Cannot Be Extended to Non-Residents: Delhi HC",
+          "desc": "The post Resident-Payee TDS Limitation Cannot Be Extended to Non-Residents: Delhi HC appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/resident-payee-tds-limitation-cannot-extended-non-residents-delhi-hc.html",
+          "isNew": true
+        },
+        {
+          "sr": 18,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Corporate Law | Reassessment Cannot Extend Beyond Original Information Without Nexus: Calcutta HC",
+          "desc": "The post Reassessment Cannot Extend Beyond Original Information Without Nexus: Calcutta HC appeared first on TaxGuru.",
+          "link": "https://taxguru.in/corporate-law/reassessment-cannot-extend-original-information-without-nexus-calcutta-hc.html",
+          "isNew": true
+        },
+        {
+          "sr": 19,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | High Sale Price or Sale to a Developer Alone Not Alter Agricultural Character of Land: Madras HC",
+          "desc": "The post High Sale Price or Sale to a Developer Alone Not Alter Agricultural Character of Land: Madras HC appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/high-sale-price-sale-developer-not-alter-agricultural-character-land-madras-hc.html",
+          "isNew": true
+        },
+        {
+          "sr": 20,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Duplicate Bank Deposit Entries Cannot Justify Reassessment Beyond Three Years: ITAT Amritsar",
+          "desc": "The post Duplicate Bank Deposit Entries Cannot Justify Reassessment Beyond Three Years: ITAT Amritsar appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/duplicate-bank-deposit-entries-cannot-justify-reassessment-years-itat-amritsar.html",
+          "isNew": true
+        },
+        {
+          "sr": 21,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | GST Hearing Notice Served Through WhatsApp Is Invalid: Gujarat HC",
+          "desc": "The post GST Hearing Notice Served Through WhatsApp Is Invalid: Gujarat HC appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gst-hearing-notice-served-whatsapp-invalid-gujarat-hc.html",
+          "isNew": true
+        },
+        {
+          "sr": 22,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | Mere Non-Generation of E-Way Bill Cannot Justify Penalty: GSTAT Ernakulam",
+          "desc": "The post Mere Non-Generation of E-Way Bill Cannot Justify Penalty: GSTAT Ernakulam appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/mere-non-generation-bill-cannot-justify-penalty-gstat-ernakulam.html",
+          "isNew": true
+        },
+        {
+          "sr": 23,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | GST Refund Recovery Without Challenging Sanction Order Invalid: Bombay HC",
+          "desc": "The post GST Refund Recovery Without Challenging Sanction Order Invalid: Bombay HC appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gst-refund-recovery-without-challenging-sanction-order-invalid-bombay-hc.html",
+          "isNew": true
+        },
+        {
+          "sr": 24,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Service Tax | CENVAT Refund Cannot Be Denied Without Rule 14 Proceedings: CESTAT Bangalore",
+          "desc": "The post CENVAT Refund Cannot Be Denied Without Rule 14 Proceedings: CESTAT Bangalore appeared first on TaxGuru.",
+          "link": "https://taxguru.in/service-tax/cenvat-refund-cannot-denied-without-rule-14-proceedings-cestat-bangalore.html",
+          "isNew": true
+        },
+        {
+          "sr": 25,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Penalty Under Sections 271(1)(c) and 270A Unsustainable on Mere Estimated Business Profits: ITAT Cochin",
+          "desc": "The post Penalty Under Sections 271(1)(c) and 270A Unsustainable on Mere Estimated Business Profits: ITAT Cochin appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/penalty-sections-271-1-270a-unsustainable-mere-estimated-business-profits-itat-cochin.html",
+          "isNew": true
+        },
+        {
+          "sr": 26,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | CIT(A) Cannot Dismiss Appeal for Non-Prosecution Without Deciding Grounds on Merits: ITAT Indore",
+          "desc": "The post CIT(A) Cannot Dismiss Appeal for Non-Prosecution Without Deciding Grounds on Merits: ITAT Indore appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/cit-cannot-dismiss-appeal-non-prosecution-without-deciding-grounds-merits-itat-indore.html",
+          "isNew": true
+        },
+        {
+          "sr": 27,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Section 270A Penalty Unsustainable on Estimated Income Without Rejection of Books: ITAT Mumbai",
+          "desc": "The post Section 270A Penalty Unsustainable on Estimated Income Without Rejection of Books: ITAT Mumbai appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/section-270a-penalty-unsustainable-estimated-income-without-rejection-books-itat-mumbai.html",
+          "isNew": true
+        },
+        {
+          "sr": 28,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Company Law | Neelachal Ispat Nigam Merger With Tata Steel Sanctioned: NCLT Cuttack",
+          "desc": "The post Neelachal Ispat Nigam Merger With Tata Steel Sanctioned: NCLT Cuttack appeared first on TaxGuru.",
+          "link": "https://taxguru.in/company-law/neelachal-ispat-nigam-merger-tata-steel-sanctioned-nclt-cuttack.html",
+          "isNew": true
+        },
+        {
+          "sr": 29,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Company Law | Resigned Director Not Personally Liable for Company Rent: Karnataka HC",
+          "desc": "The post Resigned Director Not Personally Liable for Company Rent: Karnataka HC appeared first on TaxGuru.",
+          "link": "https://taxguru.in/company-law/resigned-director-not-personally-liable-company-rent-karnataka-hc.html",
+          "isNew": true
+        },
+        {
+          "sr": 30,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Corporate Law | NCLT Ahmedabad Approves Revival Scheme Offering Full Payment to Creditors",
+          "desc": "The post NCLT Ahmedabad Approves Revival Scheme Offering Full Payment to Creditors appeared first on TaxGuru.",
+          "link": "https://taxguru.in/corporate-law/nclt-ahmedabad-approves-revival-scheme-offering-full-payment-creditors.html",
+          "isNew": true
+        },
+        {
+          "sr": 31,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Business | ONGC Videsh, Reliance and Repsol to develop Venezuelan oil block",
+          "desc": "Read the Oil &#038; Natural Gas Corporation Limited announcement filed with the NSE, with the key figures and what it means for shareholders.The post ONGC Videsh, Reliance and Repsol to develop Venezu",
+          "link": "https://taxguru.in/finance/business/ongc-videsh-reliance-and-repsol-to-develop-venezuelan-oil-block.html",
+          "isNew": true
+        },
+        {
+          "sr": 32,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | Orissa HC Rejects Bail in Alleged Rs.379 Crore GST ITC Fraud Case",
+          "desc": "The post Orissa HC Rejects Bail in Alleged Rs.379 Crore GST ITC Fraud Case appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/orissa-hc-rejects-bail-alleged-rs-379-crore-gst-itc-fraud-case.html",
+          "isNew": true
+        },
+        {
+          "sr": 33,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | GST Demand Beyond Show Cause Notice Invalid: GSTAT Dehradun",
+          "desc": "The post GST Demand Beyond Show Cause Notice Invalid: GSTAT Dehradun appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gst-demand-show-notice-invalid-gstat-dehradun.html",
+          "isNew": true
+        },
+        {
+          "sr": 34,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | GSTR-1 and E-Way Bills Alone Do Not Establish Receipt of Goods: NCLAT Delhi",
+          "desc": "The post GSTR-1 and E-Way Bills Alone Do Not Establish Receipt of Goods: NCLAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gstr-1-bills-not-establish-receipt-goods-nclat-delhi.html",
+          "isNew": true
+        },
+        {
+          "sr": 35,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Section 14A Disallowance Invalid Without Account-Based Satisfaction: ITAT Mumbai",
+          "desc": "The post Section 14A Disallowance Invalid Without Account-Based Satisfaction: ITAT Mumbai appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/section-14a-disallowance-invalid-without-account-based-satisfaction-itat-mumbai.html",
+          "isNew": true
+        },
+        {
+          "sr": 36,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Corporate Law | Main Accused’s Death Does Not Automatically Abate PMLA Case Against Co-Accused: Madras HC",
+          "desc": "The post Main Accused’s Death Does Not Automatically Abate PMLA Case Against Co-Accused: Madras HC appeared first on TaxGuru.",
+          "link": "https://taxguru.in/corporate-law/main-accuseds-death-not-automatically-abate-pmla-case-against-accused-madras-hc.html",
+          "isNew": true
+        },
+        {
+          "sr": 37,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "CA, CS, CMA | Knowing Falsehood Essential for Form-18 Misconduct Under Chartered Accountants Act: Calcutta HC",
+          "desc": "The post Knowing Falsehood Essential for Form-18 Misconduct Under Chartered Accountants Act: Calcutta HC appeared first on TaxGuru.",
+          "link": "https://taxguru.in/chartered-accountant/knowing-falsehood-essential-form-18-misconduct-chartered-accountants-act-calcutta-hc.html",
+          "isNew": true
+        },
+        {
+          "sr": 38,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Section 44AD Addition Alone Cannot Justify Concealment Penalty: ITAT Chennai",
+          "desc": "The post Section 44AD Addition Alone Cannot Justify Concealment Penalty: ITAT Chennai appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/section-44ad-addition-cannot-justify-concealment-penalty-itat-chennai.html",
+          "isNew": true
+        },
+        {
+          "sr": 39,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Section 271AAB Penalty Invalid Without Specifying Applicable Limb: ITAT Chennai",
+          "desc": "The post Section 271AAB Penalty Invalid Without Specifying Applicable Limb: ITAT Chennai appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/section-271aab-penalty-invalid-without-applicable-limb-itat-chennai.html",
+          "isNew": true
+        },
+        {
+          "sr": 40,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | GST ITC Denial for Supplier Default: SC to Decide Section 16(2)(c) Dispute",
+          "desc": "The post GST ITC Denial for Supplier Default: SC to Decide Section 16(2)(c) Dispute appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gst-itc-denial-supplier-default-sc-decide-section-16-2-dispute.html",
+          "isNew": true
+        },
+        {
+          "sr": 41,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | No TDS on Dealer Discounts and Defective Product Rebates: ITAT Mumbai",
+          "desc": "The post No TDS on Dealer Discounts and Defective Product Rebates: ITAT Mumbai appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/no-tds-dealer-discounts-defective-product-rebates-itat-mumbai.html",
+          "isNew": true
+        },
+        {
+          "sr": 42,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Commercial Rent Alone Cannot Bar Section 12AB Registration: ITAT Chennai",
+          "desc": "The post Commercial Rent Alone Cannot Bar Section 12AB Registration: ITAT Chennai appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/commercial-rent-cannot-bar-section-12ab-registration-itat-chennai.html",
+          "isNew": true
+        },
+        {
+          "sr": 43,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | ITAT Agra Condones 187-Day Delay in ₹3.16 Crore Appeal Due to Non-Service of Order",
+          "desc": "The post ITAT Agra Condones 187-Day Delay in ₹3.16 Crore Appeal Due to Non-Service of Order appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/itat-agra-condones-187-day-delay-rs-3-16-crore-appeal-due-non-service-order.html",
+          "isNew": true
+        },
+        {
+          "sr": 44,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Rejection of Debatable Tax Claims Cannot Automatically Attract Section 270A Penalty: ITAT Chennai",
+          "desc": "The post Rejection of Debatable Tax Claims Cannot Automatically Attract Section 270A Penalty: ITAT Chennai appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/rejection-debatable-tax-claims-cannot-automatically-attract-section-270a-penalty-itat-chennai.html",
+          "isNew": true
+        },
+        {
+          "sr": 45,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Section 194J TDS Cannot Automatically Deny Section 44AD Benefit: ITAT Mumbai",
+          "desc": "The post Section 194J TDS Cannot Automatically Deny Section 44AD Benefit: ITAT Mumbai appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/section-194j-tds-cannot-automatically-deny-section-44ad-benefit-itat-mumbai.html",
+          "isNew": true
+        },
+        {
+          "sr": 46,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | Defective GST Appeals Cannot Remain Pending Indefinitely: GSTAT Ghaziabad",
+          "desc": "The post Defective GST Appeals Cannot Remain Pending Indefinitely: GSTAT Ghaziabad appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/defective-gst-appeals-cannot-remain-pending-indefinitely-gstat-ghaziabad.html",
+          "isNew": true
+        },
+        {
+          "sr": 47,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | GST Demand Upheld on Uncancelled E-Way Bills Without Cancellation Evidence: GSTAT Cuttack",
+          "desc": "The post GST Demand Upheld on Uncancelled E-Way Bills Without Cancellation Evidence: GSTAT Cuttack appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gst-demand-upheld-uncancelled-bills-without-cancellation-evidence-gstat-cuttack.html",
+          "isNew": true
+        },
+        {
+          "sr": 48,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | GSTR-9 Table 8C Disclosure Alone Insufficient for ITC Reversal: GSTAT Lucknow",
+          "desc": "The post GSTR-9 Table 8C Disclosure Alone Insufficient for ITC Reversal: GSTAT Lucknow appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gstr-9-table-8c-disclosure-insufficient-itc-reversal-gstat-lucknow.html",
+          "isNew": true
+        },
+        {
+          "sr": 49,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Software Product Companies Cannot Be Compared With Captive Software Developers: ITAT Delhi",
+          "desc": "The post Software Product Companies Cannot Be Compared With Captive Software Developers: ITAT Delhi  appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/software-product-companies-cannot-compared-captive-software-developers-itat-delhi.html",
+          "isNew": true
+        },
+        {
+          "sr": 50,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | RBI Penalty for Regulatory Reporting Delay Allowed as Business Expenditure: ITAT Cochin",
+          "desc": "The post RBI Penalty for Regulatory Reporting Delay Allowed as Business Expenditure: ITAT Cochin appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/rbi-penalty-regulatory-reporting-delay-allowed-business-expenditure-itat-cochin.html",
+          "isNew": true
+        },
+        {
+          "sr": 51,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Debatable PF/ESI Disallowance Beyond Scope of Section 143(1): ITAT Bangalore",
+          "desc": "The post Debatable PF/ESI Disallowance Beyond Scope of Section 143(1): ITAT Bangalore appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/debatable-pf-esi-disallowance-scope-section-143-1-itat-bangalore.html",
+          "isNew": true
+        },
+        {
+          "sr": 52,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Section 80P Deduction Allowed on Income Tax Refund Interest: ITAT Ahmedabad",
+          "desc": "The post Section 80P Deduction Allowed on Income Tax Refund Interest: ITAT Ahmedabad appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/section-80p-deduction-allowed-income-tax-refund-interest-itat-ahmedabad.html",
+          "isNew": true
+        },
+        {
+          "sr": 53,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | GST Appeal Must Be Decided on Merits Despite Non-Appearance: GSTAT Pune",
+          "desc": "The post GST Appeal Must Be Decided on Merits Despite Non-Appearance: GSTAT Pune appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gst-appeal-decided-merits-non-appearance-gstat-pune.html",
+          "isNew": true
+        },
+        {
+          "sr": 54,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | GST Penalty Unsustainable for Co-Supplier’s GSTIN Error or Common Accountant Alone: GSTAT Lucknow",
+          "desc": "The post GST Penalty Unsustainable for Co-Supplier’s GSTIN Error or Common Accountant Alone: GSTAT Lucknow appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gst-penalty-unsustainable-suppliers-gstin-error-common-accountant-gstat-lucknow.html",
+          "isNew": true
+        },
+        {
+          "sr": 55,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | GST Fraud Amount Alone Cannot Justify Detention: P&#038;H HC Grants Bail in ₹22.74 Cr ITC Case",
+          "desc": "The post GST Fraud Amount Alone Cannot Justify Detention: P&#038;H HC Grants Bail in ₹22.74 Cr ITC Case appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gst-fraud-amount-cannot-justify-detention-hc-grants-bail-rs-22-74-cr-itc-case.html",
+          "isNew": true
+        },
+        {
+          "sr": 56,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | Excess Output GST Cannot Be Claimed as Input Tax Credit: GSTAT Agra",
+          "desc": "The post Excess Output GST Cannot Be Claimed as Input Tax Credit: GSTAT Agra appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/excess-output-gst-cannot-claimed-input-tax-credit-gstat-agra.html",
+          "isNew": true
+        },
+        {
+          "sr": 57,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | Outstanding GST Interest Cannot Automatically Justify Penalty on Entire Tax: GSTAT Agra",
+          "desc": "The post Outstanding GST Interest Cannot Automatically Justify Penalty on Entire Tax: GSTAT Agra appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/outstanding-gst-interest-cannot-automatically-justify-penalty-entire-tax-gstat-agra.html",
+          "isNew": true
+        },
+        {
+          "sr": 58,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Custom Duty | ER-2 Returns Disclosure Bars Extended Customs Duty Demand: CESTAT Delhi",
+          "desc": "The post ER-2 Returns Disclosure Bars Extended Customs Duty Demand: CESTAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/custom-duty/er-2-returns-disclosure-bars-extended-customs-duty-demand-cestat-delhi.html",
+          "isNew": true
+        },
+        {
+          "sr": 59,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Sales Already Offered to Tax Cannot Be Added Again: ITAT Delhi",
+          "desc": "The post Sales Already Offered to Tax Cannot Be Added Again: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/sales-offered-tax-cannot-added-itat-delhi.html",
+          "isNew": true
+        },
+        {
+          "sr": 60,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Company Law | Interim Stay Application Cannot Be Disposed Without Hearing Parties: NCLAT Delhi",
+          "desc": "The post Interim Stay Application Cannot Be Disposed Without Hearing Parties: NCLAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/company-law/interim-stay-application-cannot-disposed-without-hearing-parties-nclat-delhi.html",
+          "isNew": true
+        },
+        {
+          "sr": 61,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Company Law | Non-Payment of Operational Debt Alone Cannot Establish Fraudulent CIRP: NCLT Mumbai",
+          "desc": "The post Non-Payment of Operational Debt Alone Cannot Establish Fraudulent CIRP: NCLT Mumbai appeared first on TaxGuru.",
+          "link": "https://taxguru.in/company-law/non-payment-operational-debt-cannot-establish-fraudulent-cirp-nclt-mumbai.html",
+          "isNew": true
+        },
+        {
+          "sr": 62,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | ITAT Grants Anushka Sharma Rs. 81.49 Lakh Tax Disallowance Relief",
+          "desc": "The post ITAT Grants Anushka Sharma Rs. 81.49 Lakh Tax Disallowance Relief appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/itat-grants-anushka-sharma-rs-81-49-lakh-tax-disallowance-relief.html",
+          "isNew": true
+        },
+        {
+          "sr": 63,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | Time-Barred GST Appeal Does Not Bar Erroneous Refund Recovery Proceedings: Karnataka HC",
+          "desc": "The post Time-Barred GST Appeal Does Not Bar Erroneous Refund Recovery Proceedings: Karnataka HC appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/time-barred-gst-appeal-not-bar-erroneous-refund-recovery-proceedings-karnataka-hc.html",
+          "isNew": true
+        },
+        {
+          "sr": 64,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | Retrospective Section 16(5) Overrides ITC Time Limit Under Section 16(4): GSTAT Raipur",
+          "desc": "The post Retrospective Section 16(5) Overrides ITC Time Limit Under Section 16(4): GSTAT Raipur appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/retrospective-section-16-5-overrides-itc-time-limit-section-16-4-gstat-raipur.html",
+          "isNew": true
+        },
+        {
+          "sr": 65,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | GST Classification Dispute Cannot Justify Section 74 Invocation: Calcutta HC",
+          "desc": "The post GST Classification Dispute Cannot Justify Section 74 Invocation: Calcutta HC appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gst-classification-dispute-cannot-justify-section-74-invocation-calcutta-hc.html",
+          "isNew": true
+        },
+        {
+          "sr": 66,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | State GST Officer Can Process Refund Without Central Sanction: GSTAT Raipur",
+          "desc": "The post State GST Officer Can Process Refund Without Central Sanction: GSTAT Raipur appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/state-gst-officer-process-refund-without-central-sanction-gstat-raipur.html",
+          "isNew": true
+        },
+        {
+          "sr": 67,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Corporate Law | Writ Court Cannot Order Unrelated Income Tax Enquiry: Calcutta HC",
+          "desc": "The post Writ Court Cannot Order Unrelated Income Tax Enquiry: Calcutta HC appeared first on TaxGuru.",
+          "link": "https://taxguru.in/corporate-law/writ-court-cannot-order-unrelated-income-tax-enquiry-calcutta-hc.html",
+          "isNew": true
+        },
+        {
+          "sr": 68,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | GSTR-9 Reporting Error Alone Cannot Determine ITC Availment: GSTAT Raipur",
+          "desc": "The post GSTR-9 Reporting Error Alone Cannot Determine ITC Availment: GSTAT Raipur appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gstr-9-reporting-error-cannot-determine-itc-availment-gstat-raipur.html",
+          "isNew": true
+        },
+        {
+          "sr": 69,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Unverified WhatsApp Notings Cannot Establish Undisclosed Business Income: ITAT Delhi",
+          "desc": "The post Unverified WhatsApp Notings Cannot Establish Undisclosed Business Income: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/unverified-whatsapp-notings-cannot-establish-undisclosed-business-income-itat-delhi.html",
+          "isNew": true
+        },
+        {
+          "sr": 70,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | Rajasthan HC Directs Compliance with SC Guidelines on Parallel GST Proceedings",
+          "desc": "The post Rajasthan HC Directs Compliance with SC Guidelines on Parallel GST Proceedings appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/rajasthan-hc-directs-compliance-sc-guidelines-parallel-gst-proceedings.html",
+          "isNew": true
+        },
+        {
+          "sr": 71,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | Omitted GST Rule 96(10) Cannot Restrict Pending IGST Refund Claims: Rajasthan HC",
+          "desc": "The post Omitted GST Rule 96(10) Cannot Restrict Pending IGST Refund Claims: Rajasthan HC appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/omitted-gst-rule-96-10-cannot-restrict-pending-igst-refund-claims-rajasthan-hc.html",
+          "isNew": true
+        },
+        {
+          "sr": 72,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Company Law | Demerger Approval Does Not Extinguish Existing Statutory Liabilities: NCLT Ahmedabad",
+          "desc": "The post Demerger Approval Does Not Extinguish Existing Statutory Liabilities: NCLT Ahmedabad appeared first on TaxGuru.",
+          "link": "https://taxguru.in/company-law/demerger-approval-not-extinguish-existing-statutory-liabilities-nclt-ahmedabad.html",
+          "isNew": true
+        },
+        {
+          "sr": 73,
           "date": "16 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -440,7 +1170,7 @@
           "isNew": false
         },
         {
-          "sr": 2,
+          "sr": 74,
           "date": "16 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -450,7 +1180,7 @@
           "isNew": false
         },
         {
-          "sr": 3,
+          "sr": 75,
           "date": "16 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -458,731 +1188,11 @@
           "desc": "The post Section 143(1) Adjustment Pending Before CIT(A) Cannot Be Challenged Through Separate Assessment Appeal: ITAT Delhi appeared first on TaxGuru.",
           "link": "https://taxguru.in/income-tax/section-143-1-adjustment-pending-cit-cannot-challenged-separate-assessment-appeal-itat-delhi.html",
           "isNew": false
-        },
-        {
-          "sr": 4,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Goods and Services Tax | GST ITC Cannot Be Established Merely Through Invoices and Bank Payments: GSTAT Agra",
-          "desc": "The post GST ITC Cannot Be Established Merely Through Invoices and Bank Payments: GSTAT Agra appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/gst-itc-cannot-established-invoices-bank-payments-gstat-agra.html",
-          "isNew": false
-        },
-        {
-          "sr": 5,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Goods and Services Tax | GST Refund Cannot Exceed Amount Claimed in Form GST RFD-10A in Present Case: GSTAT Jalandhar",
-          "desc": "The post GST Refund Cannot Exceed Amount Claimed in Form GST RFD-10A in Present Case: GSTAT Jalandhar appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/gst-refund-cannot-exceed-amount-claimed-form-gst-rfd-10a-present-case-gstat-jalandhar.html",
-          "isNew": false
-        },
-        {
-          "sr": 6,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Goods and Services Tax | GST Refund on Inverted Duty Structure Cannot Be Denied for Metro Works Contracts: Karnataka HC",
-          "desc": "The post GST Refund on Inverted Duty Structure Cannot Be Denied for Metro Works Contracts: Karnataka HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/gst-refund-inverted-duty-structure-cannot-denied-metro-works-contracts-karnataka-hc.html",
-          "isNew": false
-        },
-        {
-          "sr": 7,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Goods and Services Tax | GST Waiver Order Under Section 128A Cannot Be Declared Void Beyond Rule 164: Madras HC",
-          "desc": "The post GST Waiver Order Under Section 128A Cannot Be Declared Void Beyond Rule 164: Madras HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/gst-waiver-order-section-128a-cannot-declared-void-rule-164-madras-hc.html",
-          "isNew": false
-        },
-        {
-          "sr": 8,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Goods and Services Tax | Prior Recovery From Supplier Not Mandatory Before ITC Denial: GSTAT Pune",
-          "desc": "The post Prior Recovery From Supplier Not Mandatory Before ITC Denial: GSTAT Pune appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/prior-recovery-supplier-not-mandatory-itc-denial-gstat-pune.html",
-          "isNew": false
-        },
-        {
-          "sr": 9,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Service Tax | Liquidated Damages for Contractual Breach Not Liable to Service Tax: CESTAT Delhi",
-          "desc": "The post Liquidated Damages for Contractual Breach Not Liable to Service Tax: CESTAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/service-tax/penalty-collected-delayed-toll-installments-liquidated-damages-not-taxable-66e-cestat-quashes-rs-1-52-crore-service-tax-demand.html",
-          "isNew": false
-        },
-        {
-          "sr": 10,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Corporate Law | Mere Loan Repayment Default Cannot Constitute Cheating: Bombay High Court",
-          "desc": "The post Mere Loan Repayment Default Cannot Constitute Cheating: Bombay High Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/mere-loan-repayment-default-cannot-constitute-cheating-bombay-high-court.html",
-          "isNew": false
-        },
-        {
-          "sr": 11,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Custom Duty | Customs Appeal Delay Beyond Statutory 30 Days Cannot Be Condoned: Delhi HC",
-          "desc": "The post Customs Appeal Delay Beyond Statutory 30 Days Cannot Be Condoned: Delhi HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/custom-duty/customs-appeal-delay-statutory-30-days-cannot-condoned-delhi-hc.html",
-          "isNew": false
-        },
-        {
-          "sr": 12,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Goods and Services Tax | Allahabad HC Grants Interim Stay on GST Payment in Mining Royalty Dispute",
-          "desc": "The post Allahabad HC Grants Interim Stay on GST Payment in Mining Royalty Dispute appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/allahabad-hc-grants-interim-stay-gst-payment-mining-royalty-dispute.html",
-          "isNew": false
-        },
-        {
-          "sr": 13,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | FCRA Violation Cannot Automatically Cancel 12AB and 80G Benefits: ITAT Chennai",
-          "desc": "The post FCRA Violation Cannot Automatically Cancel 12AB and 80G Benefits: ITAT Chennai appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/fcra-violation-cannot-automatically-cancel-12ab-80g-benefits-itat-chennai.html",
-          "isNew": false
-        },
-        {
-          "sr": 14,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Contingent Employee Reimbursements Are Not Profits in Lieu of Salary: ITAT Delhi",
-          "desc": "The post Contingent Employee Reimbursements Are Not Profits in Lieu of Salary: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/contingent-employee-reimbursements-not-profits-lieu-salary-itat-delhi.html",
-          "isNew": false
-        },
-        {
-          "sr": 15,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | IBC Clean Slate Principle Overrides Tax Demands; Production Loss Cannot Be Restricted Without Technical Evidence: ITAT Mumbai",
-          "desc": "The post IBC Clean Slate Principle Overrides Tax Demands; Production Loss Cannot Be Restricted Without Technical Evidence: ITAT Mumbai appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/ibc-clean-slate-principle-overrides-tax-demands-production-loss-cannot-restricted-without-technical-evidence-itat-mumbai.html",
-          "isNew": false
-        },
-        {
-          "sr": 16,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | TPO Cannot Fix Nil ALP Without Prescribed Benchmarking; Non-Deduction of TDS Cannot Bar Depreciation: ITAT Mumbai",
-          "desc": "The post TPO Cannot Fix Nil ALP Without Prescribed Benchmarking; Non-Deduction of TDS Cannot Bar Depreciation: ITAT Mumbai appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/tpo-cannot-fix-nil-alp-without-prescribed-benchmarking-non-deduction-tds-cannot-bar-depreciation-itat-mumbai.html",
-          "isNew": false
-        },
-        {
-          "sr": 17,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Income Already Taxed in Wife’s Hands Cannot Be Added Again in Husband’s Hands: Madras HC",
-          "desc": "The post Income Already Taxed in Wife’s Hands Cannot Be Added Again in Husband’s Hands: Madras HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/income-taxed-wifes-hands-cannot-added-husbands-hands-madras-hc.html",
-          "isNew": false
-        },
-        {
-          "sr": 18,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Section 80P Deduction Allowed After Condonation of Delay in Filing ITR: ITAT Cochin",
-          "desc": "The post Section 80P Deduction Allowed After Condonation of Delay in Filing ITR: ITAT Cochin appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-80p-deduction-allowed-condonation-delay-filing-itr-itat-cochin.html",
-          "isNew": false
-        },
-        {
-          "sr": 19,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Section 80IB Deduction Not Deductible from Profits for Section 80HHC: P&#038;H HC",
-          "desc": "The post Section 80IB Deduction Not Deductible from Profits for Section 80HHC: P&#038;H HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-80ib-deduction-not-deductible-profits-section-80hhc-hc.html",
-          "isNew": false
-        },
-        {
-          "sr": 20,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Goods and Services Tax | GST ITC Denied on Invoices Without Recipient GSTIN and Buyer Debit Notes: GSTAT Agra",
-          "desc": "The post GST ITC Denied on Invoices Without Recipient GSTIN and Buyer Debit Notes: GSTAT Agra appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/gst-itc-denied-invoices-without-recipient-gstin-buyer-debit-notes-gstat-agra.html",
-          "isNew": false
-        },
-        {
-          "sr": 21,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Section 234E Late Fee for Pre-June 2015 TDS Period Invalid: ITAT Chennai",
-          "desc": "The post Section 234E Late Fee for Pre-June 2015 TDS Period Invalid: ITAT Chennai appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-234e-late-fee-pre-june-2015-tds-period-invalid-itat-chennai.html",
-          "isNew": false
-        },
-        {
-          "sr": 22,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Goods and Services Tax | CIF Ocean Freight Interest Refund Cannot Be Denied for Principal IGST Credit: GSTAT Raipur",
-          "desc": "The post CIF Ocean Freight Interest Refund Cannot Be Denied for Principal IGST Credit: GSTAT Raipur appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/cif-ocean-freight-interest-refund-cannot-denied-principal-igst-credit-gstat-raipur.html",
-          "isNew": false
-        },
-        {
-          "sr": 23,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Goods and Services Tax | Delhi HC Allows GST Appeal Amid Pending Limitation Dispute Before SC",
-          "desc": "The post Delhi HC Allows GST Appeal Amid Pending Limitation Dispute Before SC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/delhi-hc-gst-appeal-pending-limitation-dispute-sc.html",
-          "isNew": false
-        },
-        {
-          "sr": 24,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Goods and Services Tax | No GST Interest on Wrongly Availed but Unutilised ITC: GSTAT Raipur",
-          "desc": "The post No GST Interest on Wrongly Availed but Unutilised ITC: GSTAT Raipur appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/no-gst-interest-wrongly-availed-unutilised-itc-gstat-raipur.html",
-          "isNew": false
-        },
-        {
-          "sr": 25,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Goods and Services Tax | Higher Historical Refund Calculation Cannot Justify Entire GST Refund Recovery: GSTAT Raipur",
-          "desc": "The post Higher Historical Refund Calculation Cannot Justify Entire GST Refund Recovery: GSTAT Raipur appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/higher-historical-refund-calculation-cannot-justify-entire-gst-refund-recovery-gstat-raipur.html",
-          "isNew": false
-        },
-        {
-          "sr": 26,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Goods and Services Tax | CA Certificate Not Mandatory for Inverted Duty ITC Refund: GSTAT Raipur",
-          "desc": "The post CA Certificate Not Mandatory for Inverted Duty ITC Refund: GSTAT Raipur appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/ca-certificate-not-mandatory-inverted-duty-itc-refund-gstat-raipur.html",
-          "isNew": false
-        },
-        {
-          "sr": 27,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Goods and Services Tax | Empty Business Premises Alone Do Not Prove Tax Evasion: Agra GSTAT",
-          "desc": "The post Empty Business Premises Alone Do Not Prove Tax Evasion: Agra GSTAT appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/empty-business-premises-not-prove-tax-evasion-agra-gstat.html",
-          "isNew": false
-        },
-        {
-          "sr": 28,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Suppressed Sales Taxable Without Allowing Double Deduction of Expenses: ITAT Mumbai",
-          "desc": "The post Suppressed Sales Taxable Without Allowing Double Deduction of Expenses: ITAT Mumbai appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/suppressed-sales-taxable-without-allowing-double-deduction-expenses-itat-mumbai.html",
-          "isNew": false
-        },
-        {
-          "sr": 29,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Balance 50% Additional Depreciation Allowable in Subsequent Year: Madras HC",
-          "desc": "The post Balance 50% Additional Depreciation Allowable in Subsequent Year: Madras HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/balance-50-percent-additional-depreciation-allowable-subsequent-year-madras-hc.html",
-          "isNew": false
-        },
-        {
-          "sr": 30,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | GST Invoices and Bank Payments Alone Cannot Establish Genuine Expenditure: ITAT Delhi",
-          "desc": "The post GST Invoices and Bank Payments Alone Cannot Establish Genuine Expenditure: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/gst-invoices-bank-payments-cannot-establish-genuine-expenditure-itat-delhi.html",
-          "isNew": false
-        },
-        {
-          "sr": 31,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Custom Duty | SC Permits Release of Seized Gold Pending Customs Department Appeal",
-          "desc": "The post SC Permits Release of Seized Gold Pending Customs Department Appeal appeared first on TaxGuru.",
-          "link": "https://taxguru.in/custom-duty/sc-permits-release-seized-gold-pending-customs-department-appeal.html",
-          "isNew": false
-        },
-        {
-          "sr": 32,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Section 10(23C)(iv) Exemption Remanded Pending Supreme Court Ruling: ITAT Chennai",
-          "desc": "The post Section 10(23C)(iv) Exemption Remanded Pending Supreme Court Ruling: ITAT Chennai appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-10-23c-iv-exemption-remanded-pending-supreme-court-ruling-itat-chennai.html",
-          "isNew": false
-        },
-        {
-          "sr": 33,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Goods and Services Tax | Gauhati HC Restores GST Registration Despite Expiry of Revocation Limitation",
-          "desc": "The post Gauhati HC Restores GST Registration Despite Expiry of Revocation Limitation appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/gauhati-hc-restores-gst-registration-expiry-revocation-limitation.html",
-          "isNew": false
-        },
-        {
-          "sr": 34,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Goods and Services Tax | Omitted GST Rule 89(4B) Cannot Apply to Pending Refund Proceedings: Bombay HC",
-          "desc": "The post Omitted GST Rule 89(4B) Cannot Apply to Pending Refund Proceedings: Bombay HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/omitted-gst-rule-89-4b-cannot-apply-pending-refund-proceedings-bombay-hc.html",
-          "isNew": false
-        },
-        {
-          "sr": 35,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Corporate Law | PMLA Bank Account Freezing Without Recorded Reasons Invalid: Gauhati HC",
-          "desc": "The post PMLA Bank Account Freezing Without Recorded Reasons Invalid: Gauhati HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/pmla-bank-account-freezing-without-recorded-reasons-invalid-gauhati-hc.html",
-          "isNew": false
-        },
-        {
-          "sr": 36,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Bombay HC Permits Fresh ITR Filing and Quashes Reassessment Proceedings",
-          "desc": "The post Bombay HC Permits Fresh ITR Filing and Quashes Reassessment Proceedings appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/bombay-hc-permits-fresh-itr-filing-quashes-reassessment-proceedings.html",
-          "isNew": false
-        },
-        {
-          "sr": 37,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Goods and Services Tax | Inter-State Sales Wrongly Assessed Under DVAT Can Be Remanded Under CST: Delhi HC",
-          "desc": "The post Inter-State Sales Wrongly Assessed Under DVAT Can Be Remanded Under CST: Delhi HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/inter-state-sales-wrongly-assessed-dvat-remanded-cst-delhi-hc.html",
-          "isNew": false
-        },
-        {
-          "sr": 38,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Goods and Services Tax | GST Criminal Antecedents Alone Cannot Justify Indefinite Detention: Orissa HC",
-          "desc": "The post GST Criminal Antecedents Alone Cannot Justify Indefinite Detention: Orissa HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/gst-criminal-antecedents-cannot-justify-indefinite-detention-orissa-hc.html",
-          "isNew": false
-        },
-        {
-          "sr": 39,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Section 43CB Does Not Apply to Developer Selling Its Own Flats: ITAT Mumbai",
-          "desc": "The post Section 43CB Does Not Apply to Developer Selling Its Own Flats: ITAT Mumbai appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-43cb-not-apply-developer-selling-flats-itat-mumbai.html",
-          "isNew": false
-        },
-        {
-          "sr": 40,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Foreign Bank Balance Increase Alone Cannot Justify Section 69A Addition: ITAT Delhi",
-          "desc": "The post Foreign Bank Balance Increase Alone Cannot Justify Section 69A Addition: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/foreign-bank-balance-increase-cannot-justify-section-69a-addition-itat-delhi.html",
-          "isNew": false
-        },
-        {
-          "sr": 41,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | ITAT Indore Deletes Search Additions Without Incriminating Material and Upholds Purchase Relief",
-          "desc": "The post ITAT Indore Deletes Search Additions Without Incriminating Material and Upholds Purchase Relief appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/itat-indore-deletes-search-additions-without-incriminating-material-upholds-purchase-relief.html",
-          "isNew": false
-        },
-        {
-          "sr": 42,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Section 263 Revision Invalid if Explanation 2 Was Not Disclosed in Show Cause Notice: ITAT Delhi",
-          "desc": "The post Section 263 Revision Invalid if Explanation 2 Was Not Disclosed in Show Cause Notice: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-263-revision-invalid-explanation-2-not-disclosed-show-notice-itat-delhi.html",
-          "isNew": false
-        },
-        {
-          "sr": 43,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Section 263 Revision Invalid Where AO Took a Possible View: ITAT Pune",
-          "desc": "The post Section 263 Revision Invalid Where AO Took a Possible View: ITAT Pune appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-263-revision-invalid-ao-view-itat-pune.html",
-          "isNew": false
-        },
-        {
-          "sr": 44,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Corporate Law | Sale Deed Challenge After 35 Years Barred by Limitation: Gujarat HC",
-          "desc": "The post Sale Deed Challenge After 35 Years Barred by Limitation: Gujarat HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/sale-deed-challenge-35-years-barred-limitation-gujarat-hc.html",
-          "isNew": false
-        },
-        {
-          "sr": 45,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Corporate Law | Sale Deed Cancellation Suit Must Be Filed Within Three Years: Supreme Court",
-          "desc": "The post Sale Deed Cancellation Suit Must Be Filed Within Three Years: Supreme Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/sale-deed-cancellation-suit-filed-years-supreme-court.html",
-          "isNew": false
-        },
-        {
-          "sr": 46,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | ITAT Hyderabad Directs LIBOR Plus 200 BPS Interest Beyond 60-Day Credit Period",
-          "desc": "The post ITAT Hyderabad Directs LIBOR Plus 200 BPS Interest Beyond 60-Day Credit Period appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/itat-hyderabad-directs-libor-200-bps-interest-60-day-credit-period.html",
-          "isNew": false
-        },
-        {
-          "sr": 47,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Extraordinary Amalgamation Events Justify Exclusion of TP Comparables: ITAT Hyderabad",
-          "desc": "The post Extraordinary Amalgamation Events Justify Exclusion of TP Comparables: ITAT Hyderabad appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/extraordinary-amalgamation-events-justify-exclusion-tp-comparables-itat-hyderabad.html",
-          "isNew": false
-        },
-        {
-          "sr": 48,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | ITAT Kolkata Rejects Lowest-Price Transfer Pricing Benchmark and Upholds Capital Subsidy Exemption",
-          "desc": "The post ITAT Kolkata Rejects Lowest-Price Transfer Pricing Benchmark and Upholds Capital Subsidy Exemption appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/itat-kolkata-rejects-lowest-price-transfer-pricing-benchmark-upholds-capital-subsidy-exemption.html",
-          "isNew": false
-        },
-        {
-          "sr": 49,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | No Separate TP Adjustment on Receivables Where Working Capital Impact Is Already Accounted For: ITAT Delhi",
-          "desc": "The post No Separate TP Adjustment on Receivables Where Working Capital Impact Is Already Accounted For: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/no-separate-tp-adjustment-receivables-working-capital-impact-accounted-itat-delhi.html",
-          "isNew": false
-        },
-        {
-          "sr": 50,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | ITAT Chandigarh Allows Stock Write-Off, Advertisement and Market Research Expenses as Business Deductions",
-          "desc": "The post ITAT Chandigarh Allows Stock Write-Off, Advertisement and Market Research Expenses as Business Deductions appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/itat-chandigarh-stock-write-off-advertisement-market-research-expenses-business-deductions.html",
-          "isNew": false
-        },
-        {
-          "sr": 51,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | No Separate TP Adjustment on AE Receivables Covered by Working Capital Adjustment: ITAT Delhi",
-          "desc": "The post No Separate TP Adjustment on AE Receivables Covered by Working Capital Adjustment: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/no-separate-tp-adjustment-ae-receivables-covered-working-capital-adjustment-itat-delhi.html",
-          "isNew": false
-        },
-        {
-          "sr": 52,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Creditworthiness Cannot Be Determined Solely From Lender&#8217;s Profits: ITAT Mumbai",
-          "desc": "The post Creditworthiness Cannot Be Determined Solely From Lender&#8217;s Profits: ITAT Mumbai appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/creditworthiness-cannot-determined-solely-lenders-profits-itat-mumbai.html",
-          "isNew": false
-        },
-        {
-          "sr": 53,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Reassessment Initiated After Search Cannot Abate Under Section 153A: ITAT Delhi",
-          "desc": "The post Reassessment Initiated After Search Cannot Abate Under Section 153A: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/reassessment-initiated-search-cannot-abate-section-153a-itat-delhi.html",
-          "isNew": false
-        },
-        {
-          "sr": 54,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Independent Survey Findings Cannot Substitute Incriminating Search Material: ITAT Mumbai",
-          "desc": "The post Independent Survey Findings Cannot Substitute Incriminating Search Material: ITAT Mumbai appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/independent-survey-findings-cannot-substitute-incriminating-search-material-itat-mumbai.html",
-          "isNew": false
-        },
-        {
-          "sr": 55,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Rs. 2 Crore Loan Addition Without Incriminating Material Quashed: ITAT Delhi",
-          "desc": "The post Rs. 2 Crore Loan Addition Without Incriminating Material Quashed: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/rs-2-crore-loan-addition-without-incriminating-material-quashed-itat-delhi.html",
-          "isNew": false
-        },
-        {
-          "sr": 56,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Retracted Statements Without Corroboration Cannot Justify Section 68 Additions: ITAT Mumbai",
-          "desc": "The post Retracted Statements Without Corroboration Cannot Justify Section 68 Additions: ITAT Mumbai appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/retracted-statements-without-corroboration-cannot-justify-section-68-additions-itat-mumbai.html",
-          "isNew": false
-        },
-        {
-          "sr": 57,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Retracted Statements Alone Cannot Justify Unabated Assessment Additions: ITAT Mumbai",
-          "desc": "The post Retracted Statements Alone Cannot Justify Unabated Assessment Additions: ITAT Mumbai appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/retracted-statements-cannot-justify-unabated-assessment-additions-itat-mumbai.html",
-          "isNew": false
-        },
-        {
-          "sr": 58,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Goods and Services Tax | Unsigned GST Notices Cannot Confer Jurisdiction on Authorities: Calcutta HC",
-          "desc": "The post Unsigned GST Notices Cannot Confer Jurisdiction on Authorities: Calcutta HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/unsigned-gst-notices-cannot-confer-jurisdiction-authorities-calcutta-hc.html",
-          "isNew": false
-        },
-        {
-          "sr": 59,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Electricity Exchange Rates Not Comparable With Continuous Power Supply: ITAT Delhi",
-          "desc": "The post Electricity Exchange Rates Not Comparable With Continuous Power Supply: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/electricity-exchange-rates-not-comparable-continuous-power-supply-itat-delhi.html",
-          "isNew": false
-        },
-        {
-          "sr": 60,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | AMP Adjustment Beyond Marketing Fund Reimbursement Unsustainable: ITAT Delhi",
-          "desc": "The post AMP Adjustment Beyond Marketing Fund Reimbursement Unsustainable: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/amp-adjustment-marketing-fund-reimbursement-unsustainable-itat-delhi.html",
-          "isNew": false
-        },
-        {
-          "sr": 61,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | AMP Expenses Not International Transaction Without Evidence of Agreement: ITAT Delhi",
-          "desc": "The post AMP Expenses Not International Transaction Without Evidence of Agreement: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/amp-expenses-not-international-transaction-without-evidence-agreement-itat-delhi.html",
-          "isNew": false
-        },
-        {
-          "sr": 62,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Third-Party Clinical Trials Eligible for Section 35(1)(iv) Deduction: ITAT Pune",
-          "desc": "The post Third-Party Clinical Trials Eligible for Section 35(1)(iv) Deduction: ITAT Pune appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/party-clinical-trials-eligible-section-35-1-iv-deduction-itat-pune.html",
-          "isNew": false
-        },
-        {
-          "sr": 63,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Corporate Law | Lawyer Can Observe Customs Interrogation Beyond Hearing Distance: Supreme Court",
-          "desc": "The post Lawyer Can Observe Customs Interrogation Beyond Hearing Distance: Supreme Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/lawyer-observe-customs-interrogation-hearing-distance-supreme-court.html",
-          "isNew": false
-        },
-        {
-          "sr": 64,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Medical Freebies Disallowance Cannot Rest on Mere Suspicion: ITAT Mumbai",
-          "desc": "The post Medical Freebies Disallowance Cannot Rest on Mere Suspicion: ITAT Mumbai appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/medical-freebies-disallowance-cannot-rest-mere-suspicion-itat-mumbai.html",
-          "isNew": false
-        },
-        {
-          "sr": 65,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Bad Debt Recoveries Require Verification of Earlier Deduction: ITAT Mumbai",
-          "desc": "The post Bad Debt Recoveries Require Verification of Earlier Deduction: ITAT Mumbai appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/bad-debt-recoveries-require-verification-earlier-deduction-itat-mumbai.html",
-          "isNew": false
-        },
-        {
-          "sr": 66,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | RBI Accounting Amortisation Cannot Restrict Statutory Tax Deduction: ITAT Mumbai",
-          "desc": "The post RBI Accounting Amortisation Cannot Restrict Statutory Tax Deduction: ITAT Mumbai appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/rbi-accounting-amortisation-cannot-restrict-statutory-tax-deduction-itat-mumbai.html",
-          "isNew": false
-        },
-        {
-          "sr": 67,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Bombay HC Quashes Reassessment Beyond Three Years Without PCCIT Approval",
-          "desc": "The post Bombay HC Quashes Reassessment Beyond Three Years Without PCCIT Approval appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/bombay-hc-quashes-reassessment-years-without-pccit-approval.html",
-          "isNew": false
-        },
-        {
-          "sr": 68,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | ITAT Mumbai Quashes Reassessment Beyond Three Years for Invalid PCIT Approval",
-          "desc": "The post ITAT Mumbai Quashes Reassessment Beyond Three Years for Invalid PCIT Approval appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/itat-mumbai-quashes-reassessment-years-invalid-pcit-approval.html",
-          "isNew": false
-        },
-        {
-          "sr": 69,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Reassessment Beyond Three Years Without Valid Section 151 Sanction Quashed",
-          "desc": "The post Reassessment Beyond Three Years Without Valid Section 151 Sanction Quashed appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/reassessment-years-without-valid-section-151-sanction-quashed.html",
-          "isNew": false
-        },
-        {
-          "sr": 70,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | CSR Expenses of ₹2.02 Crore Allowed for AY 2014-15: ITAT Ranchi",
-          "desc": "The post CSR Expenses of ₹2.02 Crore Allowed for AY 2014-15: ITAT Ranchi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/csr-expenses-rs-2-02-crore-allowed-ay-2014-15-itat-ranchi.html",
-          "isNew": false
-        },
-        {
-          "sr": 71,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | CSR and Sustainable Development Expenses Allowed for AY 2013-14: ITAT Ranchi",
-          "desc": "The post CSR and Sustainable Development Expenses Allowed for AY 2013-14: ITAT Ranchi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/csr-sustainable-development-expenses-allowed-ay-2013-14-itat-ranchi.html",
-          "isNew": false
-        },
-        {
-          "sr": 72,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Forex Gains Are Operating Income; ITAT Delhi Deletes Interest on AE Receivables",
-          "desc": "The post Forex Gains Are Operating Income; ITAT Delhi Deletes Interest on AE Receivables appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/forex-gains-operating-income-itat-delhi-deletes-interest-ae-receivables.html",
-          "isNew": false
-        },
-        {
-          "sr": 73,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Mixed Software Product Revenue Without Segmental Data Invalidates Comparables: ITAT Delhi",
-          "desc": "The post Mixed Software Product Revenue Without Segmental Data Invalidates Comparables: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/mixed-software-product-revenue-without-segmental-data-invalidates-comparables-itat-delhi.html",
-          "isNew": false
-        },
-        {
-          "sr": 74,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Corporate Guarantee Constitutes International Transaction Despite Income Absence: ITAT Hyderabad",
-          "desc": "The post Corporate Guarantee Constitutes International Transaction Despite Income Absence: ITAT Hyderabad appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/corporate-guarantee-constitutes-international-transaction-income-absence-itat-hyderabad.html",
-          "isNew": false
-        },
-        {
-          "sr": 75,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Functional Dissimilarity Justifies Exclusion from Transfer Pricing Comparables: ITAT Bangalore",
-          "desc": "The post Functional Dissimilarity Justifies Exclusion from Transfer Pricing Comparables: ITAT Bangalore appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/functional-dissimilarity-justifies-exclusion-transfer-pricing-comparables-itat-bangalore.html",
-          "isNew": false
         }
       ],
-      "ts": 1797468484178,
+      "ts": 1797490642250,
       "ok": true,
-      "newCount": 0
+      "newCount": 72
     },
     "NEWSLETTER_0": {
       "rows": [
@@ -1229,19 +1239,40 @@
       "error": "HTTP 403"
     },
     "NEWSLETTER_1": {
-      "rows": [],
-      "ts": 1797468512694,
-      "ok": true
+      "rows": [
+        {
+          "sr": 1,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "India-EU Investment Pact Soon; To Protect Investors Against Arbitrary Govt Actions: GoyalDec 17, 2026, 10:19 IST",
+          "desc": "",
+          "link": "https://www.timesnownews.com/business-economy/economy/india-eu-investment-pact-soon-to-protect-investors-against-arbitrary-govt-actions-goyal-article-156686667"
+        }
+      ],
+      "ts": 1797490676467,
+      "ok": true,
+      "newCount": 0
     },
     "NEWSLETTER_2": {
       "rows": [],
-      "ts": 1797468514713,
+      "ts": 1797490678544,
       "ok": true
     },
     "NEWSLETTER_3": {
       "rows": [
         {
           "sr": 1,
+          "date": "17 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "SBI, BOB, BOI: Is the rally in PSU Banks over? Here's what analysts say",
+          "desc": "Tech analysts at Angel One and SAMCO Securities flag that SBI slipped below its 20-DMA and may seek support near the 50% Fibonacci retracement; they add the stock's long-term trend remains rangebound.",
+          "link": "https://www.business-standard.com/markets/news/sbi-bob-boi-maha-bank-is-the-rally-in-psu-bank-stocks-over-here-s-what-analysts-say-126121700300_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 2,
           "date": "16 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -1251,7 +1282,7 @@
           "isNew": false
         },
         {
-          "sr": 2,
+          "sr": 3,
           "date": "16 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -1261,7 +1292,7 @@
           "isNew": false
         },
         {
-          "sr": 3,
+          "sr": 4,
           "date": "16 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -1269,101 +1300,11 @@
           "desc": "Nexus Select Trust becomes the first Indian Reit to secure financing directly at the trust level under the RBI's new lending framework, aimed at diversifying borrowings.",
           "link": "https://www.business-standard.com/finance/news/nexus-select-trust-secures-1-080-cr-loan-from-domestic-bank-for-15-years-126121601384_1.html",
           "isNew": false
-        },
-        {
-          "sr": 4,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "IndusInd Bank's growth roadmap fuels earnings optimism, brokerage upgrades",
-          "desc": "IndusInd Bank's PACE strategy targets a return on assets of 1.5 per cent by FY30, supported by higher retail lending, margin expansion and lower credit costs.",
-          "link": "https://www.business-standard.com/markets/news/indusind-bank-s-growth-roadmap-fuels-earnings-optimism-brokerage-upgrades-126121601309_1.html",
-          "isNew": false
-        },
-        {
-          "sr": 5,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "Maharashtra farm relief package, pension liabilities hit PSU bank stocks",
-          "desc": "The Nifty PSU Bank index fell nearly 3.8 per cent as analysts flagged concerns over asset quality, additional pension liabilities, earnings and provisioning requirements.",
-          "link": "https://www.business-standard.com/markets/news/maharashtra-farm-relief-package-pension-liabilities-hit-psu-bank-stocks-126121601293_1.html",
-          "isNew": false
-        },
-        {
-          "sr": 6,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "IndusInd Bank eyes doubling share of mid-market, supply chain loans by FY30",
-          "desc": "The lender aims to raise the share of retail loans to 65 per cent, nearly double its SME loan book to ₹1.15 trillion and achieve a return on assets of over 1.5 per cent by FY30",
-          "link": "https://www.business-standard.com/companies/news/indusind-bank-eyes-doubling-share-of-mid-market-supply-chain-loans-by-fy30-126121601278_1.html",
-          "isNew": false
-        },
-        {
-          "sr": 7,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "HDFC Bank raises deposit rates by up to 45 bps, follows SBI, ICICI",
-          "desc": "HDFC Bank now offers peak deposit rates of 6.90 per cent to general citizens and 7.50 per cent to senior citizens as competition among banks for funds intensifies",
-          "link": "https://www.business-standard.com/finance/news/hdfc-bank-raises-deposit-rates-by-up-to-45-bps-follows-sbi-icici-126121601223_1.html",
-          "isNew": false
-        },
-        {
-          "sr": 8,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "Axis Bank sees corporate lending tailwinds as private capex picks up",
-          "desc": "The lender aims to grow its advances around 300 basis points faster than the banking system, with retail credit growth expected to eventually outpace wholesale lending",
-          "link": "https://www.business-standard.com/companies/news/axis-bank-sees-corporate-lending-tailwinds-as-private-capex-picks-up-126121601158_1.html",
-          "isNew": false
-        },
-        {
-          "sr": 9,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "IndusInd Bank targets 65% retail assets share by FY30 to boost margins",
-          "desc": "Private lender IndusInd Bank is focusing on its retail business expansion under new top management and has announced a target to increase the share of retail assets to 65 per cent by FY30 from the pre",
-          "link": "https://www.business-standard.com/companies/news/indusind-bank-targets-65-retail-assets-share-by-fy30-to-boost-margins-126121600897_1.html",
-          "isNew": false
-        },
-        {
-          "sr": 10,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "NBFC vehicle loan AUM to grow 13% annually to ₹12 trillion by FY28: Crisil",
-          "desc": "Used-vehicle financing will remain a key growth driver for NBFCs, while weather-related stress on rural incomes could push up delinquencies in tractor financing.",
-          "link": "https://www.business-standard.com/industry/auto/nbfc-vehicle-loan-aum-to-grow-13-annually-to-12-trillion-by-fy28-crisil-126121600900_1.html",
-          "isNew": false
-        },
-        {
-          "sr": 11,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "PNB launches annuity deposit scheme with assured fixed monthly payouts",
-          "desc": "Punjab National Bank (PNB), the country's second-largest public sector lender, on Wednesday launched an annuity deposit scheme that allows customers to make a one-time lump-sum investment and receive ",
-          "link": "https://www.business-standard.com/companies/news/pnb-launches-annuity-deposit-scheme-with-assured-fixed-monthly-payouts-126121600633_1.html",
-          "isNew": false
-        },
-        {
-          "sr": 12,
-          "date": "16 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "ONGC, Jio Platforms, Kaynes, JSW Dulux: 25 BSE 500 stocks hit 52-week lows",
-          "desc": "Supreme Industries, Vishal Mega Mart, India Cements, Aadhar Housing Finance, Aptus Value Housing Finance, IndiaMART InterMESH and JSW Dulux from the BSE 500 index hit 52-week lows on Wednesday.",
-          "link": "https://www.business-standard.com/markets/news/ongc-jio-platforms-kaynes-jsw-dulux-25-bse-500-stocks-hit-52-week-lows-on-wednesday-126121600631_1.html",
-          "isNew": false
         }
       ],
-      "ts": 1797468516064,
+      "ts": 1797490679884,
       "ok": true,
-      "newCount": 0
+      "newCount": 1
     },
     "NEWSLETTER_4": {
       "rows": [],
@@ -1373,12 +1314,12 @@
     },
     "NEWSLETTER_5": {
       "rows": [],
-      "ts": 1797468546870,
+      "ts": 1797490701079,
       "ok": true
     },
     "NEWSLETTER_6": {
       "rows": [],
-      "ts": 1797468552519,
+      "ts": 1797490706430,
       "ok": true
     },
     "SEBI_0": {
@@ -4384,7 +4325,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468590340,
+      "ts": 1797490760019,
       "ok": true,
       "newCount": 0
     },
@@ -5642,8 +5583,8 @@
         },
         {
           "sr": 126,
-          "date": "—",
-          "year": null,
+          "date": "31 Dec 2010",
+          "year": 2010,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchanges and Depositories",
           "desc": "",
@@ -5652,8 +5593,8 @@
         },
         {
           "sr": 127,
-          "date": "—",
-          "year": null,
+          "date": "31 Dec 2010",
+          "year": 2010,
           "cat": "Master Circular",
           "title": "Master Circular on Administration of Stock Exchanges, Arbitration in recognised Stock Exchanges and Stock Exchanges / trading platform for Small & Medium Enterprises including guidelines for Market Makers",
           "desc": "",
@@ -5662,38 +5603,38 @@
         },
         {
           "sr": 128,
-          "date": "—",
-          "year": null,
+          "date": "06 Apr 2010",
+          "year": 2010,
           "cat": "Master Circular",
-          "title": "Master Circular on Anti Money Laundering and Combating Financing of Terrorism (AML and CFT) Standards-PDF",
+          "title": "Master Circular for Depositories",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2008/master-circular-on-anti-money-laundering-and-combating-financing-of-terrorism-aml-and-cft-standards-a-href-http-www-sebi-gov-in-cms-sebi-data-commondocs-isdcir0108-p-pdf-target-blank-pdf-a-_6847.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-depositories_1729.html",
           "isNew": false
         },
         {
           "sr": 129,
-          "date": "—",
-          "year": null,
+          "date": "06 Apr 2010",
+          "year": 2010,
           "cat": "Master Circular",
-          "title": "Master Circular-Mutual Funds",
+          "title": "Master Circular for Stock Exchange - Cash Market",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/jan-2010/master-circular-mutual-funds_2699.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-stock-exchange-cash-market_1929.html",
           "isNew": false
         },
         {
           "sr": 130,
-          "date": "—",
-          "year": null,
+          "date": "06 Apr 2010",
+          "year": 2010,
           "cat": "Master Circular",
-          "title": "Master Circular on Anti-Money Laundering (AML) and Combating Financing of Terrorism (CFT) Standards",
+          "title": "Master Circular on Allotment of codes to Stock Exchanges, Subsidiary management by Stock Exchanges, Governance of recognised Stock Exchanges and Arbitration in recognised Stock Exchanges",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/feb-2010/master-circular-on-anti-money-laundering-aml-and-combating-financing-of-terrorism-cft-standards_2492.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-on-allotment-of-codes-to-stock-exchanges-subsidiary-management-by-stock-exchanges-governance-of-recognised-stock-exchanges-and-arbitration-in-recognised-stock-exchanges_1730.html",
           "isNew": false
         },
         {
           "sr": 131,
-          "date": "—",
-          "year": null,
+          "date": "17 Mar 2010",
+          "year": 2010,
           "cat": "Master Circular",
           "title": "Master Circular on Oversight of Members (Stock Brokers/Trading Members/Clearing Members of any Segment of Stock Exchanges and Clearing Corporations)",
           "desc": "",
@@ -5702,36 +5643,36 @@
         },
         {
           "sr": 132,
-          "date": "—",
-          "year": null,
+          "date": "12 Feb 2010",
+          "year": 2010,
           "cat": "Master Circular",
-          "title": "Master Circular for Depositories",
+          "title": "Master Circular on Anti-Money Laundering (AML) and Combating Financing of Terrorism (CFT) Standards",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-depositories_1729.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/feb-2010/master-circular-on-anti-money-laundering-aml-and-combating-financing-of-terrorism-cft-standards_2492.html",
           "isNew": false
         },
         {
           "sr": 133,
-          "date": "—",
-          "year": null,
+          "date": "01 Jan 2010",
+          "year": 2010,
           "cat": "Master Circular",
-          "title": "Master Circular for Stock Exchange - Cash Market",
+          "title": "Master Circular-Mutual Funds",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-stock-exchange-cash-market_1929.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/jan-2010/master-circular-mutual-funds_2699.html",
           "isNew": false
         },
         {
           "sr": 134,
-          "date": "—",
-          "year": null,
+          "date": "19 Dec 2008",
+          "year": 2008,
           "cat": "Master Circular",
-          "title": "Master Circular on Allotment of codes to Stock Exchanges, Subsidiary management by Stock Exchanges, Governance of recognised Stock Exchanges and Arbitration in recognised Stock Exchanges",
+          "title": "Master Circular on Anti Money Laundering and Combating Financing of Terrorism (AML and CFT) Standards-PDF",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-on-allotment-of-codes-to-stock-exchanges-subsidiary-management-by-stock-exchanges-governance-of-recognised-stock-exchanges-and-arbitration-in-recognised-stock-exchanges_1730.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2008/master-circular-on-anti-money-laundering-and-combating-financing-of-terrorism-aml-and-cft-standards-a-href-http-www-sebi-gov-in-cms-sebi-data-commondocs-isdcir0108-p-pdf-target-blank-pdf-a-_6847.html",
           "isNew": false
         }
       ],
-      "ts": 1797468610443,
+      "ts": 1797490796662,
       "ok": true,
       "newCount": 0
     },
@@ -5749,6 +5690,16 @@
         },
         {
           "sr": 2,
+          "date": "20 Nov 2026",
+          "year": 2026,
+          "cat": "Informal Guidance",
+          "title": "Request for Informal Guidance by way of an Interpretive Letter under the Securities and Exchange Board of India (Informal Guidance) Scheme, 2025 regarding provisions of Securities and Exchange Board of India (Portfolio Managers) Regulations, 2020.",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/enforcement/informal-guidance/nov-2026/request-for-informal-guidance-by-way-of-an-interpretive-letter-under-the-securities-and-exchange-board-of-india-informal-guidance-scheme-2025-regarding-provisions-of-securities-and-exchange-board-o-_106314.html",
+          "isNew": false
+        },
+        {
+          "sr": 3,
           "date": "16 Nov 2026",
           "year": 2026,
           "cat": "Informal Guidance",
@@ -5758,7 +5709,7 @@
           "isNew": false
         },
         {
-          "sr": 3,
+          "sr": 4,
           "date": "17 Aug 2026",
           "year": 2026,
           "cat": "Informal Guidance",
@@ -5768,7 +5719,7 @@
           "isNew": false
         },
         {
-          "sr": 4,
+          "sr": 5,
           "date": "10 Aug 2026",
           "year": 2026,
           "cat": "Informal Guidance",
@@ -5778,7 +5729,7 @@
           "isNew": false
         },
         {
-          "sr": 5,
+          "sr": 6,
           "date": "31 Jul 2026",
           "year": 2026,
           "cat": "Informal Guidance",
@@ -5788,7 +5739,7 @@
           "isNew": false
         },
         {
-          "sr": 6,
+          "sr": 7,
           "date": "20 Jul 2026",
           "year": 2026,
           "cat": "Informal Guidance",
@@ -5798,7 +5749,7 @@
           "isNew": false
         },
         {
-          "sr": 7,
+          "sr": 8,
           "date": "17 Jul 2026",
           "year": 2026,
           "cat": "Informal Guidance",
@@ -5808,7 +5759,7 @@
           "isNew": false
         },
         {
-          "sr": 8,
+          "sr": 9,
           "date": "16 Jul 2026",
           "year": 2026,
           "cat": "Informal Guidance",
@@ -5818,7 +5769,7 @@
           "isNew": false
         },
         {
-          "sr": 9,
+          "sr": 10,
           "date": "10 Jul 2026",
           "year": 2026,
           "cat": "Informal Guidance",
@@ -5828,7 +5779,7 @@
           "isNew": false
         },
         {
-          "sr": 10,
+          "sr": 11,
           "date": "04 Jun 2026",
           "year": 2026,
           "cat": "Informal Guidance",
@@ -5838,7 +5789,7 @@
           "isNew": false
         },
         {
-          "sr": 11,
+          "sr": 12,
           "date": "01 Jun 2026",
           "year": 2026,
           "cat": "Informal Guidance",
@@ -5848,7 +5799,7 @@
           "isNew": false
         },
         {
-          "sr": 12,
+          "sr": 13,
           "date": "22 May 2026",
           "year": 2026,
           "cat": "Informal Guidance",
@@ -5858,7 +5809,7 @@
           "isNew": false
         },
         {
-          "sr": 13,
+          "sr": 14,
           "date": "19 May 2026",
           "year": 2026,
           "cat": "Informal Guidance",
@@ -5868,7 +5819,7 @@
           "isNew": false
         },
         {
-          "sr": 14,
+          "sr": 15,
           "date": "08 May 2026",
           "year": 2026,
           "cat": "Informal Guidance",
@@ -5878,7 +5829,7 @@
           "isNew": false
         },
         {
-          "sr": 15,
+          "sr": 16,
           "date": "20 Apr 2026",
           "year": 2026,
           "cat": "Informal Guidance",
@@ -5888,7 +5839,7 @@
           "isNew": false
         },
         {
-          "sr": 16,
+          "sr": 17,
           "date": "09 Apr 2026",
           "year": 2026,
           "cat": "Informal Guidance",
@@ -5898,7 +5849,7 @@
           "isNew": false
         },
         {
-          "sr": 17,
+          "sr": 18,
           "date": "23 Mar 2026",
           "year": 2026,
           "cat": "Informal Guidance",
@@ -5908,7 +5859,7 @@
           "isNew": false
         },
         {
-          "sr": 18,
+          "sr": 19,
           "date": "20 Mar 2026",
           "year": 2026,
           "cat": "Informal Guidance",
@@ -5918,7 +5869,7 @@
           "isNew": false
         },
         {
-          "sr": 19,
+          "sr": 20,
           "date": "16 Mar 2026",
           "year": 2026,
           "cat": "Informal Guidance",
@@ -5928,7 +5879,7 @@
           "isNew": false
         },
         {
-          "sr": 20,
+          "sr": 21,
           "date": "06 Feb 2026",
           "year": 2026,
           "cat": "Informal Guidance",
@@ -5938,7 +5889,7 @@
           "isNew": false
         },
         {
-          "sr": 21,
+          "sr": 22,
           "date": "03 Nov 2025",
           "year": 2025,
           "cat": "Informal Guidance",
@@ -5948,7 +5899,7 @@
           "isNew": false
         },
         {
-          "sr": 22,
+          "sr": 23,
           "date": "24 Sept 2025",
           "year": 2025,
           "cat": "Informal Guidance",
@@ -5958,7 +5909,7 @@
           "isNew": false
         },
         {
-          "sr": 23,
+          "sr": 24,
           "date": "23 Sept 2025",
           "year": 2025,
           "cat": "Informal Guidance",
@@ -5968,7 +5919,7 @@
           "isNew": false
         },
         {
-          "sr": 24,
+          "sr": 25,
           "date": "22 Aug 2025",
           "year": 2025,
           "cat": "Informal Guidance",
@@ -5976,19 +5927,9 @@
           "desc": "",
           "link": "https://www.sebi.gov.in/enforcement/informal-guidance/aug-2025/in-the-matter-of-isk-advisors-private-limited-under-sebi-prohibition-of-insider-trading-regulations-2015-and-sebi-merchant-bankers-regulations-1992_96211.html",
           "isNew": false
-        },
-        {
-          "sr": 25,
-          "date": "09 Jul 2025",
-          "year": 2025,
-          "cat": "Informal Guidance",
-          "title": "Informal Guidance request received from Shivalik Bimetal Controls Limited with respect to Regulation 31A of the Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) Regulations, 2015 (“LODR Regulations”).",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/enforcement/informal-guidance/jul-2025/informal-guidance-request-received-from-shivalik-bimetal-controls-limited-with-respect-to-regulation-31a-of-the-securities-and-exchange-board-of-india-listing-obligations-and-disclosure-requirements-_95168.html",
-          "isNew": false
         }
       ],
-      "ts": 1797468613647,
+      "ts": 1797490810981,
       "ok": true,
       "newCount": 0
     },
@@ -8995,7 +8936,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468651056,
+      "ts": 1797490849087,
       "ok": true,
       "newCount": 0
     },
@@ -9046,23 +8987,13 @@
           "date": "—",
           "year": null,
           "cat": "FAQ",
-          "title": "Applications invited for the post of Part-Time Counsellor (on contract basis)",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/sebiweb/other/OtherAction.do?doCounsellorForm=yes",
-          "isNew": false
-        },
-        {
-          "sr": 6,
-          "date": "—",
-          "year": null,
-          "cat": "FAQ",
           "title": "Samajh Se Investing Simple",
           "desc": "",
           "link": "https://investor.sebi.gov.in/ssis/",
           "isNew": false
         },
         {
-          "sr": 7,
+          "sr": 6,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9072,7 +9003,7 @@
           "isNew": false
         },
         {
-          "sr": 8,
+          "sr": 7,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9082,7 +9013,7 @@
           "isNew": false
         },
         {
-          "sr": 9,
+          "sr": 8,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9092,7 +9023,7 @@
           "isNew": false
         },
         {
-          "sr": 10,
+          "sr": 9,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9102,7 +9033,7 @@
           "isNew": false
         },
         {
-          "sr": 11,
+          "sr": 10,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9112,7 +9043,7 @@
           "isNew": false
         },
         {
-          "sr": 12,
+          "sr": 11,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9122,7 +9053,7 @@
           "isNew": false
         },
         {
-          "sr": 13,
+          "sr": 12,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9132,7 +9063,7 @@
           "isNew": false
         },
         {
-          "sr": 14,
+          "sr": 13,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9142,7 +9073,7 @@
           "isNew": false
         },
         {
-          "sr": 15,
+          "sr": 14,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9152,7 +9083,7 @@
           "isNew": false
         },
         {
-          "sr": 16,
+          "sr": 15,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9162,7 +9093,7 @@
           "isNew": false
         },
         {
-          "sr": 17,
+          "sr": 16,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9172,7 +9103,7 @@
           "isNew": false
         },
         {
-          "sr": 18,
+          "sr": 17,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9182,7 +9113,7 @@
           "isNew": false
         },
         {
-          "sr": 19,
+          "sr": 18,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9192,7 +9123,7 @@
           "isNew": false
         },
         {
-          "sr": 20,
+          "sr": 19,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9202,7 +9133,7 @@
           "isNew": false
         },
         {
-          "sr": 21,
+          "sr": 20,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9212,7 +9143,7 @@
           "isNew": false
         },
         {
-          "sr": 22,
+          "sr": 21,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9222,7 +9153,7 @@
           "isNew": false
         },
         {
-          "sr": 23,
+          "sr": 22,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9232,7 +9163,7 @@
           "isNew": false
         },
         {
-          "sr": 24,
+          "sr": 23,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9242,7 +9173,7 @@
           "isNew": false
         },
         {
-          "sr": 25,
+          "sr": 24,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9252,7 +9183,7 @@
           "isNew": false
         },
         {
-          "sr": 26,
+          "sr": 25,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9262,7 +9193,7 @@
           "isNew": false
         },
         {
-          "sr": 27,
+          "sr": 26,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9272,7 +9203,7 @@
           "isNew": false
         },
         {
-          "sr": 28,
+          "sr": 27,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9282,7 +9213,7 @@
           "isNew": false
         },
         {
-          "sr": 29,
+          "sr": 28,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9292,7 +9223,7 @@
           "isNew": false
         },
         {
-          "sr": 30,
+          "sr": 29,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9302,7 +9233,7 @@
           "isNew": false
         },
         {
-          "sr": 31,
+          "sr": 30,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9312,7 +9243,7 @@
           "isNew": false
         },
         {
-          "sr": 32,
+          "sr": 31,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9322,7 +9253,7 @@
           "isNew": false
         },
         {
-          "sr": 33,
+          "sr": 32,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9332,7 +9263,7 @@
           "isNew": false
         },
         {
-          "sr": 34,
+          "sr": 33,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9342,7 +9273,7 @@
           "isNew": false
         },
         {
-          "sr": 35,
+          "sr": 34,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9352,7 +9283,7 @@
           "isNew": false
         },
         {
-          "sr": 36,
+          "sr": 35,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9362,7 +9293,7 @@
           "isNew": false
         },
         {
-          "sr": 37,
+          "sr": 36,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9372,7 +9303,7 @@
           "isNew": false
         },
         {
-          "sr": 38,
+          "sr": 37,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9382,7 +9313,7 @@
           "isNew": false
         },
         {
-          "sr": 39,
+          "sr": 38,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9392,7 +9323,7 @@
           "isNew": false
         },
         {
-          "sr": 40,
+          "sr": 39,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9402,7 +9333,7 @@
           "isNew": false
         },
         {
-          "sr": 41,
+          "sr": 40,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9412,7 +9343,7 @@
           "isNew": false
         },
         {
-          "sr": 42,
+          "sr": 41,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9422,7 +9353,7 @@
           "isNew": false
         },
         {
-          "sr": 43,
+          "sr": 42,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9432,7 +9363,7 @@
           "isNew": false
         },
         {
-          "sr": 44,
+          "sr": 43,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9442,7 +9373,7 @@
           "isNew": false
         },
         {
-          "sr": 45,
+          "sr": 44,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9452,7 +9383,7 @@
           "isNew": false
         },
         {
-          "sr": 46,
+          "sr": 45,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9462,7 +9393,7 @@
           "isNew": false
         },
         {
-          "sr": 47,
+          "sr": 46,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9472,7 +9403,7 @@
           "isNew": false
         },
         {
-          "sr": 48,
+          "sr": 47,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9482,7 +9413,7 @@
           "isNew": false
         },
         {
-          "sr": 49,
+          "sr": 48,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9492,7 +9423,7 @@
           "isNew": false
         },
         {
-          "sr": 50,
+          "sr": 49,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9502,7 +9433,7 @@
           "isNew": false
         },
         {
-          "sr": 51,
+          "sr": 50,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9512,7 +9443,7 @@
           "isNew": false
         },
         {
-          "sr": 52,
+          "sr": 51,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9522,7 +9453,7 @@
           "isNew": false
         },
         {
-          "sr": 53,
+          "sr": 52,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9532,7 +9463,7 @@
           "isNew": false
         },
         {
-          "sr": 54,
+          "sr": 53,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9542,7 +9473,7 @@
           "isNew": false
         },
         {
-          "sr": 55,
+          "sr": 54,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9552,7 +9483,7 @@
           "isNew": false
         },
         {
-          "sr": 56,
+          "sr": 55,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9562,7 +9493,7 @@
           "isNew": false
         },
         {
-          "sr": 57,
+          "sr": 56,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9572,7 +9503,7 @@
           "isNew": false
         },
         {
-          "sr": 58,
+          "sr": 57,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9582,7 +9513,7 @@
           "isNew": false
         },
         {
-          "sr": 59,
+          "sr": 58,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9592,7 +9523,7 @@
           "isNew": false
         },
         {
-          "sr": 60,
+          "sr": 59,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9602,7 +9533,7 @@
           "isNew": false
         },
         {
-          "sr": 61,
+          "sr": 60,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9612,7 +9543,7 @@
           "isNew": false
         },
         {
-          "sr": 62,
+          "sr": 61,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9622,7 +9553,7 @@
           "isNew": false
         },
         {
-          "sr": 63,
+          "sr": 62,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9632,7 +9563,7 @@
           "isNew": false
         },
         {
-          "sr": 64,
+          "sr": 63,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9642,7 +9573,7 @@
           "isNew": false
         },
         {
-          "sr": 65,
+          "sr": 64,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9652,7 +9583,7 @@
           "isNew": false
         },
         {
-          "sr": 66,
+          "sr": 65,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9662,7 +9593,7 @@
           "isNew": false
         },
         {
-          "sr": 67,
+          "sr": 66,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9672,7 +9603,7 @@
           "isNew": false
         },
         {
-          "sr": 68,
+          "sr": 67,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9682,7 +9613,7 @@
           "isNew": false
         },
         {
-          "sr": 69,
+          "sr": 68,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9692,7 +9623,7 @@
           "isNew": false
         },
         {
-          "sr": 70,
+          "sr": 69,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9702,7 +9633,7 @@
           "isNew": false
         },
         {
-          "sr": 71,
+          "sr": 70,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9712,7 +9643,7 @@
           "isNew": false
         },
         {
-          "sr": 72,
+          "sr": 71,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9722,7 +9653,7 @@
           "isNew": false
         },
         {
-          "sr": 73,
+          "sr": 72,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9732,7 +9663,7 @@
           "isNew": false
         },
         {
-          "sr": 74,
+          "sr": 73,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9742,7 +9673,7 @@
           "isNew": false
         },
         {
-          "sr": 75,
+          "sr": 74,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9752,7 +9683,7 @@
           "isNew": false
         },
         {
-          "sr": 76,
+          "sr": 75,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9762,7 +9693,7 @@
           "isNew": false
         },
         {
-          "sr": 77,
+          "sr": 76,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9772,7 +9703,7 @@
           "isNew": false
         },
         {
-          "sr": 78,
+          "sr": 77,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9782,7 +9713,7 @@
           "isNew": false
         },
         {
-          "sr": 79,
+          "sr": 78,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9792,7 +9723,7 @@
           "isNew": false
         },
         {
-          "sr": 80,
+          "sr": 79,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9802,7 +9733,7 @@
           "isNew": false
         },
         {
-          "sr": 81,
+          "sr": 80,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9812,7 +9743,7 @@
           "isNew": false
         },
         {
-          "sr": 82,
+          "sr": 81,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9822,7 +9753,7 @@
           "isNew": false
         },
         {
-          "sr": 83,
+          "sr": 82,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9832,7 +9763,7 @@
           "isNew": false
         },
         {
-          "sr": 84,
+          "sr": 83,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9842,7 +9773,7 @@
           "isNew": false
         },
         {
-          "sr": 85,
+          "sr": 84,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9852,7 +9783,7 @@
           "isNew": false
         },
         {
-          "sr": 86,
+          "sr": 85,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9862,7 +9793,7 @@
           "isNew": false
         },
         {
-          "sr": 87,
+          "sr": 86,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9872,7 +9803,7 @@
           "isNew": false
         },
         {
-          "sr": 88,
+          "sr": 87,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9882,7 +9813,7 @@
           "isNew": false
         },
         {
-          "sr": 89,
+          "sr": 88,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9892,7 +9823,7 @@
           "isNew": false
         },
         {
-          "sr": 90,
+          "sr": 89,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9902,7 +9833,7 @@
           "isNew": false
         },
         {
-          "sr": 91,
+          "sr": 90,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9912,7 +9843,7 @@
           "isNew": false
         },
         {
-          "sr": 92,
+          "sr": 91,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9922,7 +9853,7 @@
           "isNew": false
         },
         {
-          "sr": 93,
+          "sr": 92,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9932,7 +9863,7 @@
           "isNew": false
         },
         {
-          "sr": 94,
+          "sr": 93,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9942,7 +9873,7 @@
           "isNew": false
         },
         {
-          "sr": 95,
+          "sr": 94,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9952,7 +9883,7 @@
           "isNew": false
         },
         {
-          "sr": 96,
+          "sr": 95,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9962,7 +9893,7 @@
           "isNew": false
         },
         {
-          "sr": 97,
+          "sr": 96,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9972,7 +9903,7 @@
           "isNew": false
         },
         {
-          "sr": 98,
+          "sr": 97,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9982,7 +9913,7 @@
           "isNew": false
         },
         {
-          "sr": 99,
+          "sr": 98,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -9992,7 +9923,7 @@
           "isNew": false
         },
         {
-          "sr": 100,
+          "sr": 99,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -10002,7 +9933,7 @@
           "isNew": false
         },
         {
-          "sr": 101,
+          "sr": 100,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -10012,7 +9943,7 @@
           "isNew": false
         },
         {
-          "sr": 102,
+          "sr": 101,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -10022,7 +9953,7 @@
           "isNew": false
         },
         {
-          "sr": 103,
+          "sr": 102,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -10032,7 +9963,7 @@
           "isNew": false
         },
         {
-          "sr": 104,
+          "sr": 103,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -10042,7 +9973,7 @@
           "isNew": false
         },
         {
-          "sr": 105,
+          "sr": 104,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -10052,7 +9983,7 @@
           "isNew": false
         },
         {
-          "sr": 106,
+          "sr": 105,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -10062,7 +9993,7 @@
           "isNew": false
         },
         {
-          "sr": 107,
+          "sr": 106,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -10072,7 +10003,7 @@
           "isNew": false
         },
         {
-          "sr": 108,
+          "sr": 107,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -10082,7 +10013,7 @@
           "isNew": false
         },
         {
-          "sr": 109,
+          "sr": 108,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -10092,7 +10023,7 @@
           "isNew": false
         },
         {
-          "sr": 110,
+          "sr": 109,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -10102,7 +10033,7 @@
           "isNew": false
         },
         {
-          "sr": 111,
+          "sr": 110,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -10112,7 +10043,7 @@
           "isNew": false
         },
         {
-          "sr": 112,
+          "sr": 111,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -10122,7 +10053,7 @@
           "isNew": false
         },
         {
-          "sr": 113,
+          "sr": 112,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -10132,7 +10063,7 @@
           "isNew": false
         },
         {
-          "sr": 114,
+          "sr": 113,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -10142,7 +10073,7 @@
           "isNew": false
         },
         {
-          "sr": 115,
+          "sr": 114,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -10152,7 +10083,7 @@
           "isNew": false
         },
         {
-          "sr": 116,
+          "sr": 115,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -10162,7 +10093,7 @@
           "isNew": false
         },
         {
-          "sr": 117,
+          "sr": 116,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -10172,7 +10103,7 @@
           "isNew": false
         },
         {
-          "sr": 118,
+          "sr": 117,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -10182,7 +10113,7 @@
           "isNew": false
         },
         {
-          "sr": 119,
+          "sr": 118,
           "date": "—",
           "year": null,
           "cat": "FAQ",
@@ -10192,7 +10123,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468655325,
+      "ts": 1797490853672,
       "ok": true,
       "newCount": 0
     },
@@ -10219,7 +10150,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468657078,
+      "ts": 1797490855435,
       "ok": true,
       "newCount": 0
     },
@@ -13226,7 +13157,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468696403,
+      "ts": 1797490894678,
       "ok": true,
       "newCount": 0
     },
@@ -13573,7 +13504,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468698772,
+      "ts": 1797490897436,
       "ok": true,
       "newCount": 0
     },
@@ -16580,7 +16511,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468701800,
+      "ts": 1797490901336,
       "ok": true,
       "newCount": 0
     },
@@ -16597,7 +16528,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468703880,
+      "ts": 1797490904050,
       "ok": true,
       "newCount": 0
     },
@@ -16804,7 +16735,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468706113,
+      "ts": 1797490907660,
       "ok": true,
       "newCount": 0
     },
@@ -17061,7 +16992,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468716808,
+      "ts": 1797490918396,
       "ok": true,
       "newCount": 0
     },
@@ -20068,7 +19999,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468719279,
+      "ts": 1797490920563,
       "ok": true,
       "newCount": 0
     },
@@ -20275,7 +20206,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468722620,
+      "ts": 1797490923717,
       "ok": true,
       "newCount": 0
     },
@@ -20482,7 +20413,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468726124,
+      "ts": 1797490926788,
       "ok": true,
       "newCount": 0
     },
@@ -20689,7 +20620,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468729548,
+      "ts": 1797490929775,
       "ok": true,
       "newCount": 0
     },
@@ -20746,7 +20677,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468742650,
+      "ts": 1797490939106,
       "ok": true,
       "newCount": 0
     },
@@ -20803,7 +20734,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468747451,
+      "ts": 1797490943872,
       "ok": true,
       "newCount": 0
     },
@@ -20860,7 +20791,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468752331,
+      "ts": 1797490948637,
       "ok": true,
       "newCount": 0
     },
@@ -20887,7 +20818,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468764357,
+      "ts": 1797490958709,
       "ok": true,
       "newCount": 0
     },
@@ -20904,7 +20835,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468785760,
+      "ts": 1797490977735,
       "ok": true,
       "newCount": 0
     },
@@ -20921,7 +20852,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468807116,
+      "ts": 1797490993972,
       "ok": true,
       "newCount": 0
     },
@@ -20938,7 +20869,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468831404,
+      "ts": 1797491014484,
       "ok": true,
       "newCount": 0
     },
@@ -20949,7 +20880,7 @@
           "date": "18 Nov 2025",
           "year": 2025,
           "cat": "Orders",
-          "title": "Adjudication order for violation of section 12 of Companies Act, 2013 in the matter of M/s. Sabji xpress pvt ltd. |\n                                    \n                                        26 KB",
+          "title": "Adjudication order for violation of section 29 of Companies Act, 2013 in the matter of M/s. Kanoria Plaschem Limited. |\n                                    \n                                        26 KB",
           "desc": "",
           "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders/archive.html#",
           "isNew": false
@@ -20959,7 +20890,7 @@
           "date": "18 Nov 2025",
           "year": 2025,
           "cat": "Orders",
-          "title": "Adjudication order for violation of section 143 of Companies Act, 2013 in the matter of M/s.UJWALA DEVELOPERS PRIVATE LIMITED |\n                                    \n                                        35 KB",
+          "title": "Adjudication order for violation of section 203 of Companies Act, 2013 in the matter of M/s. Kanoria Plaschem Ltd |\n                                    \n                                        27 KB",
           "desc": "",
           "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders/archive.html#",
           "isNew": false
@@ -20969,7 +20900,7 @@
           "date": "18 Nov 2025",
           "year": 2025,
           "cat": "Orders",
-          "title": "Adjudication order for violation of section 203 of Companies Act, 2013 in the matter of M/s.SUTARA ROADS & INFRA LIMITED |\n                                    \n                                        59 KB",
+          "title": "Adjudication order for violation of section 203 of Companies Act, 2013 in the matter of M/s. Zerodh asset management Pvt Ltd |\n                                    \n                                        44 KB",
           "desc": "",
           "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders/archive.html#",
           "isNew": false
@@ -20979,7 +20910,7 @@
           "date": "18 Nov 2025",
           "year": 2025,
           "cat": "Orders",
-          "title": "Adjudication order for violation of section 118(10) of Companies Act, 2013 in the matter of M/s.STANLEY OEM SOFAS LIMITED |\n                                    \n                                        34 KB",
+          "title": "Adjudication order for violation of section 143 of Companies Act, 2013 in the matter of M/s.KAPIL PROPERTY DEVELOPERS LIMITED |\n                                    \n                                        32 KB",
           "desc": "",
           "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders/archive.html#",
           "isNew": false
@@ -20989,13 +20920,13 @@
           "date": "18 Nov 2025",
           "year": 2025,
           "cat": "Orders",
-          "title": "Adjudication order for violation of section 134 of Companies Act, 2013 in the matter of M/s. Stanley Lifestyles Limited |\n                                    \n                                        24 KB",
+          "title": "Adjudication order for violation of section 118(10) of Companies Act, 2013 in the matter of M/s. Stanley Lifestyles Limited |\n                                    \n                                        33 KB",
           "desc": "",
           "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders/archive.html#",
           "isNew": false
         }
       ],
-      "ts": 1797468851403,
+      "ts": 1797491025126,
       "ok": true,
       "newCount": 0
     },
@@ -21062,7 +20993,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468854450,
+      "ts": 1797491028065,
       "ok": true,
       "newCount": 0
     },
@@ -21189,7 +21120,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468855957,
+      "ts": 1797491029596,
       "ok": true,
       "newCount": 0
     },
@@ -21306,7 +21237,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468857463,
+      "ts": 1797491031117,
       "ok": true,
       "newCount": 0
     },
@@ -21433,7 +21364,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797468858973,
+      "ts": 1797491032639,
       "ok": true,
       "newCount": 0
     },
