@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-19T00:21:08.729Z",
+  "generatedAt": "2026-12-19T06:05:49.056Z",
   "data": {
     "TAXATION_0": {
       "rows": [],
-      "ts": 1797639246828,
+      "ts": 1797659875333,
       "ok": true
     },
     "TAXATION_1": {
       "rows": [],
-      "ts": 1797639265434,
+      "ts": 1797659893159,
       "ok": true
     },
     "TAXATION_2": {
@@ -124,7 +124,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639272896,
+      "ts": 1797659901986,
       "ok": true,
       "newCount": 0
     },
@@ -231,19 +231,29 @@
           "isNew": false
         }
       ],
-      "ts": 1797639281765,
+      "ts": 1797659910728,
       "ok": true,
       "newCount": 0
     },
     "TAXATION_4": {
       "rows": [],
-      "ts": 1797639292449,
+      "ts": 1797659921765,
       "ok": true
     },
     "TAXATION_5": {
       "rows": [
         {
           "sr": 1,
+          "date": "19 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Goods and Services Tax | P&#038;H HC Denies Regular Bail in Alleged Rs 128.82 Crore ITC Fraud",
+          "desc": "The post P&#038;H HC Denies Regular Bail in Alleged Rs 128.82 Crore ITC Fraud appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/hc-denies-regular-bail-alleged-rs-128-82-crore-itc-fraud.html",
+          "isNew": true
+        },
+        {
+          "sr": 2,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
@@ -253,7 +263,7 @@
           "isNew": false
         },
         {
-          "sr": 2,
+          "sr": 3,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
@@ -263,7 +273,7 @@
           "isNew": false
         },
         {
-          "sr": 3,
+          "sr": 4,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
@@ -273,7 +283,7 @@
           "isNew": false
         },
         {
-          "sr": 4,
+          "sr": 5,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
@@ -283,7 +293,7 @@
           "isNew": false
         },
         {
-          "sr": 5,
+          "sr": 6,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
@@ -293,7 +303,7 @@
           "isNew": false
         },
         {
-          "sr": 6,
+          "sr": 7,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
@@ -303,7 +313,7 @@
           "isNew": false
         },
         {
-          "sr": 7,
+          "sr": 8,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
@@ -313,7 +323,7 @@
           "isNew": false
         },
         {
-          "sr": 8,
+          "sr": 9,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
@@ -323,7 +333,7 @@
           "isNew": false
         },
         {
-          "sr": 9,
+          "sr": 10,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
@@ -333,7 +343,7 @@
           "isNew": false
         },
         {
-          "sr": 10,
+          "sr": 11,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
@@ -343,7 +353,7 @@
           "isNew": false
         },
         {
-          "sr": 11,
+          "sr": 12,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
@@ -353,7 +363,7 @@
           "isNew": false
         },
         {
-          "sr": 12,
+          "sr": 13,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
@@ -363,7 +373,7 @@
           "isNew": false
         },
         {
-          "sr": 13,
+          "sr": 14,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
@@ -373,7 +383,7 @@
           "isNew": false
         },
         {
-          "sr": 14,
+          "sr": 15,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
@@ -383,7 +393,7 @@
           "isNew": false
         },
         {
-          "sr": 15,
+          "sr": 16,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
@@ -393,7 +403,7 @@
           "isNew": false
         },
         {
-          "sr": 16,
+          "sr": 17,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
@@ -403,7 +413,7 @@
           "isNew": false
         },
         {
-          "sr": 17,
+          "sr": 18,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
@@ -413,7 +423,7 @@
           "isNew": false
         },
         {
-          "sr": 18,
+          "sr": 19,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
@@ -423,7 +433,7 @@
           "isNew": false
         },
         {
-          "sr": 19,
+          "sr": 20,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
@@ -433,7 +443,7 @@
           "isNew": false
         },
         {
-          "sr": 20,
+          "sr": 21,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
@@ -443,7 +453,7 @@
           "isNew": false
         },
         {
-          "sr": 21,
+          "sr": 22,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
@@ -451,46 +461,186 @@
           "desc": "The post ED Summons Quashed Following Closure of Predicate Offence: Karnataka High Court appeared first on TaxGuru.",
           "link": "https://taxguru.in/corporate-law/ed-summons-quashed-closure-predicate-offence-karnataka-high-court.html",
           "isNew": false
-        },
-        {
-          "sr": 22,
-          "date": "18 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Income Tax | Supreme Court Dismisses Revenue SLP Against Krupanidhi Education Trust",
-          "desc": "The post Supreme Court Dismisses Revenue SLP Against Krupanidhi Education Trust appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/supreme-court-dismisses-revenue-slp-against-krupanidhi-education-trust.html",
-          "isNew": false
-        },
-        {
-          "sr": 23,
-          "date": "18 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Corporate Law | Substitution Application by Legal Heirs of Deceased Respondent Valid: Supreme Court",
-          "desc": "The post Substitution Application by Legal Heirs of Deceased Respondent Valid: Supreme Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/substitution-application-legal-heirs-deceased-respondent-valid-supreme-court.html",
-          "isNew": false
-        },
-        {
-          "sr": 24,
-          "date": "18 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Corporate Law | Residential House Attachment Exemption Cannot Extend to Legal Heirs: Supreme Court",
-          "desc": "The post Residential House Attachment Exemption Cannot Extend to Legal Heirs: Supreme Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/residential-house-attachment-exemption-cannot-extend-legal-heirs-supreme-court.html",
-          "isNew": false
         }
       ],
-      "ts": 1797639295649,
+      "ts": 1797659924830,
       "ok": true,
-      "newCount": 0
+      "newCount": 1
     },
     "TAXATION_6": {
       "rows": [
         {
           "sr": 1,
+          "date": "19 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Transaction Cannot Be Disbelieved Merely Due to Cash Payment: ITAT Delhi",
+          "desc": "The post Transaction Cannot Be Disbelieved Merely Due to Cash Payment: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/transaction-cannot-disbelieved-due-cash-payment-itat-delhi.html",
+          "isNew": true
+        },
+        {
+          "sr": 2,
+          "date": "19 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Repeated Additions and Disallowance for JV Cost Non-Sharing Unjustified: ITAT Delhi",
+          "desc": "The post Repeated Additions and Disallowance for JV Cost Non-Sharing Unjustified: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/repeated-additions-disallowance-jv-cost-non-sharing-unjustified-itat-delhi.html",
+          "isNew": true
+        },
+        {
+          "sr": 3,
+          "date": "19 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Genuine Loan Repayment Cannot Be Taxed U/S 69A: ITAT Delhi",
+          "desc": "The post Genuine Loan Repayment Cannot Be Taxed U/S 69A: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/genuine-loan-repayment-cannot-taxed-69a-itat-delhi.html",
+          "isNew": true
+        },
+        {
+          "sr": 4,
+          "date": "19 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Section 54 Deduction Cannot Be Denied on Mere Suspicion of Construction Bills: ITAT Delhi",
+          "desc": "The post Section 54 Deduction Cannot Be Denied on Mere Suspicion of Construction Bills: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/section-54-deduction-cannot-denied-mere-suspicion-construction-bills-itat-delhi.html",
+          "isNew": true
+        },
+        {
+          "sr": 5,
+          "date": "19 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Reassessment Beyond Three Years With Wrong Section 151 Approval Invalid: ITAT Delhi",
+          "desc": "The post Reassessment Beyond Three Years With Wrong Section 151 Approval Invalid: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/reassessment-years-wrong-section-151-approval-invalid-itat-delhi.html",
+          "isNew": true
+        },
+        {
+          "sr": 6,
+          "date": "19 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Software Data Alone Cannot Justify Book Rejection: ITAT Jodhpur",
+          "desc": "ITAT Jodhpur holds rejection of books under Section 145(3) unjustified and restricts addition to 2% of alleged suppressed restaurant sales.The post Software Data Alone Cannot Justify Book Rejection: I",
+          "link": "https://taxguru.in/income-tax/software-data-cannot-justify-book-rejection-itat-jodhpur.html",
+          "isNew": true
+        },
+        {
+          "sr": 7,
+          "date": "19 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Recovery of Old Trade Debts Already Taxed Cannot Be Added U/S 68: ITAT Delhi",
+          "desc": "The post Recovery of Old Trade Debts Already Taxed Cannot Be Added U/S 68: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/recovery-trade-debts-taxed-cannot-added-68-itat-delhi.html",
+          "isNew": true
+        },
+        {
+          "sr": 8,
+          "date": "19 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Crucial Additional Evidence Must Be Examined Before Section 69 Addition: ITAT Delhi",
+          "desc": "The post Crucial Additional Evidence Must Be Examined Before Section 69 Addition: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/crucial-additional-evidence-examined-section-69-addition-itat-delhi.html",
+          "isNew": true
+        },
+        {
+          "sr": 9,
+          "date": "19 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | On-Money Payment Cannot Be Denied When Seized Records Match: ITAT Delhi",
+          "desc": "The post On-Money Payment Cannot Be Denied When Seized Records Match: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/money-payment-cannot-denied-seized-records-match-itat-delhi.html",
+          "isNew": true
+        },
+        {
+          "sr": 10,
+          "date": "19 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Section 80GGC Deduction Cannot Be Denied Without Furnishing Adverse Evidence: ITAT Delhi",
+          "desc": "The post Section 80GGC Deduction Cannot Be Denied Without Furnishing Adverse Evidence: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/section-80ggc-deduction-cannot-denied-without-furnishing-adverse-evidence-itat-delhi.html",
+          "isNew": true
+        },
+        {
+          "sr": 11,
+          "date": "19 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Reassessment Stayed Over Section 151 Sanction Dispute: Calcutta HC",
+          "desc": "The post Reassessment Stayed Over Section 151 Sanction Dispute: Calcutta HC appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/reassessment-stayed-section-151-sanction-dispute-calcutta-hc.html",
+          "isNew": true
+        },
+        {
+          "sr": 12,
+          "date": "19 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | ITAT Mumbai Allows Section 35D Deduction on Qualified Institutional Placement (QIP) Expenses",
+          "desc": "The post ITAT Mumbai Allows Section 35D Deduction on Qualified Institutional Placement (QIP) Expenses appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/itat-mumbai-section-35d-deduction-qualified-institutional-placement-qip-expenses.html",
+          "isNew": true
+        },
+        {
+          "sr": 13,
+          "date": "19 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | ITAT Cochin Allows Deduction for RBI Penalty Incurred in Banking Business",
+          "desc": "The post ITAT Cochin Allows Deduction for RBI Penalty Incurred in Banking Business appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/itat-cochin-deduction-rbi-penalty-incurred-banking-business.html",
+          "isNew": true
+        },
+        {
+          "sr": 14,
+          "date": "19 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Section 271AAB Penalty Invalid Without Specific Charge in Show-Cause Notice: ITAT Chennai",
+          "desc": "The post Section 271AAB Penalty Invalid Without Specific Charge in Show-Cause Notice: ITAT Chennai appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/section-271aab-penalty-invalid-without-specific-charge-show-notice-itat-chennai.html",
+          "isNew": true
+        },
+        {
+          "sr": 15,
+          "date": "19 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | ITAT Cochin Allows Bank’s Section 36(1)(viii) Deduction on Eligible Business Profits",
+          "desc": "The post ITAT Cochin Allows Bank’s Section 36(1)(viii) Deduction on Eligible Business Profits appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/itat-cochin-banks-section-36-1-viii-deduction-eligible-business-profits.html",
+          "isNew": true
+        },
+        {
+          "sr": 16,
+          "date": "19 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Income Tax | Section 80P(4) Does Not Bar Co-operative Society’s Interest Deduction: ITAT Ahmedabad",
+          "desc": "The post Section 80P(4) Does Not Bar Co-operative Society’s Interest Deduction: ITAT Ahmedabad appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/section-80p-4-not-bar-operative-societys-interest-deduction-itat-ahmedabad.html",
+          "isNew": true
+        },
+        {
+          "sr": 17,
+          "date": "19 Dec 2026",
+          "year": 2026,
+          "cat": "Law Update",
+          "title": "Goods and Services Tax | P&#038;H HC Denies Regular Bail in Alleged Rs 128.82 Crore ITC Fraud",
+          "desc": "The post P&#038;H HC Denies Regular Bail in Alleged Rs 128.82 Crore ITC Fraud appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/hc-denies-regular-bail-alleged-rs-128-82-crore-itc-fraud.html",
+          "isNew": true
+        },
+        {
+          "sr": 18,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -500,7 +650,7 @@
           "isNew": false
         },
         {
-          "sr": 2,
+          "sr": 19,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -510,7 +660,7 @@
           "isNew": false
         },
         {
-          "sr": 3,
+          "sr": 20,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -520,7 +670,7 @@
           "isNew": false
         },
         {
-          "sr": 4,
+          "sr": 21,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -530,7 +680,7 @@
           "isNew": false
         },
         {
-          "sr": 5,
+          "sr": 22,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -540,7 +690,7 @@
           "isNew": false
         },
         {
-          "sr": 6,
+          "sr": 23,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -550,7 +700,7 @@
           "isNew": false
         },
         {
-          "sr": 7,
+          "sr": 24,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -560,7 +710,7 @@
           "isNew": false
         },
         {
-          "sr": 8,
+          "sr": 25,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -570,7 +720,7 @@
           "isNew": false
         },
         {
-          "sr": 9,
+          "sr": 26,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -580,7 +730,7 @@
           "isNew": false
         },
         {
-          "sr": 10,
+          "sr": 27,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -590,7 +740,7 @@
           "isNew": false
         },
         {
-          "sr": 11,
+          "sr": 28,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -600,7 +750,7 @@
           "isNew": false
         },
         {
-          "sr": 12,
+          "sr": 29,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -610,7 +760,7 @@
           "isNew": false
         },
         {
-          "sr": 13,
+          "sr": 30,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -620,7 +770,7 @@
           "isNew": false
         },
         {
-          "sr": 14,
+          "sr": 31,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -630,7 +780,7 @@
           "isNew": false
         },
         {
-          "sr": 15,
+          "sr": 32,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -640,7 +790,7 @@
           "isNew": false
         },
         {
-          "sr": 16,
+          "sr": 33,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -650,7 +800,7 @@
           "isNew": false
         },
         {
-          "sr": 17,
+          "sr": 34,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -660,7 +810,7 @@
           "isNew": false
         },
         {
-          "sr": 18,
+          "sr": 35,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -670,7 +820,7 @@
           "isNew": false
         },
         {
-          "sr": 19,
+          "sr": 36,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -680,7 +830,7 @@
           "isNew": false
         },
         {
-          "sr": 20,
+          "sr": 37,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -690,7 +840,7 @@
           "isNew": false
         },
         {
-          "sr": 21,
+          "sr": 38,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -700,7 +850,7 @@
           "isNew": false
         },
         {
-          "sr": 22,
+          "sr": 39,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -710,7 +860,7 @@
           "isNew": false
         },
         {
-          "sr": 23,
+          "sr": 40,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -720,7 +870,7 @@
           "isNew": false
         },
         {
-          "sr": 24,
+          "sr": 41,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -730,7 +880,7 @@
           "isNew": false
         },
         {
-          "sr": 25,
+          "sr": 42,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -740,7 +890,7 @@
           "isNew": false
         },
         {
-          "sr": 26,
+          "sr": 43,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -750,7 +900,7 @@
           "isNew": false
         },
         {
-          "sr": 27,
+          "sr": 44,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -760,7 +910,7 @@
           "isNew": false
         },
         {
-          "sr": 28,
+          "sr": 45,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -770,7 +920,7 @@
           "isNew": false
         },
         {
-          "sr": 29,
+          "sr": 46,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -780,7 +930,7 @@
           "isNew": false
         },
         {
-          "sr": 30,
+          "sr": 47,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -790,7 +940,7 @@
           "isNew": false
         },
         {
-          "sr": 31,
+          "sr": 48,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -800,7 +950,7 @@
           "isNew": false
         },
         {
-          "sr": 32,
+          "sr": 49,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -810,7 +960,7 @@
           "isNew": false
         },
         {
-          "sr": 33,
+          "sr": 50,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -820,7 +970,7 @@
           "isNew": false
         },
         {
-          "sr": 34,
+          "sr": 51,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -830,7 +980,7 @@
           "isNew": false
         },
         {
-          "sr": 35,
+          "sr": 52,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -840,7 +990,7 @@
           "isNew": false
         },
         {
-          "sr": 36,
+          "sr": 53,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -850,7 +1000,7 @@
           "isNew": false
         },
         {
-          "sr": 37,
+          "sr": 54,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -860,7 +1010,7 @@
           "isNew": false
         },
         {
-          "sr": 38,
+          "sr": 55,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -870,7 +1020,7 @@
           "isNew": false
         },
         {
-          "sr": 39,
+          "sr": 56,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -880,7 +1030,7 @@
           "isNew": false
         },
         {
-          "sr": 40,
+          "sr": 57,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -890,7 +1040,7 @@
           "isNew": false
         },
         {
-          "sr": 41,
+          "sr": 58,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -900,7 +1050,7 @@
           "isNew": false
         },
         {
-          "sr": 42,
+          "sr": 59,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -910,7 +1060,7 @@
           "isNew": false
         },
         {
-          "sr": 43,
+          "sr": 60,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -920,7 +1070,7 @@
           "isNew": false
         },
         {
-          "sr": 44,
+          "sr": 61,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -930,7 +1080,7 @@
           "isNew": false
         },
         {
-          "sr": 45,
+          "sr": 62,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -940,7 +1090,7 @@
           "isNew": false
         },
         {
-          "sr": 46,
+          "sr": 63,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -950,7 +1100,7 @@
           "isNew": false
         },
         {
-          "sr": 47,
+          "sr": 64,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -960,7 +1110,7 @@
           "isNew": false
         },
         {
-          "sr": 48,
+          "sr": 65,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -970,7 +1120,7 @@
           "isNew": false
         },
         {
-          "sr": 49,
+          "sr": 66,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -980,7 +1130,7 @@
           "isNew": false
         },
         {
-          "sr": 50,
+          "sr": 67,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -990,7 +1140,7 @@
           "isNew": false
         },
         {
-          "sr": 51,
+          "sr": 68,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1000,7 +1150,7 @@
           "isNew": false
         },
         {
-          "sr": 52,
+          "sr": 69,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1010,7 +1160,7 @@
           "isNew": false
         },
         {
-          "sr": 53,
+          "sr": 70,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1020,7 +1170,7 @@
           "isNew": false
         },
         {
-          "sr": 54,
+          "sr": 71,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1030,7 +1180,7 @@
           "isNew": false
         },
         {
-          "sr": 55,
+          "sr": 72,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1040,7 +1190,7 @@
           "isNew": false
         },
         {
-          "sr": 56,
+          "sr": 73,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1050,7 +1200,7 @@
           "isNew": false
         },
         {
-          "sr": 57,
+          "sr": 74,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1060,7 +1210,7 @@
           "isNew": false
         },
         {
-          "sr": 58,
+          "sr": 75,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
@@ -1068,181 +1218,11 @@
           "desc": "The post Offshore Equipment Supply Profits Not Taxable Without PE Nexus: ITAT Delhi appeared first on TaxGuru.",
           "link": "https://taxguru.in/income-tax/offshore-equipment-supply-profits-not-taxable-without-pe-nexus-itat-delhi.html",
           "isNew": false
-        },
-        {
-          "sr": 59,
-          "date": "18 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Section 271(1)(c) Penalty of Rs. 1.81 Crore Quashed for Vague Notice: ITAT Delhi",
-          "desc": "The post Section 271(1)(c) Penalty of Rs. 1.81 Crore Quashed for Vague Notice: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-271-1-penalty-rs-1-81-crore-quashed-vague-notice-itat-delhi.html",
-          "isNew": false
-        },
-        {
-          "sr": 60,
-          "date": "18 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Section 270A Penalty Invalid Without Specification of Misreporting Charge: ITAT Delhi",
-          "desc": "The post Section 270A Penalty Invalid Without Specification of Misreporting Charge: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-270a-penalty-invalid-without-specification-misreporting-charge-itat-delhi.html",
-          "isNew": false
-        },
-        {
-          "sr": 61,
-          "date": "18 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Common Section 153C Satisfaction Note for Seven Years Based on One-Year Material Invalid: ITAT Delhi",
-          "desc": "The post Common Section 153C Satisfaction Note for Seven Years Based on One-Year Material Invalid: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/common-section-153c-satisfaction-note-years-based-year-material-invalid-itat-delhi.html",
-          "isNew": false
-        },
-        {
-          "sr": 62,
-          "date": "18 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Section 270A Penalty Quashed for Vague Notice and Unproved Under-Reporting: ITAT Delhi",
-          "desc": "The post Section 270A Penalty Quashed for Vague Notice and Unproved Under-Reporting: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-270a-penalty-quashed-vague-notice-unproved-reporting-itat-delhi.html",
-          "isNew": false
-        },
-        {
-          "sr": 63,
-          "date": "18 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | ITAT Delhi Condones 329-Day Appeal Delay in Interest of Substantial Justice",
-          "desc": "The post ITAT Delhi Condones 329-Day Appeal Delay in Interest of Substantial Justice appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/itat-delhi-condones-329-day-appeal-delay-interest-substantial-justice.html",
-          "isNew": false
-        },
-        {
-          "sr": 64,
-          "date": "18 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Supreme Court Dismisses Revenue SLP Against Krupanidhi Education Trust",
-          "desc": "The post Supreme Court Dismisses Revenue SLP Against Krupanidhi Education Trust appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/supreme-court-dismisses-revenue-slp-against-krupanidhi-education-trust.html",
-          "isNew": false
-        },
-        {
-          "sr": 65,
-          "date": "18 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Section 68 Addition Deleted as Source of Share Capital Proven: ITAT Raipur",
-          "desc": "The post Section 68 Addition Deleted as Source of Share Capital Proven: ITAT Raipur appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-68-addition-deleted-source-share-capital-proven-itat-raipur.html",
-          "isNew": false
-        },
-        {
-          "sr": 66,
-          "date": "18 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Section 143(2) Notice Issued by Non-Jurisdictional AO Invalidates Assessment: Calcutta HC",
-          "desc": "The post Section 143(2) Notice Issued by Non-Jurisdictional AO Invalidates Assessment: Calcutta HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-143-2-notice-issued-non-jurisdictional-ao-invalidates-assessment-calcutta-hc.html",
-          "isNew": false
-        },
-        {
-          "sr": 67,
-          "date": "18 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Agricultural Income Accepted in Earlier Years Cannot Be Disallowed Without Change in Facts: ITAT Ranchi",
-          "desc": "The post Agricultural Income Accepted in Earlier Years Cannot Be Disallowed Without Change in Facts: ITAT Ranchi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/agricultural-income-accepted-earlier-years-cannot-disallowed-without-change-facts-itat-ranchi.html",
-          "isNew": false
-        },
-        {
-          "sr": 68,
-          "date": "18 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | ITAT Nagpur Reduces Estimated Profit From 10% to 6%, Deletes Section 68 Additions After Rejection of Books",
-          "desc": "The post ITAT Nagpur Reduces Estimated Profit From 10% to 6%, Deletes Section 68 Additions After Rejection of Books appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/itat-nagpur-reduces-estimated-profit-10-percent-6-percent-deletes-section-68-additions-rejection-books.html",
-          "isNew": false
-        },
-        {
-          "sr": 69,
-          "date": "18 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Reassessment Order Quashed for Non-Supply of Relied-Upon Documents: Bombay HC",
-          "desc": "The post Reassessment Order Quashed for Non-Supply of Relied-Upon Documents: Bombay HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/reassessment-order-quashed-non-supply-relied-documents-bombay-hc.html",
-          "isNew": false
-        },
-        {
-          "sr": 70,
-          "date": "18 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Corporate Law | Recovery Officer Cannot Sell Property Outside Territorial Jurisdiction: Calcutta HC",
-          "desc": "The post Recovery Officer Cannot Sell Property Outside Territorial Jurisdiction: Calcutta HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/recovery-officer-cannot-sell-property-territorial-jurisdiction-calcutta-hc.html",
-          "isNew": false
-        },
-        {
-          "sr": 71,
-          "date": "18 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Corporate Law | Substitution Application by Legal Heirs of Deceased Respondent Valid: Supreme Court",
-          "desc": "The post Substitution Application by Legal Heirs of Deceased Respondent Valid: Supreme Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/substitution-application-legal-heirs-deceased-respondent-valid-supreme-court.html",
-          "isNew": false
-        },
-        {
-          "sr": 72,
-          "date": "18 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Corporate Law | Residential House Attachment Exemption Cannot Extend to Legal Heirs: Supreme Court",
-          "desc": "The post Residential House Attachment Exemption Cannot Extend to Legal Heirs: Supreme Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/residential-house-attachment-exemption-cannot-extend-legal-heirs-supreme-court.html",
-          "isNew": false
-        },
-        {
-          "sr": 73,
-          "date": "18 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Group Website Cannot Establish Fixed Place Permanent Establishment: ITAT Delhi",
-          "desc": "The post Group Website Cannot Establish Fixed Place Permanent Establishment: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/group-website-cannot-establish-fixed-place-permanent-establishment-itat-delhi.html",
-          "isNew": false
-        },
-        {
-          "sr": 74,
-          "date": "18 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "Income Tax | Penny Stock Gains Cannot Be Disallowed On Mere Suspicion: ITAT Ahmedabad",
-          "desc": "The post Penny Stock Gains Cannot Be Disallowed On Mere Suspicion: ITAT Ahmedabad appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/penny-stock-gains-cannot-disallowed-mere-suspicion-itat-ahmedabad.html",
-          "isNew": false
-        },
-        {
-          "sr": 75,
-          "date": "18 Dec 2026",
-          "year": 2026,
-          "cat": "Law Update",
-          "title": "SEBI | Huge Profits From Penny Stocks Alone Cannot Establish Fraud: SAT Mumbai",
-          "desc": "The post Huge Profits From Penny Stocks Alone Cannot Establish Fraud: SAT Mumbai appeared first on TaxGuru.",
-          "link": "https://taxguru.in/sebi/huge-profits-penny-stocks-cannot-establish-fraud-sat-mumbai.html",
-          "isNew": false
         }
       ],
-      "ts": 1797639297965,
+      "ts": 1797659927121,
       "ok": true,
-      "newCount": 0
+      "newCount": 17
     },
     "NEWSLETTER_0": {
       "rows": [
@@ -1292,6 +1272,16 @@
       "rows": [
         {
           "sr": 1,
+          "date": "18 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "Nifty Reclaims 25,700; BSE Surges 9%, PSU Banks Rally, But Indices End Lower For The WeekDec 18, 2026, 16:33 IST",
+          "desc": "",
+          "link": "https://www.timesnownews.com/business-economy/markets/nifty-reclaims-25700-bse-surges-9-psu-banks-rally-but-indices-end-lower-for-the-week-article-156694615",
+          "isNew": true
+        },
+        {
+          "sr": 2,
           "date": "17 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -1301,19 +1291,29 @@
           "isNew": false
         }
       ],
-      "ts": 1797639326956,
+      "ts": 1797659955644,
       "ok": true,
-      "newCount": 0
+      "newCount": 1
     },
     "NEWSLETTER_2": {
       "rows": [],
-      "ts": 1797639328510,
+      "ts": 1797659957554,
       "ok": true
     },
     "NEWSLETTER_3": {
       "rows": [
         {
           "sr": 1,
+          "date": "19 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "Serbia factory accident: Death toll rises to 16, 48 rescued from rubble",
+          "desc": "The Prva Iskra factory accident in Barič also claimed the life of a firefighter-rescuer, while 979 emergency personnel were deployed during the response",
+          "link": "https://www.business-standard.com/world-news/serbia-factory-accident-death-toll-rises-to-16-48-rescued-from-rubble-126121900054_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 2,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -1323,7 +1323,7 @@
           "isNew": false
         },
         {
-          "sr": 2,
+          "sr": 3,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -1333,7 +1333,7 @@
           "isNew": false
         },
         {
-          "sr": 3,
+          "sr": 4,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -1343,7 +1343,7 @@
           "isNew": false
         },
         {
-          "sr": 4,
+          "sr": 5,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -1353,7 +1353,7 @@
           "isNew": false
         },
         {
-          "sr": 5,
+          "sr": 6,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -1363,7 +1363,7 @@
           "isNew": false
         },
         {
-          "sr": 6,
+          "sr": 7,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -1373,7 +1373,7 @@
           "isNew": false
         },
         {
-          "sr": 7,
+          "sr": 8,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -1383,7 +1383,7 @@
           "isNew": false
         },
         {
-          "sr": 8,
+          "sr": 9,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -1393,7 +1393,7 @@
           "isNew": false
         },
         {
-          "sr": 9,
+          "sr": 10,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -1403,7 +1403,7 @@
           "isNew": false
         },
         {
-          "sr": 10,
+          "sr": 11,
           "date": "18 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -1411,21 +1411,11 @@
           "desc": "The Reserve Bank of India (RBI) is conducting due diligence on Canada's Fairfax Financial Holdings' subsidiary, the potential buyer of 60.72 per cent stake in IDBI Bank, an official said on Friday.\nTh",
           "link": "https://www.business-standard.com/finance/news/rbi-conducting-due-diligence-on-idbi-bank-s-potential-buyer-fairfax-126121800822_1.html",
           "isNew": false
-        },
-        {
-          "sr": 11,
-          "date": "18 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "Bank Bill, mine deaths: Congress looks to corner govt in Winter Session",
-          "desc": "Parliament's Winter Session will have seven sittings until December 30, with the Congress opposing a proposed hike in the foreign investment ceiling for public sector banks",
-          "link": "https://www.business-standard.com/politics/centre-lists-six-bills-for-winter-session-including-banking-law-reforms-126121800782_1.html",
-          "isNew": false
         }
       ],
-      "ts": 1797639329935,
+      "ts": 1797659958887,
       "ok": true,
-      "newCount": 0
+      "newCount": 1
     },
     "NEWSLETTER_4": {
       "rows": [],
@@ -1435,12 +1425,12 @@
     },
     "NEWSLETTER_5": {
       "rows": [],
-      "ts": 1797639360326,
+      "ts": 1797659980502,
       "ok": true
     },
     "NEWSLETTER_6": {
       "rows": [],
-      "ts": 1797639366057,
+      "ts": 1797659986612,
       "ok": true
     },
     "SEBI_0": {
@@ -4446,7 +4436,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639403800,
+      "ts": 1797660036232,
       "ok": true,
       "newCount": 0
     },
@@ -5294,7 +5284,7 @@
         },
         {
           "sr": 85,
-          "date": "29 Nov 2021",
+          "date": "30 Nov 2021",
           "year": 2021,
           "cat": "Master Circular",
           "title": "Master Circular for Infrastructure Investment Trusts (InvITs)",
@@ -5304,7 +5294,7 @@
         },
         {
           "sr": 86,
-          "date": "29 Nov 2021",
+          "date": "30 Nov 2021",
           "year": 2021,
           "cat": "Master Circular",
           "title": "Master Circular for Real Estate Investment Trusts (REITs)",
@@ -5484,7 +5474,7 @@
         },
         {
           "sr": 104,
-          "date": "09 Apr 2018",
+          "date": "10 Apr 2018",
           "year": 2018,
           "cat": "Master Circular",
           "title": "Master Circular for Debenture Trustees (DTs)",
@@ -5494,18 +5484,8 @@
         },
         {
           "sr": 105,
-          "date": "16 Dec 2016",
-          "year": 2016,
-          "cat": "Master Circular",
-          "title": "Master Circular for Stock Exchange and Clearing Corporation",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2016/master-circular-for-stock-exchange-and-clearing-corporation_33797.html",
-          "isNew": false
-        },
-        {
-          "sr": 106,
-          "date": "15 Dec 2016",
-          "year": 2016,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -5513,9 +5493,19 @@
           "isNew": false
         },
         {
+          "sr": 106,
+          "date": "—",
+          "year": null,
+          "cat": "Master Circular",
+          "title": "Master Circular for Stock Exchange and Clearing Corporation",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2016/master-circular-for-stock-exchange-and-clearing-corporation_33797.html",
+          "isNew": false
+        },
+        {
           "sr": 107,
-          "date": "14 Sept 2016",
-          "year": 2016,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -5524,18 +5514,8 @@
         },
         {
           "sr": 108,
-          "date": "26 May 2015",
-          "year": 2015,
-          "cat": "Master Circular",
-          "title": "Master Circular for Stock Exchange and Clearing Corporation",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/may-2015/master-circular-for-stock-exchange-and-clearing-corporation_29849.html",
-          "isNew": false
-        },
-        {
-          "sr": 109,
-          "date": "07 May 2015",
-          "year": 2015,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -5543,9 +5523,19 @@
           "isNew": false
         },
         {
+          "sr": 109,
+          "date": "—",
+          "year": null,
+          "cat": "Master Circular",
+          "title": "Master Circular for Stock Exchange and Clearing Corporation",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/may-2015/master-circular-for-stock-exchange-and-clearing-corporation_29849.html",
+          "isNew": false
+        },
+        {
           "sr": 110,
-          "date": "01 Oct 2014",
-          "year": 2014,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -5554,8 +5544,8 @@
         },
         {
           "sr": 111,
-          "date": "20 May 2014",
-          "year": 2014,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchanges - 2014",
           "desc": "",
@@ -5564,8 +5554,8 @@
         },
         {
           "sr": 112,
-          "date": "07 Apr 2014",
-          "year": 2014,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -5574,8 +5564,8 @@
         },
         {
           "sr": 113,
-          "date": "11 Sept 2013",
-          "year": 2013,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -5584,18 +5574,8 @@
         },
         {
           "sr": 114,
-          "date": "17 Apr 2013",
-          "year": 2013,
-          "cat": "Master Circular",
-          "title": "Master Circular for Stock Exchange - Cash Market",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2013/master-circular-for-stock-exchange-cash-market_24630.html",
-          "isNew": false
-        },
-        {
-          "sr": 115,
-          "date": "15 Apr 2013",
-          "year": 2013,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -5603,9 +5583,19 @@
           "isNew": false
         },
         {
+          "sr": 115,
+          "date": "—",
+          "year": null,
+          "cat": "Master Circular",
+          "title": "Master Circular for Stock Exchange - Cash Market",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2013/master-circular-for-stock-exchange-cash-market_24630.html",
+          "isNew": false
+        },
+        {
           "sr": 116,
-          "date": "01 Apr 2013",
-          "year": 2013,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular on Matters relating to Exchange Traded Derivatives",
           "desc": "",
@@ -5614,8 +5604,8 @@
         },
         {
           "sr": 117,
-          "date": "11 May 2012",
-          "year": 2012,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -5624,8 +5614,8 @@
         },
         {
           "sr": 118,
-          "date": "13 Apr 2012",
-          "year": 2012,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -5634,8 +5624,8 @@
         },
         {
           "sr": 119,
-          "date": "13 Apr 2012",
-          "year": 2012,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchanges / Cash Market",
           "desc": "",
@@ -5644,8 +5634,8 @@
         },
         {
           "sr": 120,
-          "date": "02 Jan 2012",
-          "year": 2012,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular on Matters relating to Exchange Traded Derivatives",
           "desc": "",
@@ -5654,18 +5644,8 @@
         },
         {
           "sr": 121,
-          "date": "07 Jan 2011",
-          "year": 2011,
-          "cat": "Master Circular",
-          "title": "Master Circular for Mutual Funds",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/jan-2011/master-circular-for-mutual-funds_14415.html",
-          "isNew": false
-        },
-        {
-          "sr": 122,
-          "date": "31 Dec 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "AML/CFT- Master Circular",
           "desc": "",
@@ -5673,9 +5653,9 @@
           "isNew": false
         },
         {
-          "sr": 123,
-          "date": "31 Dec 2010",
-          "year": 2010,
+          "sr": 122,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -5683,9 +5663,9 @@
           "isNew": false
         },
         {
-          "sr": 124,
-          "date": "31 Dec 2010",
-          "year": 2010,
+          "sr": 123,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master circular for Exchange Traded Derivatives",
           "desc": "",
@@ -5693,9 +5673,19 @@
           "isNew": false
         },
         {
+          "sr": 124,
+          "date": "—",
+          "year": null,
+          "cat": "Master Circular",
+          "title": "Master Circular for Mutual Funds",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/jan-2011/master-circular-for-mutual-funds_14415.html",
+          "isNew": false
+        },
+        {
           "sr": 125,
-          "date": "31 Dec 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchange - Cash Market",
           "desc": "",
@@ -5793,7 +5783,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639423499,
+      "ts": 1797660062246,
       "ok": true,
       "newCount": 0
     },
@@ -6050,7 +6040,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639425910,
+      "ts": 1797660066885,
       "ok": true,
       "newCount": 0
     },
@@ -6211,9 +6201,9 @@
           "date": "27 Aug 2026",
           "year": 2026,
           "cat": "Consultation Paper",
-          "title": "Consultation paper on Exemption from the requirement of mandatory merchant banker appointment for Small-value debt through private placement by certain listed issuers",
+          "title": "Consultation paper on Exemption from the requirement of mandatory merchant banker appointment for Small-value debt through private placement by certain listed issuers Click here to provide your comments",
           "desc": "",
-          "link": "https://www.sebi.gov.in/reports-and-statistics/reports/aug-2026/exemption-from-the-requirement-of-mandatory-merchant-banker-appointment-for-small-value-debt-through-private-placement-by-certain-listed-issuers_104040.html",
+          "link": "https://www.sebi.gov.in/reports-and-statistics/reports/aug-2026/consultation-paper-on-exemption-from-the-requirement-of-mandatory-merchant-banker-appointment-for-small-value-debt-through-private-placement-by-certain-listed-issuers_104040.html",
           "isNew": false
         },
         {
@@ -9057,7 +9047,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639461559,
+      "ts": 1797660103990,
       "ok": true,
       "newCount": 0
     },
@@ -10244,7 +10234,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639465334,
+      "ts": 1797660107722,
       "ok": true,
       "newCount": 0
     },
@@ -10271,7 +10261,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639467095,
+      "ts": 1797660109531,
       "ok": true,
       "newCount": 0
     },
@@ -13278,7 +13268,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639505165,
+      "ts": 1797660169023,
       "ok": true,
       "newCount": 0
     },
@@ -13625,7 +13615,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639507498,
+      "ts": 1797660171786,
       "ok": true,
       "newCount": 0
     },
@@ -16632,7 +16622,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639509740,
+      "ts": 1797660175136,
       "ok": true,
       "newCount": 0
     },
@@ -16649,7 +16639,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639511820,
+      "ts": 1797660176729,
       "ok": true,
       "newCount": 0
     },
@@ -16856,7 +16846,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639513605,
+      "ts": 1797660179247,
       "ok": true,
       "newCount": 0
     },
@@ -17113,13 +17103,13 @@
           "isNew": false
         }
       ],
-      "ts": 1797639523133,
+      "ts": 1797660188985,
       "ok": true,
       "newCount": 0
     },
     "NSE_0": {
       "rows": [],
-      "ts": 1797639524884,
+      "ts": 1797660190737,
       "ok": true
     },
     "IRDAI_0": {
@@ -17325,7 +17315,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639528071,
+      "ts": 1797660193614,
       "ok": true,
       "newCount": 0
     },
@@ -17532,7 +17522,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639531208,
+      "ts": 1797660196683,
       "ok": true,
       "newCount": 0
     },
@@ -17739,7 +17729,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639534190,
+      "ts": 1797660199829,
       "ok": true,
       "newCount": 0
     },
@@ -17796,7 +17786,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639546788,
+      "ts": 1797660211923,
       "ok": true,
       "newCount": 0
     },
@@ -17853,7 +17843,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639551609,
+      "ts": 1797660217026,
       "ok": true,
       "newCount": 0
     },
@@ -17910,7 +17900,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639556455,
+      "ts": 1797660221975,
       "ok": true,
       "newCount": 0
     },
@@ -17937,7 +17927,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639570198,
+      "ts": 1797660234367,
       "ok": true,
       "newCount": 0
     },
@@ -17954,7 +17944,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639590144,
+      "ts": 1797660254083,
       "ok": true,
       "newCount": 0
     },
@@ -17971,7 +17961,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639608114,
+      "ts": 1797660278364,
       "ok": true,
       "newCount": 0
     },
@@ -17988,7 +17978,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639627484,
+      "ts": 1797660300340,
       "ok": true,
       "newCount": 0
     },
@@ -18005,7 +17995,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639645197,
+      "ts": 1797660319816,
       "ok": true,
       "newCount": 0
     },
@@ -18072,7 +18062,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639648229,
+      "ts": 1797660322612,
       "ok": true,
       "newCount": 0
     },
@@ -18199,7 +18189,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639649716,
+      "ts": 1797660324108,
       "ok": true,
       "newCount": 0
     },
@@ -18316,7 +18306,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639651209,
+      "ts": 1797660325619,
       "ok": true,
       "newCount": 0
     },
@@ -18443,7 +18433,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639652690,
+      "ts": 1797660327133,
       "ok": true,
       "newCount": 0
     },
@@ -18650,7 +18640,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639658732,
+      "ts": 1797660333073,
       "ok": true,
       "newCount": 0
     },
@@ -18857,7 +18847,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639665160,
+      "ts": 1797660338508,
       "ok": true,
       "newCount": 0
     },
@@ -21864,7 +21854,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797639667524,
+      "ts": 1797660340663,
       "ok": true,
       "newCount": 0
     }
