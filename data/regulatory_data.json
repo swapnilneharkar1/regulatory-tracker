@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-20T16:05:42.627Z",
+  "generatedAt": "2026-12-20T20:02:48.853Z",
   "data": {
     "TAXATION_0": {
       "rows": [],
-      "ts": 1797782322657,
+      "ts": 1797796523305,
       "ok": true
     },
     "TAXATION_1": {
       "rows": [],
-      "ts": 1797782340583,
+      "ts": 1797796542823,
       "ok": true
     },
     "TAXATION_2": {
@@ -124,7 +124,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782347784,
+      "ts": 1797796551565,
       "ok": true,
       "newCount": 0
     },
@@ -231,13 +231,13 @@
           "isNew": false
         }
       ],
-      "ts": 1797782356817,
+      "ts": 1797796560497,
       "ok": true,
       "newCount": 0
     },
     "TAXATION_4": {
       "rows": [],
-      "ts": 1797782367939,
+      "ts": 1797796571564,
       "ok": true
     },
     "TAXATION_5": {
@@ -403,7 +403,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782372247,
+      "ts": 1797796575703,
       "ok": true,
       "newCount": 0
     },
@@ -1160,7 +1160,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782374626,
+      "ts": 1797796578334,
       "ok": true,
       "newCount": 0
     },
@@ -1221,7 +1221,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782402959,
+      "ts": 1797796606761,
       "ok": true,
       "newCount": 0
     },
@@ -1258,7 +1258,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782404463,
+      "ts": 1797796608403,
       "ok": true,
       "newCount": 0
     },
@@ -1269,13 +1269,53 @@
           "date": "20 Dec 2026",
           "year": 2026,
           "cat": "News",
+          "title": "Fintechs keep tech teams on standby for year-end holidays amid cyber risks",
+          "desc": "Fintech firms prioritise cybersecurity over new product launches as AI-driven attacks rise and RBI tightens oversight",
+          "link": "https://www.business-standard.com/finance/news/fintechs-keep-tech-teams-on-standby-for-year-end-holidays-amid-cyber-risks-126122000846_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 2,
+          "date": "20 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "RBI's high entry bar may shut out most urban cooperative bank hopefuls",
+          "desc": "Only a few societies meet ₹10K cr deposit, ₹300 cr net worth criteria",
+          "link": "https://www.business-standard.com/finance/news/rbi-s-high-entry-bar-may-shut-out-most-urban-cooperative-bank-hopefuls-126122000835_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 3,
+          "date": "20 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "Pu Yi's story reveals the limits of choice under imperial and foreign power",
+          "desc": "Paul French's account of China's last emperor explores his final years in the Forbidden City, but a review questions its treatment of the British tutor who shaped his life.",
+          "link": "https://www.business-standard.com/book/pu-yi-s-story-reveals-the-limits-of-choice-under-imperial-and-foreign-power-126122000782_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 4,
+          "date": "20 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "India's monetary policy faces conflict between inflation and currency goals",
+          "desc": "India's monetary policy faces a test in 2027 as US rate hikes, exchange-rate pressures and domestic growth priorities challenge the RBI's commitment to inflation targeting.",
+          "link": "https://www.business-standard.com/opinion/columns/india-s-monetary-policy-faces-conflict-between-inflation-and-currency-goals-126122000766_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 5,
+          "date": "20 Dec 2026",
+          "year": 2026,
+          "cat": "News",
           "title": "PSU banks' profit set to top ₹2 trillion in FY27 on record earnings",
           "desc": "The 12 public sector banks (PSBs) posted a combined net profit of ₹1.10 trillion in the first half of FY27, up 17 per cent from ₹93,700 crore in the corresponding period a year earlier",
           "link": "https://www.business-standard.com/companies/news/psu-banks-profit-set-to-top-2-trillion-in-fy27-on-record-earnings-126122000339_1.html",
           "isNew": false
         },
         {
-          "sr": 2,
+          "sr": 6,
           "date": "20 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -1283,21 +1323,11 @@
           "desc": "The government's disinvestment drive gathered significant momentum in 2026, with stake sales in public sector undertakings (PSUs) generating Rs 60,262 crore so far, the highest in eight years, while t",
           "link": "https://www.business-standard.com/economy/news/psu-disinvestment-hits-8-year-high-at-60-262-crore-idbi-bank-sale-leads-126122000131_1.html",
           "isNew": false
-        },
-        {
-          "sr": 3,
-          "date": "19 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "RBI governor flags need to reach people outside formal financial system",
-          "desc": "RBI Governor Sanjay Malhotra says financial inclusion efforts should focus on people without bank accounts or access to insurance, pension, KCC and MSME schemes",
-          "link": "https://www.business-standard.com/finance/news/rbi-governor-flags-need-to-reach-people-outside-formal-financial-system-126121900775_1.html",
-          "isNew": false
         }
       ],
-      "ts": 1797782405851,
+      "ts": 1797796609820,
       "ok": true,
-      "newCount": 0
+      "newCount": 4
     },
     "NEWSLETTER_4": {
       "rows": [],
@@ -1307,12 +1337,12 @@
     },
     "NEWSLETTER_5": {
       "rows": [],
-      "ts": 1797782426955,
+      "ts": 1797796641327,
       "ok": true
     },
     "NEWSLETTER_6": {
       "rows": [],
-      "ts": 1797782433081,
+      "ts": 1797796647086,
       "ok": true
     },
     "SEBI_0": {
@@ -4318,7 +4348,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782468807,
+      "ts": 1797796685140,
       "ok": true,
       "newCount": 0
     },
@@ -5166,7 +5196,7 @@
         },
         {
           "sr": 85,
-          "date": "29 Nov 2021",
+          "date": "30 Nov 2021",
           "year": 2021,
           "cat": "Master Circular",
           "title": "Master Circular for Infrastructure Investment Trusts (InvITs)",
@@ -5176,7 +5206,7 @@
         },
         {
           "sr": 86,
-          "date": "29 Nov 2021",
+          "date": "30 Nov 2021",
           "year": 2021,
           "cat": "Master Circular",
           "title": "Master Circular for Real Estate Investment Trusts (REITs)",
@@ -5576,8 +5606,8 @@
         },
         {
           "sr": 126,
-          "date": "31 Dec 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchanges and Depositories",
           "desc": "",
@@ -5586,8 +5616,8 @@
         },
         {
           "sr": 127,
-          "date": "31 Dec 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular on Administration of Stock Exchanges, Arbitration in recognised Stock Exchanges and Stock Exchanges / trading platform for Small & Medium Enterprises including guidelines for Market Makers",
           "desc": "",
@@ -5596,38 +5626,38 @@
         },
         {
           "sr": 128,
-          "date": "06 Apr 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
-          "title": "Master Circular for Depositories",
+          "title": "Master Circular on Anti Money Laundering and Combating Financing of Terrorism (AML and CFT) Standards-PDF",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-depositories_1729.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2008/master-circular-on-anti-money-laundering-and-combating-financing-of-terrorism-aml-and-cft-standards-a-href-http-www-sebi-gov-in-cms-sebi-data-commondocs-isdcir0108-p-pdf-target-blank-pdf-a-_6847.html",
           "isNew": false
         },
         {
           "sr": 129,
-          "date": "06 Apr 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
-          "title": "Master Circular for Stock Exchange - Cash Market",
+          "title": "Master Circular-Mutual Funds",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-stock-exchange-cash-market_1929.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/jan-2010/master-circular-mutual-funds_2699.html",
           "isNew": false
         },
         {
           "sr": 130,
-          "date": "06 Apr 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
-          "title": "Master Circular on Allotment of codes to Stock Exchanges, Subsidiary management by Stock Exchanges, Governance of recognised Stock Exchanges and Arbitration in recognised Stock Exchanges",
+          "title": "Master Circular on Anti-Money Laundering (AML) and Combating Financing of Terrorism (CFT) Standards",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-on-allotment-of-codes-to-stock-exchanges-subsidiary-management-by-stock-exchanges-governance-of-recognised-stock-exchanges-and-arbitration-in-recognised-stock-exchanges_1730.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/feb-2010/master-circular-on-anti-money-laundering-aml-and-combating-financing-of-terrorism-cft-standards_2492.html",
           "isNew": false
         },
         {
           "sr": 131,
-          "date": "17 Mar 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular on Oversight of Members (Stock Brokers/Trading Members/Clearing Members of any Segment of Stock Exchanges and Clearing Corporations)",
           "desc": "",
@@ -5636,36 +5666,36 @@
         },
         {
           "sr": 132,
-          "date": "12 Feb 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
-          "title": "Master Circular on Anti-Money Laundering (AML) and Combating Financing of Terrorism (CFT) Standards",
+          "title": "Master Circular for Depositories",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/feb-2010/master-circular-on-anti-money-laundering-aml-and-combating-financing-of-terrorism-cft-standards_2492.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-depositories_1729.html",
           "isNew": false
         },
         {
           "sr": 133,
-          "date": "01 Jan 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
-          "title": "Master Circular-Mutual Funds",
+          "title": "Master Circular for Stock Exchange - Cash Market",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/jan-2010/master-circular-mutual-funds_2699.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-stock-exchange-cash-market_1929.html",
           "isNew": false
         },
         {
           "sr": 134,
-          "date": "19 Dec 2008",
-          "year": 2008,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
-          "title": "Master Circular on Anti Money Laundering and Combating Financing of Terrorism (AML and CFT) Standards-PDF",
+          "title": "Master Circular on Allotment of codes to Stock Exchanges, Subsidiary management by Stock Exchanges, Governance of recognised Stock Exchanges and Arbitration in recognised Stock Exchanges",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2008/master-circular-on-anti-money-laundering-and-combating-financing-of-terrorism-aml-and-cft-standards-a-href-http-www-sebi-gov-in-cms-sebi-data-commondocs-isdcir0108-p-pdf-target-blank-pdf-a-_6847.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-on-allotment-of-codes-to-stock-exchanges-subsidiary-management-by-stock-exchanges-governance-of-recognised-stock-exchanges-and-arbitration-in-recognised-stock-exchanges_1730.html",
           "isNew": false
         }
       ],
-      "ts": 1797782488811,
+      "ts": 1797796704937,
       "ok": true,
       "newCount": 0
     },
@@ -5922,7 +5952,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782491106,
+      "ts": 1797796707367,
       "ok": true,
       "newCount": 0
     },
@@ -8929,7 +8959,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782528718,
+      "ts": 1797796743585,
       "ok": true,
       "newCount": 0
     },
@@ -10116,7 +10146,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782531937,
+      "ts": 1797796746842,
       "ok": true,
       "newCount": 0
     },
@@ -10143,7 +10173,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782533684,
+      "ts": 1797796748553,
       "ok": true,
       "newCount": 0
     },
@@ -13150,7 +13180,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782572350,
+      "ts": 1797796787329,
       "ok": true,
       "newCount": 0
     },
@@ -13497,7 +13527,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782574690,
+      "ts": 1797796789709,
       "ok": true,
       "newCount": 0
     },
@@ -16504,7 +16534,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782578207,
+      "ts": 1797796792790,
       "ok": true,
       "newCount": 0
     },
@@ -16521,7 +16551,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782580430,
+      "ts": 1797796794911,
       "ok": true,
       "newCount": 0
     },
@@ -16728,7 +16758,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782582677,
+      "ts": 1797796797243,
       "ok": true,
       "newCount": 0
     },
@@ -16736,256 +16766,256 @@
       "rows": [
         {
           "sr": 1,
-          "date": "15 Dec 2026",
+          "date": "10 Mar 2026",
           "year": 2026,
           "cat": "Circular",
-          "title": "XBRL based filing of disclosures under Regulation 13(3) and Regulation 50 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (SEBI LODR Regulations)",
+          "title": "Revised Norms for appointment of an independent third-party reviewer/ certifier for green debt security",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261215-41/20261215-41.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20260310-1",
           "isNew": false
         },
         {
           "sr": 2,
-          "date": "14 Dec 2026",
+          "date": "06 Mar 2026",
           "year": 2026,
           "cat": "Circular",
-          "title": "Suspension of trading in Listed Companies having fundamental issues relating to their existence, financial position, performance, ownership and governance",
+          "title": "Update on single filing system through API-based integration between Stock Exchanges",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261214-52/20261214-52.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20260306-25",
           "isNew": false
         },
         {
           "sr": 3,
-          "date": "14 Dec 2026",
+          "date": "20 Feb 2026",
           "year": 2026,
           "cat": "Circular",
-          "title": "SEBI Circular on Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs.",
+          "title": "Update on single filing system through API-based integration between Stock Exchanges",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261214-34/20261214-34.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20260220-44",
           "isNew": false
         },
         {
           "sr": 4,
-          "date": "14 Dec 2026",
+          "date": "03 Feb 2026",
           "year": 2026,
           "cat": "Circular",
-          "title": "SEBI Circular on Review of Framework related to exit offer in case of change in sponsor for REITs.",
+          "title": "Master Circular for compliance with the provisions of the SEBI (LODR) Regulations, 2015 by listed entities",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261214-33/20261214-33.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20260203-14",
           "isNew": false
         },
         {
           "sr": 5,
-          "date": "14 Dec 2026",
+          "date": "03 Feb 2026",
           "year": 2026,
           "cat": "Circular",
-          "title": "SEBI Circular on Framework for Issuance of Depository Receipts on Units of InvITs",
+          "title": "SEBI (Issue and Listing of Non-Convertible Securities)(Amendment) Regulations, 2026",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261214-28/20261214-28.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20260203-13",
           "isNew": false
         },
         {
           "sr": 6,
-          "date": "14 Dec 2026",
+          "date": "03 Feb 2026",
           "year": 2026,
           "cat": "Circular",
-          "title": "SEBI Circular on Framework for Issuance of Depository Receipts on Units of REITs",
+          "title": "SEBI (Listing Obligations and Disclosure Requirements) (Amendment) Regulations, 2026",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261214-27/20261214-27.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20260203-12",
           "isNew": false
         },
         {
           "sr": 7,
-          "date": "02 Dec 2026",
+          "date": "02 Feb 2026",
           "year": 2026,
           "cat": "Circular",
-          "title": "Revision of criteria for Migration from SME Segment to the Main Board of BSE Limited.",
+          "title": "Ease of Doing Investment -Special Window for Transfer and Dematerialisation of Physical Securities",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261202-11/20261202-11.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20260202-37",
           "isNew": false
         },
         {
           "sr": 8,
-          "date": "17 Nov 2026",
+          "date": "02 Jan 2026",
           "year": 2026,
           "cat": "Circular",
-          "title": "Cooling off period for offer for sale by Private listed InvITs",
+          "title": "Update on single filing system through API-based integration between Stock Exchanges",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261117-7/20261117-7.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20260102-23",
           "isNew": false
         },
         {
           "sr": 9,
-          "date": "05 Nov 2026",
-          "year": 2026,
+          "date": "22 Dec 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Listing of Units Of quant Silver ETF a scheme under Quant Mutual Fund",
+          "title": "Modification in the conditions specified for reduction in denomination of debt securities",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261105-20/20261105-20.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251222-26",
           "isNew": false
         },
         {
           "sr": 10,
-          "date": "05 Nov 2026",
-          "year": 2026,
+          "date": "22 Dec 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Listing of Equity Shares of BAHETI RECYCLING INDUSTRIES LIMITED",
+          "title": "Mandating periodic disclosure requirements- Securitised Debt  Instruments (SDIs).",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261105-17/20261105-17.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251222-25",
           "isNew": false
         },
         {
           "sr": 11,
-          "date": "05 Nov 2026",
-          "year": 2026,
+          "date": "18 Dec 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Migration of Equity Shares of  Bright Outdoor Media Limited from BSE SME Platform to BSE Mainboard Platform",
+          "title": "Reclassification of Real Estate Investment Trusts (REITs) as equity related instruments for facilitating enhanced participation by Mutual Funds and Specialized Investment Funds (SIFs).",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261105-3/20261105-3.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251218-23",
           "isNew": false
         },
         {
           "sr": 12,
-          "date": "23 Oct 2026",
-          "year": 2026,
+          "date": "09 Dec 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Third Amendment) Regulations, 2026.",
+          "title": "SEBI (Substantial Acquisition of Shares and Takeovers) (Amendment) Regulations, 2025",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261023-12/20261023-12.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251209-53",
           "isNew": false
         },
         {
           "sr": 13,
-          "date": "21 Oct 2026",
-          "year": 2026,
+          "date": "27 Nov 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Common Standard Operating Procedure (SOP) for grant of approvals for further issues by Stock Exchanges",
+          "title": "Modifications to Chapter IV of the Master Circular for Debenture Trustees dated August 13, 2025.",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261021-14/20261021-14.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251127-66",
           "isNew": false
         },
         {
           "sr": 14,
-          "date": "14 Oct 2026",
-          "year": 2026,
+          "date": "27 Nov 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Update in the formats for publishing financial results as required under the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and Filing of Financial Results in XBRL Mode by all Insurers and Reinsurers",
+          "title": "Specification of the terms and conditions for Debenture Trustees for carrying out activities outside the purview of SEBI.",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261014-25/20261014-25.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251127-65",
           "isNew": false
         },
         {
           "sr": 15,
-          "date": "08 Oct 2026",
-          "year": 2026,
+          "date": "27 Nov 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Introduction of Credit Risk-o-Meter as an additional disclosure mechanism for debt securities.",
+          "title": "Timeline for submission of information by the Issuer to the Debenture Trustee(s)",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261008-23/20261008-23.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251127-64",
           "isNew": false
         },
         {
           "sr": 16,
-          "date": "08 Oct 2026",
-          "year": 2026,
+          "date": "27 Nov 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Exemption from the requirement of mandatory merchant banker appointment for debt issued through private placement by certain listed issuers.",
+          "title": "SEBI (Listing obligations and disclosure requirements) (Fifth amendment) regulations, 2025",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261008-22/20261008-22.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251127-63",
           "isNew": false
         },
         {
           "sr": 17,
-          "date": "08 Oct 2026",
-          "year": 2026,
+          "date": "21 Nov 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Review of provisions related to International Securities Identification Number (ISIN) for debt securities issued on private placement basis.",
+          "title": "Master Circular for issue and listing of Non-convertible Securities, Securitised Debt Instruments, Security Receipts, Municipal Debt Securities and Commercial Paper.",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261008-21/20261008-21.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251121-73",
           "isNew": false
         },
         {
           "sr": 18,
-          "date": "18 Sept 2026",
-          "year": 2026,
+          "date": "21 Nov 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Framework for Calculation of Net Distributable Cash Flows for InvITs",
+          "title": "XBRL based filing of Regulation 50 for Entities which has listed its non-convertible securities",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260918-25/20260918-25.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251121-72",
           "isNew": false
         },
         {
           "sr": 19,
-          "date": "24 Aug 2026",
-          "year": 2026,
+          "date": "17 Nov 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Frequently Asked Questions (FAQs) on Record Date for Corporate Actions",
+          "title": "Frequently Asked Questions (FAQ) for submission of financial results as required under Regulation 33 of SEBI (LODR) Regulations, 2015 & Master circular for compliance with the provisions of the SEBI (LODR) Regulations, 2015.",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260824-16/20260824-16.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251117-20",
           "isNew": false
         },
         {
           "sr": 20,
-          "date": "07 Aug 2026",
-          "year": 2026,
+          "date": "14 Oct 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Adherence to Compliance Requirements for Handling Unpublished Price Sensitive Information (UPSI) under the SEBI (Prohibition of Insider Trading) Regulations, 2015",
+          "title": "SEBI Circular on “Minimum information to be provided to the Audit Committee and Shareholders for approval of Related Party Transactions.”",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260807-20/20260807-20.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251014-34",
           "isNew": false
         },
         {
           "sr": 21,
-          "date": "22 Jul 2026",
-          "year": 2026,
+          "date": "09 Oct 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "SEBI (Listing Obligations and Disclosure Requirements) (Second Amendment) Regulations, 2026",
+          "title": "Filing of Financial Results by REITs & InvITs in XBRL Mode",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260722-7/20260722-7.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251009-62",
           "isNew": false
         },
         {
           "sr": 22,
-          "date": "19 Jun 2026",
-          "year": 2026,
+          "date": "26 Sept 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Update of single filing system through API-based integration between Stock Exchanges.",
+          "title": "Framework on Social Stock Exchange (“SSE”)",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260619-11/20260619-11.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20250926-67",
           "isNew": false
         },
         {
           "sr": 23,
-          "date": "12 Jun 2026",
-          "year": 2026,
+          "date": "24 Sept 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Frequently Asked Questions (FAQs) on the submission of the Quarterly Integrated Filing – Governance",
+          "title": "Listing of further securities issued by the companies under ESOP/ESOS",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260612-13/20260612-13.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20250924-42",
           "isNew": false
         },
         {
           "sr": 24,
-          "date": "01 Jun 2026",
-          "year": 2026,
+          "date": "12 Sept 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "MCA Notifications relating to Corporate Social Responsibility (CSR) and Social Stock Exchange",
+          "title": "Update on single filing system through API-based integration between Stock Exchanges",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260601-37/20260601-37.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20250912-89",
           "isNew": false
         },
         {
           "sr": 25,
-          "date": "01 Jun 2026",
-          "year": 2026,
+          "date": "11 Sept 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Pre-Packaged Insolvency Resolution Process under Section 54L of the Insolvency and Bankruptcy Code, 2016",
+          "title": "SEBI (LODR) (Third Amendment) Regulations, 2025",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260601-34/20260601-34.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20250911-86",
           "isNew": false
         }
       ],
-      "ts": 1797782592255,
+      "ts": 1797796806454,
       "ok": true,
       "newCount": 0
     },
@@ -19992,7 +20022,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782594568,
+      "ts": 1797796808874,
       "ok": true,
       "newCount": 0
     },
@@ -20199,7 +20229,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782597504,
+      "ts": 1797796812304,
       "ok": true,
       "newCount": 0
     },
@@ -20406,7 +20436,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782600709,
+      "ts": 1797796815703,
       "ok": true,
       "newCount": 0
     },
@@ -20613,7 +20643,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782603692,
+      "ts": 1797796819155,
       "ok": true,
       "newCount": 0
     },
@@ -20670,7 +20700,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782616807,
+      "ts": 1797796833420,
       "ok": true,
       "newCount": 0
     },
@@ -20727,7 +20757,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782622025,
+      "ts": 1797796838208,
       "ok": true,
       "newCount": 0
     },
@@ -20784,7 +20814,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782626873,
+      "ts": 1797796842942,
       "ok": true,
       "newCount": 0
     },
@@ -20811,7 +20841,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782639450,
+      "ts": 1797796856093,
       "ok": true,
       "newCount": 0
     },
@@ -20828,7 +20858,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782660116,
+      "ts": 1797796879569,
       "ok": true,
       "newCount": 0
     },
@@ -20845,7 +20875,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782679927,
+      "ts": 1797796896781,
       "ok": true,
       "newCount": 0
     },
@@ -20862,7 +20892,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782702926,
+      "ts": 1797796918851,
       "ok": true,
       "newCount": 0
     },
@@ -20870,16 +20900,56 @@
       "rows": [
         {
           "sr": 1,
-          "date": "31 Jan 2027",
-          "year": 2027,
+          "date": "18 Nov 2025",
+          "year": 2025,
           "cat": "Orders",
-          "title": "MCA Open House Session - Shifting of the Registered Office Premises - Companies and LLPs",
+          "title": "Adjudication order for violation of section 42(6) r/w 42(10) of Companies Act, 2013 In the matter of M/s. Chiraharit LTD |\n                                    \n                                        67 KB",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/dam/mca/pdf/MCA-Open-House-Session-20261208.pdf",
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders/archive.html#",
+          "isNew": false
+        },
+        {
+          "sr": 2,
+          "date": "18 Nov 2025",
+          "year": 2025,
+          "cat": "Orders",
+          "title": "Adjudication order for violation of section 143 of Companies Act, 2013 in the matter of M/s.UJWALA DEVELOPERS PRIVATE LIMITED |\n                                    \n                                        35 KB",
+          "desc": "",
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders/archive.html#",
+          "isNew": false
+        },
+        {
+          "sr": 3,
+          "date": "18 Nov 2025",
+          "year": 2025,
+          "cat": "Orders",
+          "title": "Adjudication order for violation of section 203 of Companies Act, 2013 in the matter of M/s.SUTARA ROADS & INFRA LIMITED |\n                                    \n                                        59 KB",
+          "desc": "",
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders/archive.html#",
+          "isNew": false
+        },
+        {
+          "sr": 4,
+          "date": "18 Nov 2025",
+          "year": 2025,
+          "cat": "Orders",
+          "title": "Adjudication order for violation of section 118(10) of Companies Act, 2013 in the matter of M/s.STANLEY OEM SOFAS LIMITED |\n                                    \n                                        34 KB",
+          "desc": "",
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders/archive.html#",
+          "isNew": false
+        },
+        {
+          "sr": 5,
+          "date": "18 Nov 2025",
+          "year": 2025,
+          "cat": "Orders",
+          "title": "Adjudication order for violation of section 134 of Companies Act, 2013 in the matter of M/s. Stanley Lifestyles Limited |\n                                    \n                                        24 KB",
+          "desc": "",
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/rd-adjudication-orders/archive.html#",
           "isNew": false
         }
       ],
-      "ts": 1797782720489,
+      "ts": 1797796937104,
       "ok": true,
       "newCount": 0
     },
@@ -20946,7 +21016,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782723504,
+      "ts": 1797796940367,
       "ok": true,
       "newCount": 0
     },
@@ -21073,7 +21143,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782724994,
+      "ts": 1797796941899,
       "ok": true,
       "newCount": 0
     },
@@ -21190,7 +21260,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782726472,
+      "ts": 1797796943428,
       "ok": true,
       "newCount": 0
     },
@@ -21317,7 +21387,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782727944,
+      "ts": 1797796944955,
       "ok": true,
       "newCount": 0
     },
@@ -21524,7 +21594,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782733789,
+      "ts": 1797796951753,
       "ok": true,
       "newCount": 0
     },
@@ -21731,7 +21801,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782739189,
+      "ts": 1797796958022,
       "ok": true,
       "newCount": 0
     },
@@ -24738,7 +24808,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797782741422,
+      "ts": 1797796960273,
       "ok": true,
       "newCount": 0
     }
