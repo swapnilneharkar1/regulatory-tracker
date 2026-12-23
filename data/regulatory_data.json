@@ -1,14 +1,14 @@
 {
-  "generatedAt": "2026-12-22T23:50:33.143Z",
+  "generatedAt": "2026-12-23T05:18:04.735Z",
   "data": {
     "TAXATION_0": {
       "rows": [],
-      "ts": 1797982985922,
+      "ts": 1798002642952,
       "ok": true
     },
     "TAXATION_1": {
       "rows": [],
-      "ts": 1797983003734,
+      "ts": 1798002667500,
       "ok": true
     },
     "TAXATION_2": {
@@ -124,7 +124,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983012658,
+      "ts": 1798002675468,
       "ok": true,
       "newCount": 0
     },
@@ -231,829 +231,908 @@
           "isNew": false
         }
       ],
-      "ts": 1797983020933,
+      "ts": 1798002684219,
       "ok": true,
       "newCount": 0
     },
     "TAXATION_4": {
       "rows": [],
-      "ts": 1797983031401,
+      "ts": 1798002695134,
       "ok": true
     },
     "TAXATION_5": {
       "rows": [
         {
           "sr": 1,
+          "date": "23 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Income Tax | India–EU Free Trade Agreement: Will Businesses Get a Bigger Tax Advantage?",
+          "desc": "Explore India–EU FTA customs duty savings, GST implications, rules of origin, carbon compliance, working capital benefits and contractual risks.The post India–EU Free Trade Agreement: Will Businesses ",
+          "link": "https://taxguru.in/income-tax/india-eu-free-trade-agreement-businesses-bigger-tax-advantage.html",
+          "isNew": true
+        },
+        {
+          "sr": 2,
+          "date": "23 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Custom Duty | Automotive Display Connectors and Integrated Circuits Eligible for Full BCD Exemption: CAAR Mumbai",
+          "desc": "The post Automotive Display Connectors and Integrated Circuits Eligible for Full BCD Exemption: CAAR Mumbai appeared first on TaxGuru.",
+          "link": "https://taxguru.in/custom-duty/automotive-display-connectors-integrated-circuits-eligible-full-bcd-exemption-caar-mumbai.html",
+          "isNew": true
+        },
+        {
+          "sr": 3,
+          "date": "23 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Goods and Services Tax | GSTAT Delhi Rejects Profiteering Allegations in Absence of Actual Additional ITC Benefit",
+          "desc": "The post GSTAT Delhi Rejects Profiteering Allegations in Absence of Actual Additional ITC Benefit appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gstat-delhi-rejects-profiteering-allegations-absence-actual-additional-itc-benefit.html",
+          "isNew": true
+        },
+        {
+          "sr": 4,
+          "date": "23 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Goods and Services Tax | Unavailed Pre-GST Credit Cannot Reduce Profiteering Liability Under Section 171: GSTAT Delhi",
+          "desc": "The post Unavailed Pre-GST Credit Cannot Reduce Profiteering Liability Under Section 171: GSTAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/unavailed-pre-gst-credit-cannot-reduce-profiteering-liability-section-171-gstat-delhi.html",
+          "isNew": true
+        },
+        {
+          "sr": 5,
+          "date": "23 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Goods and Services Tax | Municipal Cleaning and Waste Collection Services Exempt From GST: AAR Tamil Nadu",
+          "desc": "The post Municipal Cleaning and Waste Collection Services Exempt From GST: AAR Tamil Nadu appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/municipal-cleaning-waste-collection-services-exempt-gst-aar-tamil-nadu.html",
+          "isNew": true
+        },
+        {
+          "sr": 6,
+          "date": "23 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Custom Duty | CAAR Delhi Allows Concessional Customs Duty on EV Battery Components but Excludes Master BMS",
+          "desc": "The post CAAR Delhi Allows Concessional Customs Duty on EV Battery Components but Excludes Master BMS appeared first on TaxGuru.",
+          "link": "https://taxguru.in/custom-duty/caar-delhi-concessional-customs-duty-ev-battery-components-excludes-master-bms.html",
+          "isNew": true
+        },
+        {
+          "sr": 7,
+          "date": "23 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Goods and Services Tax | GST Not Leviable on Perpetual Land Leases Amounting to Sale of Land: GSTAT Dehradun",
+          "desc": "The post GST Not Leviable on Perpetual Land Leases Amounting to Sale of Land: GSTAT Dehradun appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gst-not-leviable-perpetual-land-leases-amounting-sale-land-gstat-dehradun.html",
+          "isNew": true
+        },
+        {
+          "sr": 8,
+          "date": "23 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Goods and Services Tax | BCAS Seeks 11 GST Reforms on ITC, Appeals, ISD, SCN and Registration",
+          "desc": "BCAS urges CBIC to rationalise GST notice deadlines, extend ITC and appeal timelines, clarify ISD provisions and introduce registration amnesty.The post BCAS Seeks 11 GST Reforms on ITC, Appeals, ISD,",
+          "link": "https://taxguru.in/goods-and-service-tax/bcas-seeks-11-gst-reforms-itc-appeals-isd-scn-registration.html",
+          "isNew": true
+        },
+        {
+          "sr": 9,
+          "date": "23 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Income Tax | Does Form 41A affect revenue&#8217;s authority to evaluate commercial rationale of investment?",
+          "desc": "Analysis of Form 41A, TRC compliance and Revenue’s authority to examine commercial substance for GAAR grandfathering under Rule 10U(2).The post Does Form 41A affect revenue&#8217;s authority to evalua",
+          "link": "https://taxguru.in/income-tax/form-41a-affect-revenues-authority-evaluate-commercial-rationale-investment.html",
+          "isNew": true
+        },
+        {
+          "sr": 10,
+          "date": "23 Dec 2026",
+          "year": 2026,
+          "cat": "Case Law",
+          "title": "Goods and Services Tax | GST Credit on Buildings After Safari Retreats and Finance Act 2025",
+          "desc": "Explore GST ITC on buildings after the retrospective amendment to Section 17(5)(d), Safari Retreats judgment and recent GSTAT rulings.The post GST Credit on Buildings After Safari Retreats and Finance",
+          "link": "https://taxguru.in/goods-and-service-tax/gst-credit-buildings-safari-retreats-finance-act-2025.html",
+          "isNew": true
+        },
+        {
+          "sr": 11,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
           "title": "Income Tax | Section 148A(b) Seven-Day Period Includes Public Holidays: Karnataka High Court",
           "desc": "The post Section 148A(b) Seven-Day Period Includes Public Holidays: Karnataka High Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-148a-day-period-includes-public-holidays-karnataka-high-court.html"
+          "link": "https://taxguru.in/income-tax/section-148a-day-period-includes-public-holidays-karnataka-high-court.html",
+          "isNew": false
         },
         {
-          "sr": 2,
+          "sr": 12,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
           "title": "Income Tax | Income Tax Search Is Person-Centric, Not Premises-Centric: Karnataka High Court",
           "desc": "The post Income Tax Search Is Person-Centric, Not Premises-Centric: Karnataka High Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/income-tax-search-person-centric-not-premises-centric-karnataka-high-court.html"
+          "link": "https://taxguru.in/income-tax/income-tax-search-person-centric-not-premises-centric-karnataka-high-court.html",
+          "isNew": false
         },
         {
-          "sr": 3,
+          "sr": 13,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Case Law",
           "title": "Corporate Law | PMLA SLP Dismissed as Withdrawn With Liberty to Pursue Remedies: Supreme Court",
           "desc": "The post PMLA SLP Dismissed as Withdrawn With Liberty to Pursue Remedies: Supreme Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/pmla-slp-dismissed-withdrawn-liberty-pursue-remedies-supreme-court.html"
-        },
-        {
-          "sr": 4,
-          "date": "22 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Corporate Law | Delhi High Court Rejects Preliminary Jurisdiction Objections in PMLA Attachment Writs",
-          "desc": "The post Delhi High Court Rejects Preliminary Jurisdiction Objections in PMLA Attachment Writs appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/delhi-high-court-rejects-preliminary-jurisdiction-objections-pmla-attachment-writs.html"
-        },
-        {
-          "sr": 5,
-          "date": "22 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Corporate Law | PMLA Proceedings Cannot Survive Final Acquittal in Linked Predicate Offence: Karnataka High Court",
-          "desc": "The post PMLA Proceedings Cannot Survive Final Acquittal in Linked Predicate Offence: Karnataka High Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/pmla-proceedings-cannot-survive-final-acquittal-linked-predicate-offence-karnataka-high-court.html"
-        },
-        {
-          "sr": 6,
-          "date": "22 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Corporate Law | Bank Must Refund Auction Amount for Invalid Mortgage: Madras High Court",
-          "desc": "The post Bank Must Refund Auction Amount for Invalid Mortgage: Madras High Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/bank-refund-auction-amount-invalid-mortgage-madras-high-court.html"
-        },
-        {
-          "sr": 7,
-          "date": "22 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Corporate Law | Auction Without Valuation and Reserve Price Held Invalid: Supreme Court",
-          "desc": "The post Auction Without Valuation and Reserve Price Held Invalid: Supreme Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/auction-without-valuation-reserve-price-held-invalid-supreme-court.html"
-        },
-        {
-          "sr": 8,
-          "date": "22 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Corporate Law | Second Quashing Petition Not Maintainable on Previously Available Grounds Without Change in Circumstances: Supreme Court",
-          "desc": "The post Second Quashing Petition Not Maintainable on Previously Available Grounds Without Change in Circumstances: Supreme Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/quashing-petition-not-maintainable-previously-grounds-without-change-circumstances-supreme-court.html"
-        },
-        {
-          "sr": 9,
-          "date": "22 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Corporate Law | PMLA Property Retention Continues Until Disposal of Prosecution Complaint: Supreme Court",
-          "desc": "The post PMLA Property Retention Continues Until Disposal of Prosecution Complaint: Supreme Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/pmla-property-retention-continues-disposal-prosecution-complaint-supreme-court.html"
-        },
-        {
-          "sr": 10,
-          "date": "22 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Corporate Law | PMLA Seized Properties Ordered to Be Returned Following Retention Lapse: Gujarat High Court",
-          "desc": "The post PMLA Seized Properties Ordered to Be Returned Following Retention Lapse: Gujarat High Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/pmla-seized-properties-ordered-returned-retention-lapse-gujarat-high-court.html"
-        },
-        {
-          "sr": 11,
-          "date": "22 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Goods and Services Tax | Anticipatory Bail Granted to Directors Facing GST Prosecution: Karnataka High Court",
-          "desc": "The post Anticipatory Bail Granted to Directors Facing GST Prosecution: Karnataka High Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/anticipatory-bail-granted-directors-facing-gst-prosecution-karnataka-high-court.html"
-        },
-        {
-          "sr": 12,
-          "date": "22 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Goods and Services Tax | Interim Bail Granted in Alleged Rs.72 Crore GST Fraud: Delhi High Court",
-          "desc": "The post Interim Bail Granted in Alleged Rs.72 Crore GST Fraud: Delhi High Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/interim-bail-granted-alleged-rs-72-crore-gst-fraud-delhi-high-court.html"
-        },
-        {
-          "sr": 13,
-          "date": "22 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Goods and Services Tax | Bail Granted in Rs.16.94 Crore Alleged GST Fraud Case: Chhattisgarh High Court",
-          "desc": "The post Bail Granted in Rs.16.94 Crore Alleged GST Fraud Case: Chhattisgarh High Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/bail-granted-rs-16-94-crore-alleged-gst-fraud-case-chhattisgarh-high-court.html"
-        },
-        {
-          "sr": 14,
-          "date": "22 Dec 2026",
-          "year": 2026,
-          "cat": "Case Law",
-          "title": "Income Tax | Search Assessment Beyond Ten-Year Limitation Period Invalid: Delhi High Court",
-          "desc": "The post Search Assessment Beyond Ten-Year Limitation Period Invalid: Delhi High Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/search-assessment-ten-year-limitation-period-invalid-delhi-high-court.html"
+          "link": "https://taxguru.in/corporate-law/pmla-slp-dismissed-withdrawn-liberty-pursue-remedies-supreme-court.html",
+          "isNew": false
         }
       ],
-      "ts": 1797983033770,
+      "ts": 1798002697675,
       "ok": true,
-      "newCount": 0
+      "newCount": 10
     },
     "TAXATION_6": {
       "rows": [
         {
           "sr": 1,
-          "date": "22 Dec 2026",
+          "date": "23 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Fema / RBI | RBI Strengthens Governance and Internal Audit Framework for Rural Co-operative Banks",
-          "desc": "RBI revises governance, risk management, compliance, internal audit and senior officer appointment norms for rural co-operative banks from July 1, 2027.The post RBI Strengthens Governance and Internal",
-          "link": "https://taxguru.in/rbi/rbi-strengthens-governance-internal-audit-framework-rural-operative-banks.html"
+          "title": "Income Tax | Demonetisation Cash Sales Spike Alone Cannot Justify Section 68 Addition: ITAT Delhi",
+          "desc": "The post Demonetisation Cash Sales Spike Alone Cannot Justify Section 68 Addition: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/demonetisation-cash-sales-spike-cannot-justify-section-68-addition-itat-delhi.html",
+          "isNew": true
         },
         {
           "sr": 2,
-          "date": "22 Dec 2026",
+          "date": "23 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Fema / RBI | RBI NBFC Governance Second Amendment Directions, 2026: Revised Risk, Compliance and Internal Audit Framework",
-          "desc": "RBI revises NBFC governance norms for risk management, compliance, internal audit and appointment of control function heads, effective April 1, 2027.The post RBI NBFC Governance Second Amendment Direc",
-          "link": "https://taxguru.in/rbi/rbi-nbfc-governance-amendment-directions-2026-revised-risk-compliance-internal-audit-framework.html"
+          "title": "Business | BPCL to Contest Proposed ₹3,306 Crore Penalty by Tamil Nadu Tax Department",
+          "desc": "Bharat Petroleum Corporation Limited (BPCL), a leading public sector undertaking in India, has announced its intention to challenge a proposed penalty of ₹3,306.03 crore levied by&#8230;The post BPCL ",
+          "link": "https://taxguru.in/finance/business/bpcl-to-contest-proposed-%e2%82%b93306-crore-penalty-by-tamil-nadu-tax-department.html",
+          "isNew": true
         },
         {
           "sr": 3,
-          "date": "22 Dec 2026",
+          "date": "23 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Fema / RBI | RBI (Asset Reconstruction Companies) Second Amendment Directions, 2026",
-          "desc": "RBI mandates independent compliance and internal audit functions, Chief Compliance Officers and risk-based internal audits for ARCs from July 1, 2027.The post RBI (Asset Reconstruction Companies) Seco",
-          "link": "https://taxguru.in/rbi/rbi-asset-reconstruction-companies-amendment-directions-2026-2.html"
+          "title": "Income Tax | India–EU Free Trade Agreement: Will Businesses Get a Bigger Tax Advantage?",
+          "desc": "Explore India–EU FTA customs duty savings, GST implications, rules of origin, carbon compliance, working capital benefits and contractual risks.The post India–EU Free Trade Agreement: Will Businesses ",
+          "link": "https://taxguru.in/income-tax/india-eu-free-trade-agreement-businesses-bigger-tax-advantage.html",
+          "isNew": true
         },
         {
           "sr": 4,
-          "date": "22 Dec 2026",
+          "date": "23 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Fema / RBI | RBI Strengthens Compliance and Internal Audit Framework for Credit Information Companies",
-          "desc": "RBI introduces independent compliance and risk-based internal audit requirements for Credit Information Companies, effective from July 1, 2027.The post RBI Strengthens Compliance and Internal Audit Fr",
-          "link": "https://taxguru.in/rbi/rbi-strengthens-compliance-internal-audit-framework-credit-information-companies.html"
+          "title": "Corporate Law | Leveraged Buyouts in India: Tax Implications and RBI Reforms",
+          "desc": "Explore India’s 2026 LBO financing reforms, ECB rules, interest deductions, GAAR, thin capitalisation, withholding tax and dividend taxation.The post Leveraged Buyouts in India: Tax Implications and R",
+          "link": "https://taxguru.in/corporate-law/leveraged-buyouts-india-tax-implications-rbi-reforms.html",
+          "isNew": true
         },
         {
           "sr": 5,
-          "date": "22 Dec 2026",
+          "date": "23 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Fema / RBI | RBI (Urban Co-operative Banks &#8211; Governance) Second Amendment Directions, 2026",
-          "desc": "RBI strengthens UCB governance through revised risk management, compliance, internal audit and senior management appointment norms from April 1, 2027.The post RBI (Urban Co-operative Banks &#8211; Gov",
-          "link": "https://taxguru.in/rbi/rbi-urban-operative-banks-governance-amendment-directions-2026.html"
+          "title": "Custom Duty | Automotive Display Connectors and Integrated Circuits Eligible for Full BCD Exemption: CAAR Mumbai",
+          "desc": "The post Automotive Display Connectors and Integrated Circuits Eligible for Full BCD Exemption: CAAR Mumbai appeared first on TaxGuru.",
+          "link": "https://taxguru.in/custom-duty/automotive-display-connectors-integrated-circuits-eligible-full-bcd-exemption-caar-mumbai.html",
+          "isNew": true
         },
         {
           "sr": 6,
-          "date": "22 Dec 2026",
+          "date": "23 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Fema / RBI | RBI All India Financial Institutions (Miscellaneous) Amendment Directions, 2026",
-          "desc": "RBI introduces revised risk management, compliance and internal audit governance requirements for All India Financial Institutions from July 1, 2027.The post RBI All India Financial Institutions (Misc",
-          "link": "https://taxguru.in/rbi/rbi-india-financial-institutions-miscellaneous-amendment-directions-2026.html"
+          "title": "Goods and Services Tax | GSTAT Delhi Rejects Profiteering Allegations in Absence of Actual Additional ITC Benefit",
+          "desc": "The post GSTAT Delhi Rejects Profiteering Allegations in Absence of Actual Additional ITC Benefit appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gstat-delhi-rejects-profiteering-allegations-absence-actual-additional-itc-benefit.html",
+          "isNew": true
         },
         {
           "sr": 7,
-          "date": "22 Dec 2026",
+          "date": "23 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Fema / RBI | RBI Strengthens Governance and Internal Audit Framework for Regional Rural Banks",
-          "desc": "RBI introduces revised governance, risk management, compliance, internal audit and senior officer appointment norms for RRBs from April 1, 2027.The post RBI Strengthens Governance and Internal Audit F",
-          "link": "https://taxguru.in/rbi/rbi-strengthens-governance-internal-audit-framework-regional-rural-banks.html"
+          "title": "Goods and Services Tax | Unavailed Pre-GST Credit Cannot Reduce Profiteering Liability Under Section 171: GSTAT Delhi",
+          "desc": "The post Unavailed Pre-GST Credit Cannot Reduce Profiteering Liability Under Section 171: GSTAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/unavailed-pre-gst-credit-cannot-reduce-profiteering-liability-section-171-gstat-delhi.html",
+          "isNew": true
         },
         {
           "sr": 8,
-          "date": "22 Dec 2026",
+          "date": "23 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Fema / RBI | RBI Strengthens Governance and Internal Audit Framework for Local Area Banks",
-          "desc": "RBI revises governance, risk management, compliance, internal audit and senior officer appointment norms for Local Area Banks from April 1, 2027.The post RBI Strengthens Governance and Internal Audit ",
-          "link": "https://taxguru.in/rbi/rbi-strengthens-governance-internal-audit-framework-local-area-banks.html"
+          "title": "Goods and Services Tax | Municipal Cleaning and Waste Collection Services Exempt From GST: AAR Tamil Nadu",
+          "desc": "The post Municipal Cleaning and Waste Collection Services Exempt From GST: AAR Tamil Nadu appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/municipal-cleaning-waste-collection-services-exempt-gst-aar-tamil-nadu.html",
+          "isNew": true
         },
         {
           "sr": 9,
-          "date": "22 Dec 2026",
+          "date": "23 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Fema / RBI | RBI Strengthens Payments Banks’ Risk Management, Compliance and Internal Audit Framework",
-          "desc": "RBI amends Payments Banks Governance Directions, introducing independent control functions, risk committees and risk-based internal audits from April 2027.The post RBI Strengthens Payments Banks’ Risk",
-          "link": "https://taxguru.in/rbi/rbi-strengthens-payments-banks-risk-management-compliance-internal-audit-framework.html"
+          "title": "Corporate Law | CCPA Imposes ₹10,000 Penalty on Zushi Restaurant for Automatic Levy of Service Charge",
+          "desc": "The post CCPA Imposes ₹10,000 Penalty on Zushi Restaurant for Automatic Levy of Service Charge appeared first on TaxGuru.",
+          "link": "https://taxguru.in/corporate-law/ccpa-imposes-rs-10-000-penalty-zushi-restaurant-automatic-levy-service-charge.html",
+          "isNew": true
         },
         {
           "sr": 10,
-          "date": "22 Dec 2026",
+          "date": "23 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Fema / RBI | RBI Strengthens Small Finance Banks’ Risk Management, Compliance and Internal Audit Framework",
-          "desc": "RBI amends Small Finance Banks’ governance directions, prescribing independent control functions, appointment norms and risk-based audits from April 2027.The post RBI Strengthens Small Finance Banks’ ",
-          "link": "https://taxguru.in/rbi/rbi-strengthens-small-finance-banks-risk-management-compliance-internal-audit-framework.html"
+          "title": "CA, CS, CMA | ICAI Announces CA Foundation, Inter &#038; Final Exam Dates for May 2027",
+          "desc": "ICAI announces May 2027 CA examination dates, application deadlines, examination fees, timings, centres and correction window for candidates.The post ICAI Announces CA Foundation, Inter &#038; Final E",
+          "link": "https://taxguru.in/chartered-accountant/icai-announces-dates-ca-foundation-intermediate-final-examinations.html",
+          "isNew": true
         },
         {
           "sr": 11,
-          "date": "22 Dec 2026",
+          "date": "23 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Fema / RBI | RBI Strengthens Commercial Banks’ Risk Management, Compliance and Internal Audit Framework",
-          "desc": "RBI amends commercial bank governance directions, strengthening control functions, audit independence and appointment norms effective 1 April 2027.The post RBI Strengthens Commercial Banks’ Risk Manag",
-          "link": "https://taxguru.in/rbi/rbi-strengthens-commercial-banks-risk-management-compliance-internal-audit-framework.html"
+          "title": "DGFT | DGFT Prescribes IT Hardware Import Authorisation Procedure for 2027",
+          "desc": "DGFT Policy Circular 03/2026-27 sets the 2027 IT hardware import authorisation procedure, application window and validity under IMS.The post DGFT Prescribes IT Hardware Import Authorisation Procedure ",
+          "link": "https://taxguru.in/dgft/dgft-prescribes-hardware-import-authorisation-procedure-2027.html",
+          "isNew": true
         },
         {
           "sr": 12,
-          "date": "22 Dec 2026",
+          "date": "23 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Non-Filing of Earlier Year’s ITR Alone Cannot Justify Section 69A Addition: ITAT Ahmedabad",
-          "desc": "The post Non-Filing of Earlier Year’s ITR Alone Cannot Justify Section 69A Addition: ITAT Ahmedabad appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/non-filing-earlier-years-itr-cannot-justify-section-69a-addition-itat-ahmedabad.html"
+          "title": "Custom Duty | CAAR Delhi Allows Concessional Customs Duty on EV Battery Components but Excludes Master BMS",
+          "desc": "The post CAAR Delhi Allows Concessional Customs Duty on EV Battery Components but Excludes Master BMS appeared first on TaxGuru.",
+          "link": "https://taxguru.in/custom-duty/caar-delhi-concessional-customs-duty-ev-battery-components-excludes-master-bms.html",
+          "isNew": true
         },
         {
           "sr": 13,
-          "date": "22 Dec 2026",
+          "date": "23 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Offshore Supplies Not Taxable Merely Due to Link With Onshore Services: ITAT Delhi",
-          "desc": "The post Offshore Supplies Not Taxable Merely Due to Link With Onshore Services: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/offshore-supplies-not-taxable-due-link-onshore-services-itat-delhi.html"
+          "title": "Goods and Services Tax | GST Not Leviable on Perpetual Land Leases Amounting to Sale of Land: GSTAT Dehradun",
+          "desc": "The post GST Not Leviable on Perpetual Land Leases Amounting to Sale of Land: GSTAT Dehradun appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gst-not-leviable-perpetual-land-leases-amounting-sale-land-gstat-dehradun.html",
+          "isNew": true
         },
         {
           "sr": 14,
-          "date": "22 Dec 2026",
+          "date": "23 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Section 2(15) Commercial Receipts Limit Cannot Alone Bar 12AB Registration: ITAT Delhi",
-          "desc": "The post Section 2(15) Commercial Receipts Limit Cannot Alone Bar 12AB Registration: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-2-15-commercial-receipts-limit-cannot-bar-12ab-registration-itat-delhi.html"
+          "title": "Goods and Services Tax | BCAS Seeks 11 GST Reforms on ITC, Appeals, ISD, SCN and Registration",
+          "desc": "BCAS urges CBIC to rationalise GST notice deadlines, extend ITC and appeal timelines, clarify ISD provisions and introduce registration amnesty.The post BCAS Seeks 11 GST Reforms on ITC, Appeals, ISD,",
+          "link": "https://taxguru.in/goods-and-service-tax/bcas-seeks-11-gst-reforms-itc-appeals-isd-scn-registration.html",
+          "isNew": true
         },
         {
           "sr": 15,
-          "date": "22 Dec 2026",
+          "date": "23 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Section 28 Interest Forms Part of Enhanced Compensation, Not Income from Other Sources: ITAT Delhi",
-          "desc": "The post Section 28 Interest Forms Part of Enhanced Compensation, Not Income from Other Sources: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-28-interest-forms-part-enhanced-compensation-not-income-sources-itat-delhi.html"
+          "title": "Finance | Selling Old Gold in 2026: What Families Should Know About Tax, Pledged Gold and Options",
+          "desc": "Selling old gold in 2026? Understand capital gains tax, inherited jewellery, pledged gold, cash transaction limits, documentation and selling options.The post Selling Old Gold in 2026: What Families S",
+          "link": "https://taxguru.in/finance/selling-gold-2026-families-tax-pledged-gold-options.html",
+          "isNew": true
         },
         {
           "sr": 16,
-          "date": "22 Dec 2026",
+          "date": "23 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Genuine Free Care Discounts by Charitable Hospital Cannot Be Added to Income: ITAT Delhi",
-          "desc": "The post Genuine Free Care Discounts by Charitable Hospital Cannot Be Added to Income: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/genuine-free-care-discounts-charitable-hospital-cannot-added-income-itat-delhi.html"
+          "title": "Income Tax | Does Form 41A affect revenue&#8217;s authority to evaluate commercial rationale of investment?",
+          "desc": "Analysis of Form 41A, TRC compliance and Revenue’s authority to examine commercial substance for GAAR grandfathering under Rule 10U(2).The post Does Form 41A affect revenue&#8217;s authority to evalua",
+          "link": "https://taxguru.in/income-tax/form-41a-affect-revenues-authority-evaluate-commercial-rationale-investment.html",
+          "isNew": true
         },
         {
           "sr": 17,
-          "date": "22 Dec 2026",
+          "date": "23 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Section 148A(b) Seven-Day Period Includes Public Holidays: Karnataka High Court",
-          "desc": "The post Section 148A(b) Seven-Day Period Includes Public Holidays: Karnataka High Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-148a-day-period-includes-public-holidays-karnataka-high-court.html"
+          "title": "CA, CS, CMA | Temporary SMS Numbers for Short Projects: What Small Businesses Should Know",
+          "desc": "Temporary SMS numbers can give small businesses a separate channel for short-term registrations, software testing and project communications. They can reduce the need to use personal contact details, ",
+          "link": "https://taxguru.in/chartered-accountant/temporary-sms-numbers-short-projects-small-businesses.html",
+          "isNew": true
         },
         {
           "sr": 18,
-          "date": "22 Dec 2026",
+          "date": "23 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Invalid Section 127 Jurisdiction Transfer Vitiates Reassessment Proceedings: P&#038;H HC",
-          "desc": "The post Invalid Section 127 Jurisdiction Transfer Vitiates Reassessment Proceedings: P&#038;H HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/invalid-section-127-jurisdiction-transfer-vitiates-reassessment-proceedings-hc.html"
+          "title": "Income Tax | Land Market Value Can Justify Share Premium Under Section 56(2)(viib): ITAT Ahmedabad",
+          "desc": "The post Land Market Value Can Justify Share Premium Under Section 56(2)(viib): ITAT Ahmedabad appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/land-market-justify-share-premium-section-56-2-viib-itat-ahmedabad.html",
+          "isNew": true
         },
         {
           "sr": 19,
-          "date": "22 Dec 2026",
+          "date": "23 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Income Tax Search Is Person-Centric, Not Premises-Centric: Karnataka High Court",
-          "desc": "The post Income Tax Search Is Person-Centric, Not Premises-Centric: Karnataka High Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/income-tax-search-person-centric-not-premises-centric-karnataka-high-court.html"
+          "title": "Income Tax | Google Earth Measurement Alone Insufficient to Tax NRI’s Agricultural Land Sale: ITAT Ahmedabad",
+          "desc": "The post Google Earth Measurement Alone Insufficient to Tax NRI’s Agricultural Land Sale: ITAT Ahmedabad appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/google-earth-measurement-insufficient-tax-nris-agricultural-land-sale-itat-ahmedabad.html",
+          "isNew": true
         },
         {
           "sr": 20,
-          "date": "22 Dec 2026",
+          "date": "23 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Section 271(1)(c) Penalty Invalid on Estimated Additions or Change of Charge: ITAT Delhi",
-          "desc": "The post Section 271(1)(c) Penalty Invalid on Estimated Additions or Change of Charge: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-271-1-penalty-invalid-estimated-additions-change-charge-itat-delhi.html"
+          "title": "Goods and Services Tax | GST Credit on Buildings After Safari Retreats and Finance Act 2025",
+          "desc": "Explore GST ITC on buildings after the retrospective amendment to Section 17(5)(d), Safari Retreats judgment and recent GSTAT rulings.The post GST Credit on Buildings After Safari Retreats and Finance",
+          "link": "https://taxguru.in/goods-and-service-tax/gst-credit-buildings-safari-retreats-finance-act-2025.html",
+          "isNew": true
         },
         {
           "sr": 21,
-          "date": "22 Dec 2026",
+          "date": "23 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Renewed Fixed Deposits Cannot Be Taxed Under Section 69: ITAT Delhi",
-          "desc": "The post Renewed Fixed Deposits Cannot Be Taxed Under Section 69: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/renewed-fixed-deposits-cannot-taxed-section-69-itat-delhi.html"
+          "title": "Goods and Services Tax | Gauhati HC Grants Interim Protection Against GST Demand Issued Allegedly Without SCN",
+          "desc": "The post Gauhati HC Grants Interim Protection Against GST Demand Issued Allegedly Without SCN appeared first on TaxGuru.",
+          "link": "https://taxguru.in/goods-and-service-tax/gauhati-hc-grants-interim-protection-against-gst-demand-issued-allegedly-without-show-notice.html",
+          "isNew": true
         },
         {
           "sr": 22,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Business | Colgate highlights mothers&#8217; role in oral care on KBC Season 18 special week",
-          "desc": "Read the Colgate Palmolive (India) Limited announcement filed with the NSE, with the key figures and what it means for shareholders.The post Colgate highlights mothers&#8217; role in oral care on KBC ",
-          "link": "https://taxguru.in/finance/business/colgate-highlights-mothers-role-in-oral-care-on-kbc-season-18-special-week.html"
+          "title": "Income Tax | Uncorroborated WhatsApp Images &#038; Excel Sheets Cannot Justify Additions U/S 69A/69C: ITAT Delhi",
+          "desc": "The post Uncorroborated WhatsApp Images &#038; Excel Sheets Cannot Justify Additions U/S 69A/69C: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/uncorroborated-whatsapp-images-excel-sheets-cannot-justify-additions-69a-69c-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 23,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Business | Grasim enhances sustainability score in S&#038;P Global CSA 2026",
-          "desc": "Read the Grasim Industries Limited announcement filed with the NSE, with the key figures and what it means for shareholders.The post Grasim enhances sustainability score in S&#038;P Global CSA 2026 ap",
-          "link": "https://taxguru.in/finance/business/grasim-enhances-sustainability-score-in-sp-global-csa-2026.html"
+          "title": "Income Tax | Reassessment Invalid for Incorrect Non-Filing Assumption and Wrong Email Notice: ITAT Delhi",
+          "desc": "The post Reassessment Invalid for Incorrect Non-Filing Assumption and Wrong Email Notice: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/reassessment-invalid-incorrect-non-filing-assumption-wrong-email-notice-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 24,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Reassessment Beyond Three Years Invalid With Wrong Section 151 Approval: ITAT Delhi",
-          "desc": "The post Reassessment Beyond Three Years Invalid With Wrong Section 151 Approval: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/reassessment-years-invalid-wrong-section-151-approval-itat-delhi.html"
+          "title": "Fema / RBI | RBI Strengthens Governance and Internal Audit Framework for Rural Co-operative Banks",
+          "desc": "RBI revises governance, risk management, compliance, internal audit and senior officer appointment norms for rural co-operative banks from July 1, 2027.The post RBI Strengthens Governance and Internal",
+          "link": "https://taxguru.in/rbi/rbi-strengthens-governance-internal-audit-framework-rural-operative-banks.html",
+          "isNew": false
         },
         {
           "sr": 25,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Section 69A Addition Requires Independent Enquiry When Loan Evidence Is Furnished: ITAT Delhi",
-          "desc": "The post Section 69A Addition Requires Independent Enquiry When Loan Evidence Is Furnished: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-69a-addition-requires-independent-enquiry-loan-evidence-furnished-itat-delhi.html"
+          "title": "Fema / RBI | RBI NBFC Governance Second Amendment Directions, 2026: Revised Risk, Compliance and Internal Audit Framework",
+          "desc": "RBI revises NBFC governance norms for risk management, compliance, internal audit and appointment of control function heads, effective April 1, 2027.The post RBI NBFC Governance Second Amendment Direc",
+          "link": "https://taxguru.in/rbi/rbi-nbfc-governance-amendment-directions-2026-revised-risk-compliance-internal-audit-framework.html",
+          "isNew": false
         },
         {
           "sr": 26,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Section 153C Overrides Section 148 for Pre-April 2021 Searches: ITAT Delhi",
-          "desc": "The post Section 153C Overrides Section 148 for Pre-April 2021 Searches: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-153c-overrides-section-148-pre-april-2021-searches-itat-delhi.html"
+          "title": "Fema / RBI | RBI (Asset Reconstruction Companies) Second Amendment Directions, 2026",
+          "desc": "RBI mandates independent compliance and internal audit functions, Chief Compliance Officers and risk-based internal audits for ARCs from July 1, 2027.The post RBI (Asset Reconstruction Companies) Seco",
+          "link": "https://taxguru.in/rbi/rbi-asset-reconstruction-companies-amendment-directions-2026-2.html",
+          "isNew": false
         },
         {
           "sr": 27,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Nominal Subscription Does Not Render Charitable Activities Commercial: ITAT Delhi",
-          "desc": "The post Nominal Subscription Does Not Render Charitable Activities Commercial: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/nominal-subscription-not-render-charitable-activities-commercial-itat-delhi.html"
+          "title": "Fema / RBI | RBI Strengthens Compliance and Internal Audit Framework for Credit Information Companies",
+          "desc": "RBI introduces independent compliance and risk-based internal audit requirements for Credit Information Companies, effective from July 1, 2027.The post RBI Strengthens Compliance and Internal Audit Fr",
+          "link": "https://taxguru.in/rbi/rbi-strengthens-compliance-internal-audit-framework-credit-information-companies.html",
+          "isNew": false
         },
         {
           "sr": 28,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | No TDS Disallowance When Joint Venture Operator Complies: ITAT Delhi",
-          "desc": "The post No TDS Disallowance When Joint Venture Operator Complies: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/no-tds-disallowance-joint-venture-operator-complies-itat-delhi.html"
+          "title": "Fema / RBI | RBI (Urban Co-operative Banks &#8211; Governance) Second Amendment Directions, 2026",
+          "desc": "RBI strengthens UCB governance through revised risk management, compliance, internal audit and senior management appointment norms from April 1, 2027.The post RBI (Urban Co-operative Banks &#8211; Gov",
+          "link": "https://taxguru.in/rbi/rbi-urban-operative-banks-governance-amendment-directions-2026.html",
+          "isNew": false
         },
         {
           "sr": 29,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Ad Hoc Additions Without Identifying Specific Defects Unsustainable: ITAT Delhi",
-          "desc": "The post Ad Hoc Additions Without Identifying Specific Defects Unsustainable: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/ad-hoc-additions-without-identifying-specific-defects-unsustainable-itat-delhi.html"
+          "title": "Fema / RBI | RBI All India Financial Institutions (Miscellaneous) Amendment Directions, 2026",
+          "desc": "RBI introduces revised risk management, compliance and internal audit governance requirements for All India Financial Institutions from July 1, 2027.The post RBI All India Financial Institutions (Misc",
+          "link": "https://taxguru.in/rbi/rbi-india-financial-institutions-miscellaneous-amendment-directions-2026.html",
+          "isNew": false
         },
         {
           "sr": 30,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Reassessment Notice for AY 2015-16 Beyond 31st March 2022 Time-Barred: ITAT Delhi",
-          "desc": "The post Reassessment Notice for AY 2015-16 Beyond 31st March 2022 Time-Barred: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/reassessment-notice-ay-2015-16-31st-march-2022-time-barred-itat-delhi.html"
+          "title": "Fema / RBI | RBI Strengthens Governance and Internal Audit Framework for Regional Rural Banks",
+          "desc": "RBI introduces revised governance, risk management, compliance, internal audit and senior officer appointment norms for RRBs from April 1, 2027.The post RBI Strengthens Governance and Internal Audit F",
+          "link": "https://taxguru.in/rbi/rbi-strengthens-governance-internal-audit-framework-regional-rural-banks.html",
+          "isNew": false
         },
         {
           "sr": 31,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Rejection of Books Alone Cannot Justify Gross Profit Enhancement: ITAT Delhi",
-          "desc": "The post Rejection of Books Alone Cannot Justify Gross Profit Enhancement: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/rejection-books-cannot-justify-gross-profit-enhancement-itat-delhi.html"
+          "title": "Fema / RBI | RBI Strengthens Governance and Internal Audit Framework for Local Area Banks",
+          "desc": "RBI revises governance, risk management, compliance, internal audit and senior officer appointment norms for Local Area Banks from April 1, 2027.The post RBI Strengthens Governance and Internal Audit ",
+          "link": "https://taxguru.in/rbi/rbi-strengthens-governance-internal-audit-framework-local-area-banks.html",
+          "isNew": false
         },
         {
           "sr": 32,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Section 12AB Renewal Must Focus on Charitable Objects and Genuine Activities: ITAT Delhi",
-          "desc": "The post Section 12AB Renewal Must Focus on Charitable Objects and Genuine Activities: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-12ab-renewal-focus-charitable-objects-genuine-activities-itat-delhi.html"
+          "title": "Fema / RBI | RBI Strengthens Payments Banks’ Risk Management, Compliance and Internal Audit Framework",
+          "desc": "RBI amends Payments Banks Governance Directions, introducing independent control functions, risk committees and risk-based internal audits from April 2027.The post RBI Strengthens Payments Banks’ Risk",
+          "link": "https://taxguru.in/rbi/rbi-strengthens-payments-banks-risk-management-compliance-internal-audit-framework.html",
+          "isNew": false
         },
         {
           "sr": 33,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Section 194J TDS Does Not Bar Section 44AD Deduction: ITAT Delhi",
-          "desc": "The post Section 194J TDS Does Not Bar Section 44AD Deduction: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-194j-tds-not-bar-section-44ad-deduction-itat-delhi.html"
+          "title": "Fema / RBI | RBI Strengthens Small Finance Banks’ Risk Management, Compliance and Internal Audit Framework",
+          "desc": "RBI amends Small Finance Banks’ governance directions, prescribing independent control functions, appointment norms and risk-based audits from April 2027.The post RBI Strengthens Small Finance Banks’ ",
+          "link": "https://taxguru.in/rbi/rbi-strengthens-small-finance-banks-risk-management-compliance-internal-audit-framework.html",
+          "isNew": false
         },
         {
           "sr": 34,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Reassessment Invalid for Incorrect Non-Filing Assumption and Wrong Email Notice: ITAT Delhi",
-          "desc": "The post Reassessment Invalid for Incorrect Non-Filing Assumption and Wrong Email Notice: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/reassessment-invalid-incorrect-non-filing-assumption-wrong-email-notice-itat-delhi.html"
+          "title": "Fema / RBI | RBI Strengthens Commercial Banks’ Risk Management, Compliance and Internal Audit Framework",
+          "desc": "RBI amends commercial bank governance directions, strengthening control functions, audit independence and appointment norms effective 1 April 2027.The post RBI Strengthens Commercial Banks’ Risk Manag",
+          "link": "https://taxguru.in/rbi/rbi-strengthens-commercial-banks-risk-management-compliance-internal-audit-framework.html",
+          "isNew": false
         },
         {
           "sr": 35,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Employee Entitled to TDS Credit Despite Employer’s Default: ITAT Delhi",
-          "desc": "The post Employee Entitled to TDS Credit Despite Employer’s Default: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/employee-entitled-tds-credit-employers-default-itat-delhi.html"
+          "title": "Income Tax | Non-Filing of Earlier Year’s ITR Alone Cannot Justify Section 69A Addition: ITAT Ahmedabad",
+          "desc": "The post Non-Filing of Earlier Year’s ITR Alone Cannot Justify Section 69A Addition: ITAT Ahmedabad appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/non-filing-earlier-years-itr-cannot-justify-section-69a-addition-itat-ahmedabad.html",
+          "isNew": false
         },
         {
           "sr": 36,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Penalty Under Non-Existent Statutory Provision Invalid: ITAT Delhi",
-          "desc": "The post Penalty Under Non-Existent Statutory Provision Invalid: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/penalty-non-existent-statutory-provision-invalid-itat-delhi.html"
+          "title": "Income Tax | Offshore Supplies Not Taxable Merely Due to Link With Onshore Services: ITAT Delhi",
+          "desc": "The post Offshore Supplies Not Taxable Merely Due to Link With Onshore Services: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/offshore-supplies-not-taxable-due-link-onshore-services-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 37,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Reassessment Based Solely on AIR Information Unsustainable: ITAT Delhi",
-          "desc": "The post Reassessment Based Solely on AIR Information Unsustainable: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/reassessment-based-solely-air-information-unsustainable-itat-delhi.html"
+          "title": "Income Tax | Section 2(15) Commercial Receipts Limit Cannot Alone Bar 12AB Registration: ITAT Delhi",
+          "desc": "The post Section 2(15) Commercial Receipts Limit Cannot Alone Bar 12AB Registration: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/section-2-15-commercial-receipts-limit-cannot-bar-12ab-registration-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 38,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Section 270A Misreporting Penalty Unsustainable on Debatable Enhanced Compensation: ITAT Delhi",
-          "desc": "The post Section 270A Misreporting Penalty Unsustainable on Debatable Enhanced Compensation: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-270a-misreporting-penalty-unsustainable-debatable-enhanced-compensation-itat-delhi.html"
+          "title": "Income Tax | Section 28 Interest Forms Part of Enhanced Compensation, Not Income from Other Sources: ITAT Delhi",
+          "desc": "The post Section 28 Interest Forms Part of Enhanced Compensation, Not Income from Other Sources: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/section-28-interest-forms-part-enhanced-compensation-not-income-sources-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 39,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Uncorroborated Third-Party Excel Sheets Cannot Justify Section 69 Addition: ITAT Delhi",
-          "desc": "The post Uncorroborated Third-Party Excel Sheets Cannot Justify Section 69 Addition: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/uncorroborated-party-excel-sheets-cannot-justify-section-69-addition-itat-delhi.html"
+          "title": "Income Tax | Genuine Free Care Discounts by Charitable Hospital Cannot Be Added to Income: ITAT Delhi",
+          "desc": "The post Genuine Free Care Discounts by Charitable Hospital Cannot Be Added to Income: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/genuine-free-care-discounts-charitable-hospital-cannot-added-income-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 40,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Reassessment Without Section 143(2) Notice Invalid Despite Physical Return Filing: ITAT Delhi",
-          "desc": "The post Reassessment Without Section 143(2) Notice Invalid Despite Physical Return Filing: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/reassessment-without-section-143-2-notice-invalid-physical-return-filing-itat-delhi.html"
+          "title": "Income Tax | Section 148A(b) Seven-Day Period Includes Public Holidays: Karnataka High Court",
+          "desc": "The post Section 148A(b) Seven-Day Period Includes Public Holidays: Karnataka High Court appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/section-148a-day-period-includes-public-holidays-karnataka-high-court.html",
+          "isNew": false
         },
         {
           "sr": 41,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | CIT(A) Cannot Confirm Additions Ignoring Rule 46A Application: ITAT Delhi",
-          "desc": "The post CIT(A) Cannot Confirm Additions Ignoring Rule 46A Application: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/cit-cannot-confirm-additions-ignoring-rule-46a-application-itat-delhi.html"
+          "title": "Income Tax | Invalid Section 127 Jurisdiction Transfer Vitiates Reassessment Proceedings: P&#038;H HC",
+          "desc": "The post Invalid Section 127 Jurisdiction Transfer Vitiates Reassessment Proceedings: P&#038;H HC appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/invalid-section-127-jurisdiction-transfer-vitiates-reassessment-proceedings-hc.html",
+          "isNew": false
         },
         {
           "sr": 42,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Business | Tata Elxsi and ACKO collaborate to enhance EV ownership with MOBIUS+ platform",
-          "desc": "Read the Tata Elxsi Limited announcement filed with the NSE, with the key figures and what it means for shareholders.The post Tata Elxsi and ACKO collaborate to enhance EV ownership with MOBIUS+ platf",
-          "link": "https://taxguru.in/finance/business/tata-elxsi-and-acko-collaborate-to-enhance-ev-ownership-with-mobius-platform.html"
+          "title": "Income Tax | Income Tax Search Is Person-Centric, Not Premises-Centric: Karnataka High Court",
+          "desc": "The post Income Tax Search Is Person-Centric, Not Premises-Centric: Karnataka High Court appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/income-tax-search-person-centric-not-premises-centric-karnataka-high-court.html",
+          "isNew": false
         },
         {
           "sr": 43,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Uncorroborated WhatsApp Images &#038; Excel Sheets Cannot Justify Additions U/S 69A/69C: ITAT Delhi",
-          "desc": "The post Uncorroborated WhatsApp Images &#038; Excel Sheets Cannot Justify Additions U/S 69A/69C: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/uncorroborated-whatsapp-images-excel-sheets-cannot-justify-additions-69a-69c-itat-delhi.html"
+          "title": "Income Tax | Section 271(1)(c) Penalty Invalid on Estimated Additions or Change of Charge: ITAT Delhi",
+          "desc": "The post Section 271(1)(c) Penalty Invalid on Estimated Additions or Change of Charge: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/section-271-1-penalty-invalid-estimated-additions-change-charge-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 44,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Section 2(15) Proviso Cannot Justify Denial of Section 12AB Registration: ITAT Delhi",
-          "desc": "ITAT Delhi directs Section 12AB registration renewal, holding that the Section 2(15) proviso must be examined during assessment proceedings.The post Section 2(15) Proviso Cannot Justify Denial of Sect",
-          "link": "https://taxguru.in/income-tax/section-2-15-proviso-cannot-justify-denial-section-12ab-registration-itat-delhi.html"
+          "title": "Income Tax | Renewed Fixed Deposits Cannot Be Taxed Under Section 69: ITAT Delhi",
+          "desc": "The post Renewed Fixed Deposits Cannot Be Taxed Under Section 69: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/renewed-fixed-deposits-cannot-taxed-section-69-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 45,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Business | Coforge and Noida Authority inaugurate Nakshatra Park to enhance urban greenery",
-          "desc": "Read the Coforge Limited announcement filed with the NSE, with the key figures and what it means for shareholders.The post Coforge and Noida Authority inaugurate Nakshatra Park to enhance urban greene",
-          "link": "https://taxguru.in/finance/business/coforge-and-noida-authority-inaugurate-nakshatra-park-to-enhance-urban-greenery.html"
+          "title": "Business | Colgate highlights mothers&#8217; role in oral care on KBC Season 18 special week",
+          "desc": "Read the Colgate Palmolive (India) Limited announcement filed with the NSE, with the key figures and what it means for shareholders.The post Colgate highlights mothers&#8217; role in oral care on KBC ",
+          "link": "https://taxguru.in/finance/business/colgate-highlights-mothers-role-in-oral-care-on-kbc-season-18-special-week.html",
+          "isNew": false
         },
         {
           "sr": 46,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Section 40(a)(ia) Disallowance Restricted to Actual TDS Defaults: ITAT Delhi",
-          "desc": "The post Section 40(a)(ia) Disallowance Restricted to Actual TDS Defaults: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-40-ia-disallowance-restricted-actual-tds-defaults-itat-delhi.html"
+          "title": "Business | Grasim enhances sustainability score in S&#038;P Global CSA 2026",
+          "desc": "Read the Grasim Industries Limited announcement filed with the NSE, with the key figures and what it means for shareholders.The post Grasim enhances sustainability score in S&#038;P Global CSA 2026 ap",
+          "link": "https://taxguru.in/finance/business/grasim-enhances-sustainability-score-in-sp-global-csa-2026.html",
+          "isNew": false
         },
         {
           "sr": 47,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Business | Airtel introduces virtual IPTV service, removing the need for set-top boxes",
-          "desc": "Read the Bharti Airtel Limited announcement filed with the NSE, with the key figures and what it means for shareholders.The post Airtel introduces virtual IPTV service, removing the need for set-top b",
-          "link": "https://taxguru.in/finance/business/airtel-introduces-virtual-iptv-service-removing-the-need-for-set-top-boxes.html"
+          "title": "Income Tax | Reassessment Beyond Three Years Invalid With Wrong Section 151 Approval: ITAT Delhi",
+          "desc": "The post Reassessment Beyond Three Years Invalid With Wrong Section 151 Approval: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/reassessment-years-invalid-wrong-section-151-approval-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 48,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Third-Party Search Reassessment Requires Live Nexus; Mechanical Approval Invalid: ITAT Delhi",
-          "desc": "The post Third-Party Search Reassessment Requires Live Nexus; Mechanical Approval Invalid: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/party-search-reassessment-requires-live-nexus-mechanical-approval-invalid-itat-delhi.html"
+          "title": "Income Tax | Section 69A Addition Requires Independent Enquiry When Loan Evidence Is Furnished: ITAT Delhi",
+          "desc": "The post Section 69A Addition Requires Independent Enquiry When Loan Evidence Is Furnished: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/section-69a-addition-requires-independent-enquiry-loan-evidence-furnished-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 49,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Section 148 Notice Invalid If Searched Person Unidentified: ITAT Delhi",
-          "desc": "The post Section 148 Notice Invalid If Searched Person Unidentified: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-148-notice-invalid-searched-person-unidentified-itat-delhi.html"
+          "title": "Income Tax | Section 153C Overrides Section 148 for Pre-April 2021 Searches: ITAT Delhi",
+          "desc": "The post Section 153C Overrides Section 148 for Pre-April 2021 Searches: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/section-153c-overrides-section-148-pre-april-2021-searches-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 50,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Festive Cash Sales Alone Cannot Justify Demonetisation Additions: ITAT Delhi",
-          "desc": "The post Festive Cash Sales Alone Cannot Justify Demonetisation Additions: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/festive-cash-sales-cannot-justify-demonetisation-additions-itat-delhi.html"
+          "title": "Income Tax | Nominal Subscription Does Not Render Charitable Activities Commercial: ITAT Delhi",
+          "desc": "The post Nominal Subscription Does Not Render Charitable Activities Commercial: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/nominal-subscription-not-render-charitable-activities-commercial-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 51,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Home Loan Interest Paid via Co-Owner Deductible if Actual Burden Proved: ITAT Delhi",
-          "desc": "The post Home Loan Interest Paid via Co-Owner Deductible if Actual Burden Proved: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/home-loan-interest-paid-owner-deductible-actual-burden-proved-itat-delhi.html"
+          "title": "Income Tax | No TDS Disallowance When Joint Venture Operator Complies: ITAT Delhi",
+          "desc": "The post No TDS Disallowance When Joint Venture Operator Complies: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/no-tds-disallowance-joint-venture-operator-complies-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 52,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Full Bogus Purchase Disallowance &#038; Commission Addition Unjustified: ITAT Delhi",
-          "desc": "The post Full Bogus Purchase Disallowance &#038; Commission Addition Unjustified: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/full-bogus-purchase-disallowance-commission-addition-unjustified-itat-delhi.html"
+          "title": "Income Tax | Ad Hoc Additions Without Identifying Specific Defects Unsustainable: ITAT Delhi",
+          "desc": "The post Ad Hoc Additions Without Identifying Specific Defects Unsustainable: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/ad-hoc-additions-without-identifying-specific-defects-unsustainable-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 53,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Fresh Factual Grounds Before ITAT Barred After Tax Rate-Only Appeal Before CIT(A): Madras HC",
-          "desc": "The post Fresh Factual Grounds Before ITAT Barred After Tax Rate-Only Appeal Before CIT(A): Madras HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/fresh-factual-grounds-itat-barred-tax-rate-appeal-cit-madras-hc.html"
+          "title": "Income Tax | Reassessment Notice for AY 2015-16 Beyond 31st March 2022 Time-Barred: ITAT Delhi",
+          "desc": "The post Reassessment Notice for AY 2015-16 Beyond 31st March 2022 Time-Barred: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/reassessment-notice-ay-2015-16-31st-march-2022-time-barred-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 54,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Corporate Law | PMLA SLP Dismissed as Withdrawn With Liberty to Pursue Remedies: Supreme Court",
-          "desc": "The post PMLA SLP Dismissed as Withdrawn With Liberty to Pursue Remedies: Supreme Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/pmla-slp-dismissed-withdrawn-liberty-pursue-remedies-supreme-court.html"
+          "title": "Income Tax | Rejection of Books Alone Cannot Justify Gross Profit Enhancement: ITAT Delhi",
+          "desc": "The post Rejection of Books Alone Cannot Justify Gross Profit Enhancement: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/rejection-books-cannot-justify-gross-profit-enhancement-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 55,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Corporate Law | Delhi High Court Rejects Preliminary Jurisdiction Objections in PMLA Attachment Writs",
-          "desc": "The post Delhi High Court Rejects Preliminary Jurisdiction Objections in PMLA Attachment Writs appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/delhi-high-court-rejects-preliminary-jurisdiction-objections-pmla-attachment-writs.html"
+          "title": "Income Tax | Section 12AB Renewal Must Focus on Charitable Objects and Genuine Activities: ITAT Delhi",
+          "desc": "The post Section 12AB Renewal Must Focus on Charitable Objects and Genuine Activities: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/section-12ab-renewal-focus-charitable-objects-genuine-activities-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 56,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Corporate Law | PMLA Proceedings Cannot Survive Final Acquittal in Linked Predicate Offence: Karnataka High Court",
-          "desc": "The post PMLA Proceedings Cannot Survive Final Acquittal in Linked Predicate Offence: Karnataka High Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/pmla-proceedings-cannot-survive-final-acquittal-linked-predicate-offence-karnataka-high-court.html"
+          "title": "Income Tax | Section 194J TDS Does Not Bar Section 44AD Deduction: ITAT Delhi",
+          "desc": "The post Section 194J TDS Does Not Bar Section 44AD Deduction: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/section-194j-tds-not-bar-section-44ad-deduction-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 57,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Corporate Law | Bank Must Refund Auction Amount for Invalid Mortgage: Madras High Court",
-          "desc": "The post Bank Must Refund Auction Amount for Invalid Mortgage: Madras High Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/bank-refund-auction-amount-invalid-mortgage-madras-high-court.html"
+          "title": "Income Tax | Employee Entitled to TDS Credit Despite Employer’s Default: ITAT Delhi",
+          "desc": "The post Employee Entitled to TDS Credit Despite Employer’s Default: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/employee-entitled-tds-credit-employers-default-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 58,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Corporate Law | Auction Without Valuation and Reserve Price Held Invalid: Supreme Court",
-          "desc": "The post Auction Without Valuation and Reserve Price Held Invalid: Supreme Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/auction-without-valuation-reserve-price-held-invalid-supreme-court.html"
+          "title": "Income Tax | Penalty Under Non-Existent Statutory Provision Invalid: ITAT Delhi",
+          "desc": "The post Penalty Under Non-Existent Statutory Provision Invalid: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/penalty-non-existent-statutory-provision-invalid-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 59,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Fractional Ownership of Ship Eligible for Tonnage Tax Benefit: ITAT Chennai",
-          "desc": "The post Fractional Ownership of Ship Eligible for Tonnage Tax Benefit: ITAT Chennai appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/fractional-ownership-ship-eligible-tonnage-tax-benefit-itat-chennai.html"
+          "title": "Income Tax | Reassessment Based Solely on AIR Information Unsustainable: ITAT Delhi",
+          "desc": "The post Reassessment Based Solely on AIR Information Unsustainable: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/reassessment-based-solely-air-information-unsustainable-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 60,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Tax Audit Report Must Certify Particulars as True and Correct, Not Merely True and Fair: ITAT Allahabad",
-          "desc": "The post Tax Audit Report Must Certify Particulars as True and Correct, Not Merely True and Fair: ITAT Allahabad appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/tax-audit-report-certify-particulars-true-correct-not-true-fair-itat-allahabad.html"
+          "title": "Income Tax | Section 270A Misreporting Penalty Unsustainable on Debatable Enhanced Compensation: ITAT Delhi",
+          "desc": "The post Section 270A Misreporting Penalty Unsustainable on Debatable Enhanced Compensation: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/section-270a-misreporting-penalty-unsustainable-debatable-enhanced-compensation-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 61,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | CPC Cannot Tax Already Declared and Exempt Income Based on Tax Audit Report Disclosures: ITAT Allahabad",
-          "desc": "The post CPC Cannot Tax Already Declared and Exempt Income Based on Tax Audit Report Disclosures: ITAT Allahabad appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/cpc-cannot-tax-declared-exempt-income-based-tax-audit-report-disclosures-itat-allahabad.html"
+          "title": "Income Tax | Uncorroborated Third-Party Excel Sheets Cannot Justify Section 69 Addition: ITAT Delhi",
+          "desc": "The post Uncorroborated Third-Party Excel Sheets Cannot Justify Section 69 Addition: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/uncorroborated-party-excel-sheets-cannot-justify-section-69-addition-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 62,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | ITAT Mumbai Directs Verification of Revised Form 3CD After Scrutiny Notice",
-          "desc": "The post ITAT Mumbai Directs Verification of Revised Form 3CD After Scrutiny Notice appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/itat-mumbai-directs-verification-revised-form-3cd-scrutiny-notice.html"
+          "title": "Income Tax | Reassessment Without Section 143(2) Notice Invalid Despite Physical Return Filing: ITAT Delhi",
+          "desc": "The post Reassessment Without Section 143(2) Notice Invalid Despite Physical Return Filing: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/reassessment-without-section-143-2-notice-invalid-physical-return-filing-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 63,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Corporate Law | Second Quashing Petition Not Maintainable on Previously Available Grounds Without Change in Circumstances: Supreme Court",
-          "desc": "The post Second Quashing Petition Not Maintainable on Previously Available Grounds Without Change in Circumstances: Supreme Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/quashing-petition-not-maintainable-previously-grounds-without-change-circumstances-supreme-court.html"
+          "title": "Income Tax | CIT(A) Cannot Confirm Additions Ignoring Rule 46A Application: ITAT Delhi",
+          "desc": "The post CIT(A) Cannot Confirm Additions Ignoring Rule 46A Application: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/cit-cannot-confirm-additions-ignoring-rule-46a-application-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 64,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Section 153A Addition Cannot Be Based on Incriminating Material Pertaining to Other Assessment Years: ITAT Kolkata",
-          "desc": "The post Section 153A Addition Cannot Be Based on Incriminating Material Pertaining to Other Assessment Years: ITAT Kolkata appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-153a-addition-cannot-based-incriminating-material-pertaining-assessment-years-itat-kolkata.html"
+          "title": "Business | Tata Elxsi and ACKO collaborate to enhance EV ownership with MOBIUS+ platform",
+          "desc": "Read the Tata Elxsi Limited announcement filed with the NSE, with the key figures and what it means for shareholders.The post Tata Elxsi and ACKO collaborate to enhance EV ownership with MOBIUS+ platf",
+          "link": "https://taxguru.in/finance/business/tata-elxsi-and-acko-collaborate-to-enhance-ev-ownership-with-mobius-platform.html",
+          "isNew": false
         },
         {
           "sr": 65,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Section 153A Additions Without Incriminating Material in Unabated Assessment Unsustainable: ITAT Kolkata",
-          "desc": "The post Section 153A Additions Without Incriminating Material in Unabated Assessment Unsustainable: ITAT Kolkata appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-153a-additions-without-incriminating-material-unabated-assessment-unsustainable-itat-kolkata.html"
+          "title": "Income Tax | Section 2(15) Proviso Cannot Justify Denial of Section 12AB Registration: ITAT Delhi",
+          "desc": "ITAT Delhi directs Section 12AB registration renewal, holding that the Section 2(15) proviso must be examined during assessment proceedings.The post Section 2(15) Proviso Cannot Justify Denial of Sect",
+          "link": "https://taxguru.in/income-tax/section-2-15-proviso-cannot-justify-denial-section-12ab-registration-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 66,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Corporate Law | PMLA Property Retention Continues Until Disposal of Prosecution Complaint: Supreme Court",
-          "desc": "The post PMLA Property Retention Continues Until Disposal of Prosecution Complaint: Supreme Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/pmla-property-retention-continues-disposal-prosecution-complaint-supreme-court.html"
+          "title": "Business | Coforge and Noida Authority inaugurate Nakshatra Park to enhance urban greenery",
+          "desc": "Read the Coforge Limited announcement filed with the NSE, with the key figures and what it means for shareholders.The post Coforge and Noida Authority inaugurate Nakshatra Park to enhance urban greene",
+          "link": "https://taxguru.in/finance/business/coforge-and-noida-authority-inaugurate-nakshatra-park-to-enhance-urban-greenery.html",
+          "isNew": false
         },
         {
           "sr": 67,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Corporate Law | PMLA Seized Properties Ordered to Be Returned Following Retention Lapse: Gujarat High Court",
-          "desc": "The post PMLA Seized Properties Ordered to Be Returned Following Retention Lapse: Gujarat High Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/corporate-law/pmla-seized-properties-ordered-returned-retention-lapse-gujarat-high-court.html"
+          "title": "Income Tax | Section 40(a)(ia) Disallowance Restricted to Actual TDS Defaults: ITAT Delhi",
+          "desc": "The post Section 40(a)(ia) Disallowance Restricted to Actual TDS Defaults: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/section-40-ia-disallowance-restricted-actual-tds-defaults-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 68,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Goods and Services Tax | Anticipatory Bail Granted to Directors Facing GST Prosecution: Karnataka High Court",
-          "desc": "The post Anticipatory Bail Granted to Directors Facing GST Prosecution: Karnataka High Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/anticipatory-bail-granted-directors-facing-gst-prosecution-karnataka-high-court.html"
+          "title": "Business | Airtel introduces virtual IPTV service, removing the need for set-top boxes",
+          "desc": "Read the Bharti Airtel Limited announcement filed with the NSE, with the key figures and what it means for shareholders.The post Airtel introduces virtual IPTV service, removing the need for set-top b",
+          "link": "https://taxguru.in/finance/business/airtel-introduces-virtual-iptv-service-removing-the-need-for-set-top-boxes.html",
+          "isNew": false
         },
         {
           "sr": 69,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Goods and Services Tax | Interim Bail Granted in Alleged Rs.72 Crore GST Fraud: Delhi High Court",
-          "desc": "The post Interim Bail Granted in Alleged Rs.72 Crore GST Fraud: Delhi High Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/interim-bail-granted-alleged-rs-72-crore-gst-fraud-delhi-high-court.html"
+          "title": "Income Tax | Third-Party Search Reassessment Requires Live Nexus; Mechanical Approval Invalid: ITAT Delhi",
+          "desc": "The post Third-Party Search Reassessment Requires Live Nexus; Mechanical Approval Invalid: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/party-search-reassessment-requires-live-nexus-mechanical-approval-invalid-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 70,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Goods and Services Tax | Bail Granted in Rs.16.94 Crore Alleged GST Fraud Case: Chhattisgarh High Court",
-          "desc": "The post Bail Granted in Rs.16.94 Crore Alleged GST Fraud Case: Chhattisgarh High Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/goods-and-service-tax/bail-granted-rs-16-94-crore-alleged-gst-fraud-case-chhattisgarh-high-court.html"
+          "title": "Income Tax | Section 148 Notice Invalid If Searched Person Unidentified: ITAT Delhi",
+          "desc": "The post Section 148 Notice Invalid If Searched Person Unidentified: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/section-148-notice-invalid-searched-person-unidentified-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 71,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Search Assessment Beyond Ten-Year Limitation Period Invalid: Delhi High Court",
-          "desc": "The post Search Assessment Beyond Ten-Year Limitation Period Invalid: Delhi High Court appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/search-assessment-ten-year-limitation-period-invalid-delhi-high-court.html"
+          "title": "Income Tax | Festive Cash Sales Alone Cannot Justify Demonetisation Additions: ITAT Delhi",
+          "desc": "The post Festive Cash Sales Alone Cannot Justify Demonetisation Additions: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/festive-cash-sales-cannot-justify-demonetisation-additions-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 72,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Penalty Under Section 271(1)(c) Invalid Without Specific Charge: ITAT Delhi",
-          "desc": "The post Penalty Under Section 271(1)(c) Invalid Without Specific Charge: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/penalty-section-271-1-invalid-without-specific-charge-itat-delhi.html"
+          "title": "Income Tax | Home Loan Interest Paid via Co-Owner Deductible if Actual Burden Proved: ITAT Delhi",
+          "desc": "The post Home Loan Interest Paid via Co-Owner Deductible if Actual Burden Proved: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/home-loan-interest-paid-owner-deductible-actual-burden-proved-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 73,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Section 43CA Cash Payment Restriction Inapplicable to Earlier Agreements: ITAT Delhi",
-          "desc": "The post Section 43CA Cash Payment Restriction Inapplicable to Earlier Agreements: ITAT Delhi appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-43ca-cash-payment-restriction-inapplicable-earlier-agreements-itat-delhi.html"
+          "title": "Income Tax | Full Bogus Purchase Disallowance &#038; Commission Addition Unjustified: ITAT Delhi",
+          "desc": "The post Full Bogus Purchase Disallowance &#038; Commission Addition Unjustified: ITAT Delhi appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/full-bogus-purchase-disallowance-commission-addition-unjustified-itat-delhi.html",
+          "isNew": false
         },
         {
           "sr": 74,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Assignment of Development Rights to New Developer Does Not Trigger Fresh Capital Gains: ITAT Hyderabad",
-          "desc": "The post Assignment of Development Rights to New Developer Does Not Trigger Fresh Capital Gains: ITAT Hyderabad appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/assignment-development-rights-developer-not-trigger-fresh-capital-gains-itat-hyderabad.html"
+          "title": "Income Tax | Fresh Factual Grounds Before ITAT Barred After Tax Rate-Only Appeal Before CIT(A): Madras HC",
+          "desc": "The post Fresh Factual Grounds Before ITAT Barred After Tax Rate-Only Appeal Before CIT(A): Madras HC appeared first on TaxGuru.",
+          "link": "https://taxguru.in/income-tax/fresh-factual-grounds-itat-barred-tax-rate-appeal-cit-madras-hc.html",
+          "isNew": false
         },
         {
           "sr": 75,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "Law Update",
-          "title": "Income Tax | Section 292BB Cannot Cure Time-Barred Reassessment Notice: Telangana HC",
-          "desc": "The post Section 292BB Cannot Cure Time-Barred Reassessment Notice: Telangana HC appeared first on TaxGuru.",
-          "link": "https://taxguru.in/income-tax/section-292bb-cannot-cure-time-barred-reassessment-notice-telangana-hc.html"
+          "title": "Corporate Law | PMLA SLP Dismissed as Withdrawn With Liberty to Pursue Remedies: Supreme Court",
+          "desc": "The post PMLA SLP Dismissed as Withdrawn With Liberty to Pursue Remedies: Supreme Court appeared first on TaxGuru.",
+          "link": "https://taxguru.in/corporate-law/pmla-slp-dismissed-withdrawn-liberty-pursue-remedies-supreme-court.html",
+          "isNew": false
         }
       ],
-      "ts": 1797983036105,
+      "ts": 1798002700470,
       "ok": true,
-      "newCount": 0
+      "newCount": 21
     },
     "NEWSLETTER_0": {
       "rows": [
@@ -1102,19 +1181,9 @@
           "desc": "",
           "link": "https://www.timesnownews.com/business-economy/markets/gold-loan-stocks-fall-up-to-4-5-after-fms-remarks-on-jewellery-auctions-article-156711267",
           "isNew": false
-        },
-        {
-          "sr": 3,
-          "date": "21 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "Dalal Street Sees Sell-Off: Nifty Slips Below 25,600, PSU Banks SlumpsDec 21, 2026, 16:35 IST",
-          "desc": "",
-          "link": "https://www.timesnownews.com/business-economy/markets/bears-take-charge-at-dalal-street-nifty-slips-below-25600-article-156707882",
-          "isNew": false
         }
       ],
-      "ts": 1797983064274,
+      "ts": 1798002727946,
       "ok": true,
       "newCount": 0
     },
@@ -1152,13 +1221,24 @@
         }
       ],
       "ts": 1797983066157,
-      "ok": true,
-      "newCount": 0
+      "ok": false,
+      "newCount": 0,
+      "error": "HTTP 403"
     },
     "NEWSLETTER_3": {
       "rows": [
         {
           "sr": 1,
+          "date": "23 Dec 2026",
+          "year": 2026,
+          "cat": "News",
+          "title": "SpaceX completes first successful Starship rocket and booster recovery",
+          "desc": "The company returned the spacecraft to South Texas at 1:45 p.m. local time, more than 22 hours after its launch to orbit",
+          "link": "https://www.business-standard.com/world-news/spacex-completes-first-successful-starship-rocket-and-booster-recovery-126122300143_1.html",
+          "isNew": true
+        },
+        {
+          "sr": 2,
           "date": "22 Dec 2026",
           "year": 2026,
           "cat": "News",
@@ -1166,61 +1246,11 @@
           "desc": "The cybersecurity agency warns that vulnerabilities in Apple products could allow remote attackers to execute arbitrary code, access sensitive data and bypass security restrictions",
           "link": "https://www.business-standard.com/technology/tech-news/cert-in-issues-high-severity-warning-over-vulnerabilities-in-apple-devices-126122201275_1.html",
           "isNew": false
-        },
-        {
-          "sr": 2,
-          "date": "22 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "SBI to raise ₹10,000 crore via infra bonds after a gap of over two years",
-          "desc": "Indian Bank and Canara Bank also plan to tap the debt market, taking the combined proposed fundraising by the three state-owned lenders to ₹19,000 crore amid tight liquidity",
-          "link": "https://www.business-standard.com/finance/news/sbi-to-raise-10-000-crore-via-infra-bonds-after-a-gap-of-over-two-years-126122200972_1.html",
-          "isNew": false
-        },
-        {
-          "sr": 3,
-          "date": "22 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "RBI tightens oversight of lenders' risk, compliance and audit functions",
-          "desc": "Bars linking pay to financial performance; widens prior approval requirement for key appointments at systemic banks",
-          "link": "https://www.business-standard.com/finance/news/rbi-extends-deadline-for-aifis-to-implement-control-norms-to-july-2027-126122200870_1.html",
-          "isNew": false
-        },
-        {
-          "sr": 4,
-          "date": "22 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "No proposal to merge or divest stakes in public sector banks, says govt",
-          "desc": "Public sector banks wrote off ₹5.19 trillion in bad loans over five financial years, even as their gross NPA ratio fell from 9.11 per cent in March 2021 to 1.85 per cent in June 2026",
-          "link": "https://www.business-standard.com/industry/banking/no-proposal-to-merge-or-divest-stakes-in-public-sector-banks-says-govt-126122200836_1.html",
-          "isNew": false
-        },
-        {
-          "sr": 5,
-          "date": "22 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "Bank of India launches 700-day FD offering interest rates of up to 7.80%",
-          "desc": "Bank of India's Samriddhi Fixed Deposit scheme offers interest rates of up to 7.80 per cent for super senior citizens, while the bank has also raised rates on shorter-tenure FDs.",
-          "link": "https://www.business-standard.com/industry/banking/bank-of-india-launches-700-day-fd-offering-interest-rates-of-up-to-7-80-126122200819_1.html",
-          "isNew": false
-        },
-        {
-          "sr": 6,
-          "date": "22 Dec 2026",
-          "year": 2026,
-          "cat": "News",
-          "title": "Banks face worst cash crunch since 2010 as liquidity deficit hits ₹3.4 trn",
-          "desc": "The liquidity deficit, measured by the net amount lenders borrowed from the Reserve Bank of India, widened to ₹3.4 trillion ($36.7 billion) as of Dec. 21, according to a Bloomberg Economics index",
-          "link": "https://www.business-standard.com/economy/news/banks-face-worst-cash-crunch-since-2010-as-liquidity-deficit-hits-3-4-trn-126122200621_1.html",
-          "isNew": false
         }
       ],
-      "ts": 1797983068270,
+      "ts": 1798002739579,
       "ok": true,
-      "newCount": 0
+      "newCount": 1
     },
     "NEWSLETTER_4": {
       "rows": [],
@@ -1230,13 +1260,12 @@
     },
     "NEWSLETTER_5": {
       "rows": [],
-      "ts": 1797965764463,
-      "ok": false,
-      "error": "HTTP 403"
+      "ts": 1798002760606,
+      "ok": true
     },
     "NEWSLETTER_6": {
       "rows": [],
-      "ts": 1797983114310,
+      "ts": 1798002766756,
       "ok": true
     },
     "SEBI_0": {
@@ -4242,7 +4271,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983150949,
+      "ts": 1798002804291,
       "ok": true,
       "newCount": 0
     },
@@ -4870,7 +4899,7 @@
         },
         {
           "sr": 63,
-          "date": "04 Jul 2023",
+          "date": "03 Jul 2023",
           "year": 2023,
           "cat": "Master Circular",
           "title": "Master Circular for Credit Rating Agencies",
@@ -5280,7 +5309,7 @@
         },
         {
           "sr": 104,
-          "date": "10 Apr 2018",
+          "date": "09 Apr 2018",
           "year": 2018,
           "cat": "Master Circular",
           "title": "Master Circular for Debenture Trustees (DTs)",
@@ -5290,18 +5319,8 @@
         },
         {
           "sr": 105,
-          "date": "—",
-          "year": null,
-          "cat": "Master Circular",
-          "title": "Master Circular for Depositories",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2016/master-circular-for-depositories_33796.html",
-          "isNew": false
-        },
-        {
-          "sr": 106,
-          "date": "—",
-          "year": null,
+          "date": "16 Dec 2016",
+          "year": 2016,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchange and Clearing Corporation",
           "desc": "",
@@ -5309,9 +5328,19 @@
           "isNew": false
         },
         {
+          "sr": 106,
+          "date": "15 Dec 2016",
+          "year": 2016,
+          "cat": "Master Circular",
+          "title": "Master Circular for Depositories",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2016/master-circular-for-depositories_33796.html",
+          "isNew": false
+        },
+        {
           "sr": 107,
-          "date": "—",
-          "year": null,
+          "date": "14 Sept 2016",
+          "year": 2016,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -5320,18 +5349,8 @@
         },
         {
           "sr": 108,
-          "date": "—",
-          "year": null,
-          "cat": "Master Circular",
-          "title": "Master Circular for Depositories",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/may-2015/master-circular-for-depositories_29760.html",
-          "isNew": false
-        },
-        {
-          "sr": 109,
-          "date": "—",
-          "year": null,
+          "date": "26 May 2015",
+          "year": 2015,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchange and Clearing Corporation",
           "desc": "",
@@ -5339,9 +5358,19 @@
           "isNew": false
         },
         {
+          "sr": 109,
+          "date": "07 May 2015",
+          "year": 2015,
+          "cat": "Master Circular",
+          "title": "Master Circular for Depositories",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/may-2015/master-circular-for-depositories_29760.html",
+          "isNew": false
+        },
+        {
           "sr": 110,
-          "date": "—",
-          "year": null,
+          "date": "01 Oct 2014",
+          "year": 2014,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -5350,8 +5379,8 @@
         },
         {
           "sr": 111,
-          "date": "—",
-          "year": null,
+          "date": "20 May 2014",
+          "year": 2014,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchanges - 2014",
           "desc": "",
@@ -5360,8 +5389,8 @@
         },
         {
           "sr": 112,
-          "date": "—",
-          "year": null,
+          "date": "07 Apr 2014",
+          "year": 2014,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -5370,8 +5399,8 @@
         },
         {
           "sr": 113,
-          "date": "—",
-          "year": null,
+          "date": "11 Sept 2013",
+          "year": 2013,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -5380,18 +5409,8 @@
         },
         {
           "sr": 114,
-          "date": "—",
-          "year": null,
-          "cat": "Master Circular",
-          "title": "Master Circular for Depositories",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2013/master-circular-for-depositories_24618.html",
-          "isNew": false
-        },
-        {
-          "sr": 115,
-          "date": "—",
-          "year": null,
+          "date": "17 Apr 2013",
+          "year": 2013,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchange - Cash Market",
           "desc": "",
@@ -5399,9 +5418,19 @@
           "isNew": false
         },
         {
+          "sr": 115,
+          "date": "15 Apr 2013",
+          "year": 2013,
+          "cat": "Master Circular",
+          "title": "Master Circular for Depositories",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2013/master-circular-for-depositories_24618.html",
+          "isNew": false
+        },
+        {
           "sr": 116,
-          "date": "—",
-          "year": null,
+          "date": "01 Apr 2013",
+          "year": 2013,
           "cat": "Master Circular",
           "title": "Master Circular on Matters relating to Exchange Traded Derivatives",
           "desc": "",
@@ -5410,8 +5439,8 @@
         },
         {
           "sr": 117,
-          "date": "—",
-          "year": null,
+          "date": "11 May 2012",
+          "year": 2012,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -5420,8 +5449,8 @@
         },
         {
           "sr": 118,
-          "date": "—",
-          "year": null,
+          "date": "13 Apr 2012",
+          "year": 2012,
           "cat": "Master Circular",
           "title": "Master Circular for Depositories",
           "desc": "",
@@ -5430,8 +5459,8 @@
         },
         {
           "sr": 119,
-          "date": "—",
-          "year": null,
+          "date": "13 Apr 2012",
+          "year": 2012,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchanges / Cash Market",
           "desc": "",
@@ -5440,8 +5469,8 @@
         },
         {
           "sr": 120,
-          "date": "—",
-          "year": null,
+          "date": "02 Jan 2012",
+          "year": 2012,
           "cat": "Master Circular",
           "title": "Master Circular on Matters relating to Exchange Traded Derivatives",
           "desc": "",
@@ -5450,38 +5479,8 @@
         },
         {
           "sr": 121,
-          "date": "—",
-          "year": null,
-          "cat": "Master Circular",
-          "title": "AML/CFT- Master Circular",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2010/aml-cft-master-circular_14421.html",
-          "isNew": false
-        },
-        {
-          "sr": 122,
-          "date": "—",
-          "year": null,
-          "cat": "Master Circular",
-          "title": "Master Circular for Depositories",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2010/master-circular-for-depositories_14419.html",
-          "isNew": false
-        },
-        {
-          "sr": 123,
-          "date": "—",
-          "year": null,
-          "cat": "Master Circular",
-          "title": "Master circular for Exchange Traded Derivatives",
-          "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2010/master-circular-for-exchange-traded-derivatives_14416.html",
-          "isNew": false
-        },
-        {
-          "sr": 124,
-          "date": "—",
-          "year": null,
+          "date": "07 Jan 2011",
+          "year": 2011,
           "cat": "Master Circular",
           "title": "Master Circular for Mutual Funds",
           "desc": "",
@@ -5489,9 +5488,39 @@
           "isNew": false
         },
         {
+          "sr": 122,
+          "date": "31 Dec 2010",
+          "year": 2010,
+          "cat": "Master Circular",
+          "title": "AML/CFT- Master Circular",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2010/aml-cft-master-circular_14421.html",
+          "isNew": false
+        },
+        {
+          "sr": 123,
+          "date": "31 Dec 2010",
+          "year": 2010,
+          "cat": "Master Circular",
+          "title": "Master Circular for Depositories",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2010/master-circular-for-depositories_14419.html",
+          "isNew": false
+        },
+        {
+          "sr": 124,
+          "date": "31 Dec 2010",
+          "year": 2010,
+          "cat": "Master Circular",
+          "title": "Master circular for Exchange Traded Derivatives",
+          "desc": "",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2010/master-circular-for-exchange-traded-derivatives_14416.html",
+          "isNew": false
+        },
+        {
           "sr": 125,
-          "date": "—",
-          "year": null,
+          "date": "31 Dec 2010",
+          "year": 2010,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchange - Cash Market",
           "desc": "",
@@ -5500,8 +5529,8 @@
         },
         {
           "sr": 126,
-          "date": "31 Dec 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular for Stock Exchanges and Depositories",
           "desc": "",
@@ -5510,8 +5539,8 @@
         },
         {
           "sr": 127,
-          "date": "31 Dec 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular on Administration of Stock Exchanges, Arbitration in recognised Stock Exchanges and Stock Exchanges / trading platform for Small & Medium Enterprises including guidelines for Market Makers",
           "desc": "",
@@ -5520,38 +5549,38 @@
         },
         {
           "sr": 128,
-          "date": "06 Apr 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
-          "title": "Master Circular for Depositories",
+          "title": "Master Circular on Anti Money Laundering and Combating Financing of Terrorism (AML and CFT) Standards-PDF",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-depositories_1729.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2008/master-circular-on-anti-money-laundering-and-combating-financing-of-terrorism-aml-and-cft-standards-a-href-http-www-sebi-gov-in-cms-sebi-data-commondocs-isdcir0108-p-pdf-target-blank-pdf-a-_6847.html",
           "isNew": false
         },
         {
           "sr": 129,
-          "date": "06 Apr 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
-          "title": "Master Circular for Stock Exchange - Cash Market",
+          "title": "Master Circular-Mutual Funds",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-stock-exchange-cash-market_1929.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/jan-2010/master-circular-mutual-funds_2699.html",
           "isNew": false
         },
         {
           "sr": 130,
-          "date": "06 Apr 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
-          "title": "Master Circular on Allotment of codes to Stock Exchanges, Subsidiary management by Stock Exchanges, Governance of recognised Stock Exchanges and Arbitration in recognised Stock Exchanges",
+          "title": "Master Circular on Anti-Money Laundering (AML) and Combating Financing of Terrorism (CFT) Standards",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-on-allotment-of-codes-to-stock-exchanges-subsidiary-management-by-stock-exchanges-governance-of-recognised-stock-exchanges-and-arbitration-in-recognised-stock-exchanges_1730.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/feb-2010/master-circular-on-anti-money-laundering-aml-and-combating-financing-of-terrorism-cft-standards_2492.html",
           "isNew": false
         },
         {
           "sr": 131,
-          "date": "17 Mar 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
           "title": "Master Circular on Oversight of Members (Stock Brokers/Trading Members/Clearing Members of any Segment of Stock Exchanges and Clearing Corporations)",
           "desc": "",
@@ -5560,36 +5589,36 @@
         },
         {
           "sr": 132,
-          "date": "12 Feb 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
-          "title": "Master Circular on Anti-Money Laundering (AML) and Combating Financing of Terrorism (CFT) Standards",
+          "title": "Master Circular for Depositories",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/feb-2010/master-circular-on-anti-money-laundering-aml-and-combating-financing-of-terrorism-cft-standards_2492.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-depositories_1729.html",
           "isNew": false
         },
         {
           "sr": 133,
-          "date": "01 Jan 2010",
-          "year": 2010,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
-          "title": "Master Circular-Mutual Funds",
+          "title": "Master Circular for Stock Exchange - Cash Market",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/jan-2010/master-circular-mutual-funds_2699.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-for-stock-exchange-cash-market_1929.html",
           "isNew": false
         },
         {
           "sr": 134,
-          "date": "19 Dec 2008",
-          "year": 2008,
+          "date": "—",
+          "year": null,
           "cat": "Master Circular",
-          "title": "Master Circular on Anti Money Laundering and Combating Financing of Terrorism (AML and CFT) Standards-PDF",
+          "title": "Master Circular on Allotment of codes to Stock Exchanges, Subsidiary management by Stock Exchanges, Governance of recognised Stock Exchanges and Arbitration in recognised Stock Exchanges",
           "desc": "",
-          "link": "https://www.sebi.gov.in/legal/master-circulars/dec-2008/master-circular-on-anti-money-laundering-and-combating-financing-of-terrorism-aml-and-cft-standards-a-href-http-www-sebi-gov-in-cms-sebi-data-commondocs-isdcir0108-p-pdf-target-blank-pdf-a-_6847.html",
+          "link": "https://www.sebi.gov.in/legal/master-circulars/apr-2010/master-circular-on-allotment-of-codes-to-stock-exchanges-subsidiary-management-by-stock-exchanges-governance-of-recognised-stock-exchanges-and-arbitration-in-recognised-stock-exchanges_1730.html",
           "isNew": false
         }
       ],
-      "ts": 1797983171676,
+      "ts": 1798002824395,
       "ok": true,
       "newCount": 0
     },
@@ -5846,7 +5875,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983175114,
+      "ts": 1798002826783,
       "ok": true,
       "newCount": 0
     },
@@ -6007,9 +6036,9 @@
           "date": "27 Aug 2026",
           "year": 2026,
           "cat": "Consultation Paper",
-          "title": "Consultation paper on Exemption from the requirement of mandatory merchant banker appointment for Small-value debt through private placement by certain listed issuers",
+          "title": "Consultation paper on Exemption from the requirement of mandatory merchant banker appointment for Small-value debt through private placement by certain listed issuers Click here to provide your comments",
           "desc": "",
-          "link": "https://www.sebi.gov.in/reports-and-statistics/reports/aug-2026/exemption-from-the-requirement-of-mandatory-merchant-banker-appointment-for-small-value-debt-through-private-placement-by-certain-listed-issuers_104040.html",
+          "link": "https://www.sebi.gov.in/reports-and-statistics/reports/aug-2026/consultation-paper-on-exemption-from-the-requirement-of-mandatory-merchant-banker-appointment-for-small-value-debt-through-private-placement-by-certain-listed-issuers_104040.html",
           "isNew": false
         },
         {
@@ -8853,7 +8882,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983211391,
+      "ts": 1798002863060,
       "ok": true,
       "newCount": 0
     },
@@ -10050,7 +10079,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983215642,
+      "ts": 1798002867231,
       "ok": true,
       "newCount": 0
     },
@@ -10077,7 +10106,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983217370,
+      "ts": 1798002869076,
       "ok": true,
       "newCount": 0
     },
@@ -13084,7 +13113,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983255883,
+      "ts": 1798002909022,
       "ok": true,
       "newCount": 0
     },
@@ -13411,7 +13440,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983258227,
+      "ts": 1798002911559,
       "ok": true,
       "newCount": 0
     },
@@ -16418,7 +16447,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983261334,
+      "ts": 1798002915649,
       "ok": true,
       "newCount": 0
     },
@@ -16435,7 +16464,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983263510,
+      "ts": 1798002917970,
       "ok": true,
       "newCount": 0
     },
@@ -16642,7 +16671,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983265829,
+      "ts": 1798002920361,
       "ok": true,
       "newCount": 0
     },
@@ -16650,256 +16679,256 @@
       "rows": [
         {
           "sr": 1,
-          "date": "15 Dec 2026",
+          "date": "10 Mar 2026",
           "year": 2026,
           "cat": "Circular",
-          "title": "XBRL based filing of disclosures under Regulation 13(3) and Regulation 50 of SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 (SEBI LODR Regulations)",
+          "title": "Revised Norms for appointment of an independent third-party reviewer/ certifier for green debt security",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261215-41/20261215-41.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20260310-1",
           "isNew": false
         },
         {
           "sr": 2,
-          "date": "14 Dec 2026",
+          "date": "06 Mar 2026",
           "year": 2026,
           "cat": "Circular",
-          "title": "Suspension of trading in Listed Companies having fundamental issues relating to their existence, financial position, performance, ownership and governance",
+          "title": "Update on single filing system through API-based integration between Stock Exchanges",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261214-52/20261214-52.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20260306-25",
           "isNew": false
         },
         {
           "sr": 3,
-          "date": "14 Dec 2026",
+          "date": "20 Feb 2026",
           "year": 2026,
           "cat": "Circular",
-          "title": "SEBI Circular on Review of threshold for unitholder approval for conversion of Private Listed InvIT into Public InvIT and Review of Framework related to exit offer in case of change in sponsor for InvITs.",
+          "title": "Update on single filing system through API-based integration between Stock Exchanges",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261214-34/20261214-34.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20260220-44",
           "isNew": false
         },
         {
           "sr": 4,
-          "date": "14 Dec 2026",
+          "date": "03 Feb 2026",
           "year": 2026,
           "cat": "Circular",
-          "title": "SEBI Circular on Review of Framework related to exit offer in case of change in sponsor for REITs.",
+          "title": "Master Circular for compliance with the provisions of the SEBI (LODR) Regulations, 2015 by listed entities",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261214-33/20261214-33.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20260203-14",
           "isNew": false
         },
         {
           "sr": 5,
-          "date": "14 Dec 2026",
+          "date": "03 Feb 2026",
           "year": 2026,
           "cat": "Circular",
-          "title": "SEBI Circular on Framework for Issuance of Depository Receipts on Units of InvITs",
+          "title": "SEBI (Issue and Listing of Non-Convertible Securities)(Amendment) Regulations, 2026",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261214-28/20261214-28.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20260203-13",
           "isNew": false
         },
         {
           "sr": 6,
-          "date": "14 Dec 2026",
+          "date": "03 Feb 2026",
           "year": 2026,
           "cat": "Circular",
-          "title": "SEBI Circular on Framework for Issuance of Depository Receipts on Units of REITs",
+          "title": "SEBI (Listing Obligations and Disclosure Requirements) (Amendment) Regulations, 2026",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261214-27/20261214-27.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20260203-12",
           "isNew": false
         },
         {
           "sr": 7,
-          "date": "02 Dec 2026",
+          "date": "02 Feb 2026",
           "year": 2026,
           "cat": "Circular",
-          "title": "Revision of criteria for Migration from SME Segment to the Main Board of BSE Limited.",
+          "title": "Ease of Doing Investment -Special Window for Transfer and Dematerialisation of Physical Securities",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261202-11/20261202-11.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20260202-37",
           "isNew": false
         },
         {
           "sr": 8,
-          "date": "17 Nov 2026",
+          "date": "02 Jan 2026",
           "year": 2026,
           "cat": "Circular",
-          "title": "Cooling off period for offer for sale by Private listed InvITs",
+          "title": "Update on single filing system through API-based integration between Stock Exchanges",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261117-7/20261117-7.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20260102-23",
           "isNew": false
         },
         {
           "sr": 9,
-          "date": "05 Nov 2026",
-          "year": 2026,
+          "date": "22 Dec 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Listing of Units Of quant Silver ETF a scheme under Quant Mutual Fund",
+          "title": "Modification in the conditions specified for reduction in denomination of debt securities",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261105-20/20261105-20.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251222-26",
           "isNew": false
         },
         {
           "sr": 10,
-          "date": "05 Nov 2026",
-          "year": 2026,
+          "date": "22 Dec 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Listing of Equity Shares of BAHETI RECYCLING INDUSTRIES LIMITED",
+          "title": "Mandating periodic disclosure requirements- Securitised Debt  Instruments (SDIs).",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261105-17/20261105-17.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251222-25",
           "isNew": false
         },
         {
           "sr": 11,
-          "date": "05 Nov 2026",
-          "year": 2026,
+          "date": "18 Dec 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Migration of Equity Shares of  Bright Outdoor Media Limited from BSE SME Platform to BSE Mainboard Platform",
+          "title": "Reclassification of Real Estate Investment Trusts (REITs) as equity related instruments for facilitating enhanced participation by Mutual Funds and Specialized Investment Funds (SIFs).",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261105-3/20261105-3.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251218-23",
           "isNew": false
         },
         {
           "sr": 12,
-          "date": "23 Oct 2026",
-          "year": 2026,
+          "date": "09 Dec 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Securities and Exchange Board of India (Listing Obligations and Disclosure Requirements) (Third Amendment) Regulations, 2026.",
+          "title": "SEBI (Substantial Acquisition of Shares and Takeovers) (Amendment) Regulations, 2025",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261023-12/20261023-12.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251209-53",
           "isNew": false
         },
         {
           "sr": 13,
-          "date": "21 Oct 2026",
-          "year": 2026,
+          "date": "27 Nov 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Common Standard Operating Procedure (SOP) for grant of approvals for further issues by Stock Exchanges",
+          "title": "Modifications to Chapter IV of the Master Circular for Debenture Trustees dated August 13, 2025.",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261021-14/20261021-14.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251127-66",
           "isNew": false
         },
         {
           "sr": 14,
-          "date": "14 Oct 2026",
-          "year": 2026,
+          "date": "27 Nov 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Update in the formats for publishing financial results as required under the SEBI (Listing Obligations and Disclosure Requirements) Regulations, 2015 and Filing of Financial Results in XBRL Mode by all Insurers and Reinsurers",
+          "title": "Specification of the terms and conditions for Debenture Trustees for carrying out activities outside the purview of SEBI.",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261014-25/20261014-25.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251127-65",
           "isNew": false
         },
         {
           "sr": 15,
-          "date": "08 Oct 2026",
-          "year": 2026,
+          "date": "27 Nov 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Introduction of Credit Risk-o-Meter as an additional disclosure mechanism for debt securities.",
+          "title": "Timeline for submission of information by the Issuer to the Debenture Trustee(s)",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261008-23/20261008-23.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251127-64",
           "isNew": false
         },
         {
           "sr": 16,
-          "date": "08 Oct 2026",
-          "year": 2026,
+          "date": "27 Nov 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Exemption from the requirement of mandatory merchant banker appointment for debt issued through private placement by certain listed issuers.",
+          "title": "SEBI (Listing obligations and disclosure requirements) (Fifth amendment) regulations, 2025",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261008-22/20261008-22.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251127-63",
           "isNew": false
         },
         {
           "sr": 17,
-          "date": "08 Oct 2026",
-          "year": 2026,
+          "date": "21 Nov 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Review of provisions related to International Securities Identification Number (ISIN) for debt securities issued on private placement basis.",
+          "title": "Master Circular for issue and listing of Non-convertible Securities, Securitised Debt Instruments, Security Receipts, Municipal Debt Securities and Commercial Paper.",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20261008-21/20261008-21.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251121-73",
           "isNew": false
         },
         {
           "sr": 18,
-          "date": "18 Sept 2026",
-          "year": 2026,
+          "date": "21 Nov 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Framework for Calculation of Net Distributable Cash Flows for InvITs",
+          "title": "XBRL based filing of Regulation 50 for Entities which has listed its non-convertible securities",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260918-25/20260918-25.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251121-72",
           "isNew": false
         },
         {
           "sr": 19,
-          "date": "24 Aug 2026",
-          "year": 2026,
+          "date": "17 Nov 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Frequently Asked Questions (FAQs) on Record Date for Corporate Actions",
+          "title": "Frequently Asked Questions (FAQ) for submission of financial results as required under Regulation 33 of SEBI (LODR) Regulations, 2015 & Master circular for compliance with the provisions of the SEBI (LODR) Regulations, 2015.",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260824-16/20260824-16.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251117-20",
           "isNew": false
         },
         {
           "sr": 20,
-          "date": "07 Aug 2026",
-          "year": 2026,
+          "date": "14 Oct 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Adherence to Compliance Requirements for Handling Unpublished Price Sensitive Information (UPSI) under the SEBI (Prohibition of Insider Trading) Regulations, 2015",
+          "title": "SEBI Circular on “Minimum information to be provided to the Audit Committee and Shareholders for approval of Related Party Transactions.”",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260807-20/20260807-20.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251014-34",
           "isNew": false
         },
         {
           "sr": 21,
-          "date": "22 Jul 2026",
-          "year": 2026,
+          "date": "09 Oct 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "SEBI (Listing Obligations and Disclosure Requirements) (Second Amendment) Regulations, 2026",
+          "title": "Filing of Financial Results by REITs & InvITs in XBRL Mode",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260722-7/20260722-7.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20251009-62",
           "isNew": false
         },
         {
           "sr": 22,
-          "date": "19 Jun 2026",
-          "year": 2026,
+          "date": "26 Sept 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Update of single filing system through API-based integration between Stock Exchanges.",
+          "title": "Framework on Social Stock Exchange (“SSE”)",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260619-11/20260619-11.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20250926-67",
           "isNew": false
         },
         {
           "sr": 23,
-          "date": "12 Jun 2026",
-          "year": 2026,
+          "date": "24 Sept 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Frequently Asked Questions (FAQs) on the submission of the Quarterly Integrated Filing – Governance",
+          "title": "Listing of further securities issued by the companies under ESOP/ESOS",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260612-13/20260612-13.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20250924-42",
           "isNew": false
         },
         {
           "sr": 24,
-          "date": "01 Jun 2026",
-          "year": 2026,
+          "date": "12 Sept 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "MCA Notifications relating to Corporate Social Responsibility (CSR) and Social Stock Exchange",
+          "title": "Update on single filing system through API-based integration between Stock Exchanges",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260601-37/20260601-37.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20250912-89",
           "isNew": false
         },
         {
           "sr": 25,
-          "date": "01 Jun 2026",
-          "year": 2026,
+          "date": "11 Sept 2025",
+          "year": 2025,
           "cat": "Circular",
-          "title": "Pre-Packaged Insolvency Resolution Process under Section 54L of the Insolvency and Bankruptcy Code, 2016",
+          "title": "SEBI (LODR) (Third Amendment) Regulations, 2025",
           "desc": "",
-          "link": "https://www.bseindia.com/downloads/UploadDocs/Notices/20260601-34/20260601-34.pdf",
+          "link": "https://www.bseindia.com/markets/MarketInfo/DispNewNoticesCirculars?page=20250911-86",
           "isNew": false
         }
       ],
-      "ts": 1797983275648,
+      "ts": 1798002929457,
       "ok": true,
       "newCount": 0
     },
@@ -19906,7 +19935,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983277963,
+      "ts": 1798002931725,
       "ok": true,
       "newCount": 0
     },
@@ -20113,7 +20142,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983281199,
+      "ts": 1798002934687,
       "ok": true,
       "newCount": 0
     },
@@ -20320,7 +20349,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983284412,
+      "ts": 1798002937765,
       "ok": true,
       "newCount": 0
     },
@@ -20527,7 +20556,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983287719,
+      "ts": 1798002940976,
       "ok": true,
       "newCount": 0
     },
@@ -20584,7 +20613,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983302045,
+      "ts": 1798002954691,
       "ok": true,
       "newCount": 0
     },
@@ -20641,7 +20670,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983306924,
+      "ts": 1798002959623,
       "ok": true,
       "newCount": 0
     },
@@ -20698,7 +20727,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983311739,
+      "ts": 1798002964435,
       "ok": true,
       "newCount": 0
     },
@@ -20725,7 +20754,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983322953,
+      "ts": 1798002976944,
       "ok": true,
       "newCount": 0
     },
@@ -20733,16 +20762,56 @@
       "rows": [
         {
           "sr": 1,
-          "date": "31 Jan 2027",
-          "year": 2027,
+          "date": "29 Sept 2026",
+          "year": 2026,
           "cat": "Orders",
-          "title": "MCA Open House Session - Shifting of the Registered Office Premises - Companies and LLPs",
+          "title": "Corrigendum to Adjudication Order Imposing Penalties under Section 62 of the Companies Act, 2013 in the Matter of M/s Integris Medtech Limited |\n                                    \n                                        3 MB",
           "desc": "",
-          "link": "https://www.mca.gov.in/content/dam/mca/pdf/MCA-Open-House-Session-20261208.pdf",
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders.html#",
+          "isNew": false
+        },
+        {
+          "sr": 2,
+          "date": "20 Aug 2026",
+          "year": 2026,
+          "cat": "Orders",
+          "title": "Adjudication Order under Section 42 of the Companies Act, 2013 in the Matter of M/s.Hindustan Coca-Cola Holdings Private Limited. |\n                                    \n                                        4 MB",
+          "desc": "",
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders.html#",
+          "isNew": false
+        },
+        {
+          "sr": 3,
+          "date": "17 Aug 2026",
+          "year": 2026,
+          "cat": "Orders",
+          "title": "ADJUDICATION ORDER FOR VIOLATION OF SECTION 134 OF THE COMPANIES ACT, 2013 IN THE MATTER OF M/s.SDU INVESTMENTS PRIVATE LIMITED |\n                                    \n                                        428 KB",
+          "desc": "",
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders.html#",
+          "isNew": false
+        },
+        {
+          "sr": 4,
+          "date": "17 Aug 2026",
+          "year": 2026,
+          "cat": "Orders",
+          "title": "ADJUDICATION ORDER FOR VIOLATION OF SECTION 134 OF THE COMPANIES ACT, 2013 IN THE MATTER OF M/s.SDU PROJECTS PRIVATE LIMITED |\n                                    \n                                        394 KB",
+          "desc": "",
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders.html#",
+          "isNew": false
+        },
+        {
+          "sr": 5,
+          "date": "17 Aug 2026",
+          "year": 2026,
+          "cat": "Orders",
+          "title": "ADJUDICATION ORDER FOR VIOLATION OF SECTION 179 OF THE COMPANIES ACT, 2013 IN THE MATTER OF M/s.SDU PROJECTS PRIVATE LIMITED |\n                                    \n                                        424 KB",
+          "desc": "",
+          "link": "https://www.mca.gov.in/content/mca/global/en/data-and-reports/rd-roc-info/roc-adjudication-orders.html#",
           "isNew": false
         }
       ],
-      "ts": 1797983345060,
+      "ts": 1798002996869,
       "ok": true,
       "newCount": 0
     },
@@ -20759,7 +20828,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983365388,
+      "ts": 1798003014970,
       "ok": true,
       "newCount": 0
     },
@@ -20776,7 +20845,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983388611,
+      "ts": 1798003036364,
       "ok": true,
       "newCount": 0
     },
@@ -20793,7 +20862,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983408317,
+      "ts": 1798003055385,
       "ok": true,
       "newCount": 0
     },
@@ -20860,7 +20929,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983411164,
+      "ts": 1798003058643,
       "ok": true,
       "newCount": 0
     },
@@ -20987,7 +21056,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983412682,
+      "ts": 1798003060166,
       "ok": true,
       "newCount": 0
     },
@@ -21104,7 +21173,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983414185,
+      "ts": 1798003061697,
       "ok": true,
       "newCount": 0
     },
@@ -21231,7 +21300,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983415689,
+      "ts": 1798003063219,
       "ok": true,
       "newCount": 0
     },
@@ -21438,7 +21507,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983423089,
+      "ts": 1798003069174,
       "ok": true,
       "newCount": 0
     },
@@ -21645,7 +21714,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983429565,
+      "ts": 1798003075588,
       "ok": true,
       "newCount": 0
     },
@@ -24652,7 +24721,7 @@
           "isNew": false
         }
       ],
-      "ts": 1797983431937,
+      "ts": 1798003077887,
       "ok": true,
       "newCount": 0
     }
